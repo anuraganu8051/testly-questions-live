@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Player & Editor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Quiz Player & Editor</h1>
+
+      <div class="editor-section">
+        <h3>Paste Explanations JSON here:</h3>
+        <p class="help-text">
+          Format:
+          <code
+            >[{"question_id": "...", "explanation_en": "...", "explanation_hi":
+            "..."}]</code
+          >
+        </p>
+        <textarea
+          id="explanationInput"
+          rows="5"
+          placeholder="Paste your JSON array here..."
+        ></textarea>
+        <div class="btn-group">
+          <button id="mergeBtn" class="primary-btn">Merge & Update UI</button>
+          <button id="copyBtn" class="secondary-btn">Copy New JSON</button>
+        </div>
+      </div>
+
+      <hr class="divider" />
+
+      <h2 id="testName"></h2>
+
+      <div class="top-bar">
+        <select id="topicDropdown"></select>
+        <span id="hindiTopic"></span>
+        <span id="questionCount"></span>
+      </div>
+
+      <div id="quiz"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

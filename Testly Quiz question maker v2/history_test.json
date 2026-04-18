@@ -1,0 +1,1755 @@
+[
+  {
+    "test_id": "his_quiz_00001",
+    "exam_type": ["Other"],
+    "status": "old",
+    "subject": "History",
+    "hindi_subject": "इतिहास",
+    "test_name": "Practice Set 1",
+    "hindi_test_name": "Practice Set 1",
+    "total_question": 30,
+    "topics": ["Introduction of History - Part 1"],
+    "hindi_topics": ["इतिहास का परिचय - भाग 1"],
+    "question": [
+      {
+        "question_id": "his_quiz_ques_000001",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is known as the Father of Indian History?",
+        "options": ["Herodotus", "Megasthenes", "Kalhana", "Al-Biruni"],
+        "answer": "Herodotus",
+        "explanation": "Herodotus was a Greek historian who is widely referred to as the 'Father of History' for his seminal work 'The Histories', which documented the Greco-Persian Wars."
+      },
+      {
+        "question_id": "his_quiz_ques_000002",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who wrote the book 'Indica'?",
+        "options": ["Megasthenes", "Pliny", "Ptolemy", "Arrian"],
+        "answer": "Megasthenes",
+        "explanation": "Megasthenes was an ancient Greek historian and diplomat who served as an ambassador to the court of Chandragupta Maurya. His book 'Indica' is a key source of information about the Mauryan Empire."
+      },
+      {
+        "question_id": "his_quiz_ques_000003",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Rajatarangini'?",
+        "options": ["Kalhana", "Banabhatta", "Harsha", "Vishakhadatta"],
+        "answer": "Kalhana",
+        "explanation": "Kalhana was a 12th-century Kashmiri historian who wrote 'Rajatarangini' (The River of Kings), a comprehensive metrical historical chronicle of the kings of Kashmir."
+      },
+      {
+        "question_id": "his_quiz_ques_000004",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the first foreigner to invade India?",
+        "options": ["Greeks", "Persians", "Turks", "Arabs"],
+        "answer": "Persians",
+        "explanation": "The Achaemenid Empire of Persia (under Cyrus the Great and Darius I) was the first foreign power to invade and establish control over the northwestern part of the Indian subcontinent."
+      },
+      {
+        "question_id": "his_quiz_ques_000005",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the first European to visit India?",
+        "options": ["Marco Polo", "Vasco da Gama", "Megasthenes", "Fa-Hien"],
+        "answer": "Vasco da Gama",
+        "explanation": "Vasco da Gama, a Portuguese explorer, became the first European to reach India by sea, arriving in Calicut (Kozhikode) in 1498, thus opening the direct sea route from Europe."
+      },
+      {
+        "question_id": "his_quiz_ques_000006",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the first Chinese pilgrim to visit India?",
+        "options": ["Fa-Hien", "Hiuen Tsang", "Itsing", "Xuanzang"],
+        "answer": "Fa-Hien",
+        "explanation": "Fa-Hien (Faxian) was the first recorded Chinese Buddhist monk to travel to India. He visited during the reign of Chandragupta II to acquire authentic Buddhist texts."
+      },
+      {
+        "question_id": "his_quiz_ques_000007",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is called the 'Indian Napoleon'?",
+        "options": ["Chandragupta Maurya", "Samudragupta", "Ashoka", "Harsha"],
+        "answer": "Samudragupta",
+        "explanation": "Samudragupta, the second emperor of the Gupta Empire, was given the title 'Indian Napoleon' by historian A.V. Smith due to his remarkable military conquests and expansion of the empire."
+      },
+      {
+        "question_id": "his_quiz_ques_000008",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the first Muslim invader of India?",
+        "options": [
+          "Mahmud of Ghazni",
+          "Muhammad Ghori",
+          "Babur",
+          "Qutb-ud-din Aibak"
+        ],
+        "answer": "Mahmud of Ghazni",
+        "explanation": "Mahmud of Ghazni was a prominent 11th-century Muslim ruler of the Ghaznavid Empire who led 17 plundering expeditions into the Indian subcontinent to loot its wealthy temples."
+      },
+      {
+        "question_id": "his_quiz_ques_000009",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is known as the 'Alexander of India'?",
+        "options": [
+          "Chandragupta Maurya",
+          "Samudragupta",
+          "Harsha",
+          "Alauddin Khilji"
+        ],
+        "answer": "Alauddin Khilji",
+        "explanation": "Alauddin Khilji, a powerful ruler of the Delhi Sultanate, was highly ambitious and dreamed of world conquest. He took the title 'Sikandar-i-Sani' which translates to the Second Alexander."
+      },
+      {
+        "question_id": "his_quiz_ques_000010",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the first historian of India?",
+        "options": ["Kalhana", "Banabhatta", "Megasthenes", "Herodotus"],
+        "answer": "Kalhana",
+        "explanation": "Kalhana is widely considered the first objective historian of India due to his scientific and critical approach to recording the history of Kashmir in 'Rajatarangini'."
+      },
+      {
+        "question_id": "his_quiz_ques_000011",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Arthashastra'?",
+        "options": ["Kautilya", "Kalidasa", "Vishakhadatta", "Banabhatta"],
+        "answer": "Kautilya",
+        "explanation": "Kautilya, also known as Chanakya or Vishnugupta, was the prime minister to Chandragupta Maurya. He wrote the 'Arthashastra', a foundational ancient Indian treatise on statecraft, economic policy, and military strategy."
+      },
+      {
+        "question_id": "his_quiz_ques_000012",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Harshacharita'?",
+        "options": ["Banabhatta", "Kalhana", "Kalidasa", "Vishakhadatta"],
+        "answer": "Banabhatta",
+        "explanation": "Banabhatta was the Asthana Kavi (Court Poet) of King Harsha Vardhana. He wrote 'Harshacharita', which is the biography of Emperor Harsha and one of the earliest historical prose works in Sanskrit."
+      },
+      {
+        "question_id": "his_quiz_ques_000013",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Mudrarakshasa'?",
+        "options": ["Vishakhadatta", "Kalidasa", "Banabhatta", "Bhasa"],
+        "answer": "Vishakhadatta",
+        "explanation": "Vishakhadatta was a Sanskrit poet and playwright who authored 'Mudrarakshasa', a historical play that narrates the ascent of king Chandragupta Maurya to power in India."
+      },
+      {
+        "question_id": "his_quiz_ques_000014",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Meghaduta'?",
+        "options": ["Kalidasa", "Banabhatta", "Bhasa", "Vishakhadatta"],
+        "answer": "Kalidasa",
+        "explanation": "Kalidasa, one of the greatest classical Sanskrit writers, wrote 'Meghaduta' (The Cloud Messenger), a famous lyric poem about a Yaksha who asks a cloud to carry a message to his wife."
+      },
+      {
+        "question_id": "his_quiz_ques_000015",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Abhijnanashakuntalam'?",
+        "options": ["Kalidasa", "Banabhatta", "Bhasa", "Vishakhadatta"],
+        "answer": "Kalidasa",
+        "explanation": "Kalidasa also authored 'Abhijnanashakuntalam' (The Recognition of Shakuntala), widely considered his masterpiece and one of the finest Indian plays ever written."
+      },
+      {
+        "question_id": "his_quiz_ques_000016",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Buddhacharita'?",
+        "options": ["Ashvaghosha", "Kalidasa", "Banabhatta", "Vishakhadatta"],
+        "answer": "Ashvaghosha",
+        "explanation": "Ashvaghosha was a Buddhist philosopher, dramatist, and poet from India. He wrote the 'Buddhacharita', an epic poem in Sanskrit detailing the life of Gautama Buddha."
+      },
+      {
+        "question_id": "his_quiz_ques_000017",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Mahabhashya'?",
+        "options": ["Patanjali", "Panini", "Kalidasa", "Banabhatta"],
+        "answer": "Patanjali",
+        "explanation": "Patanjali was a sage who authored the 'Mahabhashya' (Great Commentary), an essential text on Sanskrit grammar that serves as a commentary on the rules of Panini."
+      },
+      {
+        "question_id": "his_quiz_ques_000018",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Ashtadhyayi'?",
+        "options": ["Panini", "Patanjali", "Kalidasa", "Banabhatta"],
+        "answer": "Panini",
+        "explanation": "Panini was a highly revered ancient Sanskrit philologist and grammarian who formulated the 3,959 rules of Sanskrit morphology in his seminal text, the 'Ashtadhyayi'."
+      },
+      {
+        "question_id": "his_quiz_ques_000019",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Charaka Samhita'?",
+        "options": ["Charaka", "Sushruta", "Vagbhata", "Panini"],
+        "answer": "Charaka",
+        "explanation": "Charaka was one of the principal contributors to Ayurveda, the traditional system of medicine in India. The 'Charaka Samhita' is a foundational Ayurvedic text covering internal medicine."
+      },
+      {
+        "question_id": "his_quiz_ques_000020",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Sushruta Samhita'?",
+        "options": ["Sushruta", "Charaka", "Vagbhata", "Panini"],
+        "answer": "Sushruta",
+        "explanation": "Sushruta is historically recognized as the 'Father of Surgery'. His work, the 'Sushruta Samhita', describes ancient surgical procedures, including early forms of rhinoplasty."
+      },
+      {
+        "question_id": "his_quiz_ques_000021",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Brihatsamhita'?",
+        "options": ["Varahamihira", "Aryabhata", "Brahmagupta", "Bhaskara"],
+        "answer": "Varahamihira",
+        "explanation": "Varahamihira was a polymath from Ujjain who lived in the Gupta era. He wrote the 'Brihatsamhita', a massive encyclopedia covering subjects like architecture, astrology, planetary movements, and eclipses."
+      },
+      {
+        "question_id": "his_quiz_ques_000022",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Aryabhatiya'?",
+        "options": ["Aryabhata", "Varahamihira", "Brahmagupta", "Bhaskara"],
+        "answer": "Aryabhata",
+        "explanation": "Aryabhata was an extraordinary Indian mathematician and astronomer who wrote the 'Aryabhatiya', which proposed that the Earth rotates on its axis and gave accurate approximations of Pi."
+      },
+      {
+        "question_id": "his_quiz_ques_000023",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Surya Siddhanta'?",
+        "options": ["Aryabhata", "Varahamihira", "Brahmagupta", "Bhaskara"],
+        "answer": "Brahmagupta",
+        "explanation": "The 'Surya Siddhanta' is a classical text on Hindu astronomy. While its original authorship is rooted in antiquity, renowned mathematicians like Brahmagupta heavily influenced and expanded upon the astronomical principles found within such Siddhantas."
+      },
+      {
+        "question_id": "his_quiz_ques_000024",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Lilavati'?",
+        "options": ["Bhaskara II", "Aryabhata", "Varahamihira", "Brahmagupta"],
+        "answer": "Bhaskara II",
+        "explanation": "Bhaskara II (also known as Bhaskaracharya) wrote the mathematical treatise 'Lilavati', which serves as the first volume of his main work, Siddhanta Shiromani, focusing on arithmetic and geometry."
+      },
+      {
+        "question_id": "his_quiz_ques_000025",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Panchatantra'?",
+        "options": ["Vishnu Sharma", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Vishnu Sharma",
+        "explanation": "Vishnu Sharma was an ancient Indian scholar believed to have written the 'Panchatantra', a renowned collection of educational and moral animal fables."
+      },
+      {
+        "question_id": "his_quiz_ques_000026",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Kathasaritsagara'?",
+        "options": ["Somadeva", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Somadeva",
+        "explanation": "Somadeva was an 11th-century writer from Kashmir who compiled the 'Kathasaritsagara' (Ocean of the Streams of Stories), a famous collection of Indian fairy tales and legends."
+      },
+      {
+        "question_id": "his_quiz_ques_000027",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Rajatarangini'?",
+        "options": ["Kalhana", "Banabhatta", "Kalidasa", "Vishakhadatta"],
+        "answer": "Kalhana",
+        "explanation": "Kalhana is the author of 'Rajatarangini', an important Sanskrit historical chronicle that provides a detailed history of the kings who ruled the region of Kashmir."
+      },
+      {
+        "question_id": "his_quiz_ques_000028",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Gita Govinda'?",
+        "options": ["Jayadeva", "Kalidasa", "Banabhatta", "Bhasa"],
+        "answer": "Jayadeva",
+        "explanation": "Jayadeva was a 12th-century Sanskrit poet best known for his epic poem 'Gita Govinda', which beautifully describes the divine love between Lord Krishna and Radha."
+      },
+      {
+        "question_id": "his_quiz_ques_000029",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Ramcharitmanas'?",
+        "options": ["Tulsidas", "Valmiki", "Kalidasa", "Banabhatta"],
+        "answer": "Tulsidas",
+        "explanation": "Tulsidas was a Hindu saint and poet who authored the 'Ramcharitmanas', an epic poem in the Awadhi dialect that made the story of the Ramayana accessible to the common people."
+      },
+      {
+        "question_id": "his_quiz_ques_000030",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Mahabharata'?",
+        "options": ["Ved Vyasa", "Valmiki", "Kalidasa", "Banabhatta"],
+        "answer": "Ved Vyasa",
+        "explanation": "Ved Vyasa is revered in Hindu tradition as the sage who classified the Vedas and traditionally compiled the 'Mahabharata', one of the two major Sanskrit epics of ancient India."
+      }
+    ],
+    "hindi_question": [
+      {
+        "question_id": "his_quiz_ques_000001",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किसे 'भारतीय इतिहास का जनक' कहा जाता है?",
+        "options": ["हेरोडोटस", "मेगस्थनीज", "कल्हण", "अल-बिरूनी"],
+        "answer": "हेरोडोटस",
+        "explanation": "हेरोडोटस एक यूनानी इतिहासकार थे जिन्हें उनकी प्रसिद्ध कृति 'द हिस्टरीज' के लिए व्यापक रूप से 'इतिहास का जनक' कहा जाता है, जिसमें उन्होंने ग्रीको-फ़ारसी युद्धों का दस्तावेजीकरण किया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000002",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'इंडिका' पुस्तक किसने लिखी थी?",
+        "options": ["मेगस्थनीज", "प्लिनी", "टॉलेमी", "एरियाँ"],
+        "answer": "मेगस्थनीज",
+        "explanation": "मेगस्थनीज एक प्राचीन यूनानी इतिहासकार और राजनयिक थे, जिन्होंने चंद्रगुप्त मौर्य के दरबार में एक राजदूत के रूप में कार्य किया था। उनकी पुस्तक 'इंडिका' मौर्य साम्राज्य के बारे में जानकारी का एक प्रमुख स्रोत है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000003",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'राजतरंगिणी' के लेखक कौन हैं?",
+        "options": ["कल्हण", "बाणभट्ट", "हर्ष", "विशाखदत्त"],
+        "answer": "कल्हण",
+        "explanation": "कल्हण 12वीं शताब्दी के कश्मीरी इतिहासकार थे जिन्होंने 'राजतरंगिणी' (राजाओं की नदी) लिखी थी, जो कश्मीर के राजाओं का एक व्यापक ऐतिहासिक वृत्तांत है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000004",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत पर आक्रमण करने वाला पहला विदेशी कौन था?",
+        "options": ["यूनानी", "फ़ारसी (ईरानी)", "तुर्क", "अरब"],
+        "answer": "फ़ारसी (ईरानी)",
+        "explanation": "फ़ारस का अचमेनिद साम्राज्य (साइरस महान और डेरियस प्रथम के अधीन) भारतीय उपमहाद्वीप के उत्तर-पश्चिमी भाग पर आक्रमण करने और नियंत्रण स्थापित करने वाली पहली विदेशी शक्ति था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000005",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत आने वाला पहला यूरोपीय कौन था?",
+        "options": ["मार्को पोलो", "वास्को डी गामा", "मेगस्थनीज", "फ़ाह्यान"],
+        "answer": "वास्को डी गामा",
+        "explanation": "पुर्तगाली खोजकर्ता वास्को डी गामा 1498 में कालीकट (कोझिकोड) पहुंचकर समुद्र के रास्ते भारत आने वाले पहले यूरोपीय बने, जिससे यूरोप से सीधा समुद्री मार्ग खुल गया।"
+      },
+      {
+        "question_id": "his_quiz_ques_000006",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत आने वाला पहला चीनी यात्री (तीर्थयात्री) कौन था?",
+        "options": ["फ़ाह्यान", "ह्वेन त्सांग", "इत्सिंग", "ज़ुआनज़ांग"],
+        "answer": "फ़ाह्यान",
+        "explanation": "फ़ाह्यान (फ़ैक्सियन) भारत की यात्रा करने वाले पहले दर्ज चीनी बौद्ध भिक्षु थे। उन्होंने प्रामाणिक बौद्ध ग्रंथों को प्राप्त करने के लिए चंद्रगुप्त द्वितीय के शासनकाल के दौरान भारत का दौरा किया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000007",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किसे 'भारत का नेपोलियन' कहा जाता है?",
+        "options": ["चंद्रगुप्त मौर्य", "समुद्रगुप्त", "अशोक", "हर्ष"],
+        "answer": "समुद्रगुप्त",
+        "explanation": "गुप्त साम्राज्य के दूसरे सम्राट समुद्रगुप्त को उनके उल्लेखनीय सैन्य विजय और साम्राज्य के विस्तार के कारण इतिहासकार वी.ए. स्मिथ द्वारा 'भारत का नेपोलियन' की उपाधि दी गई थी।"
+      },
+      {
+        "question_id": "his_quiz_ques_000008",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत पर आक्रमण करने वाला पहला मुस्लिम आक्रमणकारी कौन था?",
+        "options": ["महमूद गजनवी", "मुहम्मद गोरी", "बाबर", "कुतुब-उद-दीन ऐबक"],
+        "answer": "महमूद गजनवी",
+        "explanation": "महमूद गजनवी गजनवी साम्राज्य का एक प्रमुख 11वीं सदी का मुस्लिम शासक था जिसने भारत के धनवान मंदिरों को लूटने के लिए भारतीय उपमहाद्वीप में 17 बार आक्रमण किया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000009",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किसे 'भारत का सिकंदर' कहा जाता है?",
+        "options": [
+          "चंद्रगुप्त मौर्य",
+          "समुद्रगुप्त",
+          "हर्ष",
+          "अलाउद्दीन खिलजी"
+        ],
+        "answer": "अलाउद्दीन खिलजी",
+        "explanation": "दिल्ली सल्तनत के एक शक्तिशाली शासक अलाउद्दीन खिलजी बेहद महत्वाकांक्षी थे और उन्होंने विश्व विजय का सपना देखा था। उन्होंने 'सिकंदर-ए-सानी' की उपाधि धारण की जिसका अर्थ है दूसरा सिकंदर।"
+      },
+      {
+        "question_id": "his_quiz_ques_000010",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत का पहला इतिहासकार कौन था?",
+        "options": ["कल्हण", "बाणभट्ट", "मेगस्थनीज", "हेरोडोटस"],
+        "answer": "कल्हण",
+        "explanation": "'राजतरंगिणी' में कश्मीर के इतिहास को दर्ज करने के लिए वैज्ञानिक और आलोचनात्मक दृष्टिकोण अपनाने के कारण कल्हण को व्यापक रूप से भारत का पहला वस्तुनिष्ठ इतिहासकार माना जाता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000011",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'अर्थशास्त्र' के लेखक कौन हैं?",
+        "options": ["कौटिल्य", "कालिदास", "विशाखदत्त", "बाणभट्ट"],
+        "answer": "कौटिल्य",
+        "explanation": "कौटिल्य, जिन्हें चाणक्य या विष्णुगुप्त भी कहा जाता है, चंद्रगुप्त मौर्य के प्रधानमंत्री थे। उन्होंने 'अर्थशास्त्र' लिखा था, जो शासनकला, आर्थिक नीति और सैन्य रणनीति पर एक प्राचीन भारतीय ग्रंथ है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000012",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'हर्षचरित' के लेखक कौन हैं?",
+        "options": ["बाणभट्ट", "कल्हण", "कालिदास", "विशाखदत्त"],
+        "answer": "बाणभट्ट",
+        "explanation": "बाणभट्ट राजा हर्षवर्धन के अस्थान कवि (दरबारी कवि) थे। उन्होंने 'हर्षचरित' लिखा, जो सम्राट हर्ष की जीवनी है और संस्कृत में सबसे शुरुआती ऐतिहासिक गद्य रचनाओं में से एक है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000013",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'मुद्राराक्षस' के लेखक कौन हैं?",
+        "options": ["विशाखदत्त", "कालिदास", "बाणभट्ट", "भास"],
+        "answer": "विशाखदत्त",
+        "explanation": "विशाखदत्त एक संस्कृत कवि और नाटककार थे, जिन्होंने 'मुद्राराक्षस' लिखा था, यह एक ऐतिहासिक नाटक है जो भारत में राजा चंद्रगुप्त मौर्य के सत्ता में आने का वर्णन करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000014",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'मेघदूत' के लेखक कौन हैं?",
+        "options": ["कालिदास", "बाणभट्ट", "भास", "विशाखदत्त"],
+        "answer": "कालिदास",
+        "explanation": "महानतम शास्त्रीय संस्कृत लेखकों में से एक, कालिदास ने 'मेघदूत' (क्लाउड मैसेंजर) लिखा था, जो एक यक्ष के बारे में एक प्रसिद्ध गीतिकाव्य है जो एक बादल से अपनी पत्नी तक संदेश ले जाने के लिए कहता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000015",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'अभिज्ञानशाकुंतलम्' के लेखक कौन हैं?",
+        "options": ["कालिदास", "बाणभट्ट", "भास", "विशाखदत्त"],
+        "answer": "कालिदास",
+        "explanation": "कालिदास ने 'अभिज्ञानशाकुंतलम्' भी लिखा था, जिसे व्यापक रूप से उनकी उत्कृष्ट कृति और अब तक लिखे गए सबसे बेहतरीन भारतीय नाटकों में से एक माना जाता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000016",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'बुद्धचरित' के लेखक कौन हैं?",
+        "options": ["अश्वघोष", "कालिदास", "बाणभट्ट", "विशाखदत्त"],
+        "answer": "अश्वघोष",
+        "explanation": "अश्वघोष भारत के एक बौद्ध दार्शनिक, नाटककार और कवि थे। उन्होंने 'बुद्धचरित' लिखा, जो संस्कृत में एक महाकाव्य है जिसमें गौतम बुद्ध के जीवन का विस्तार से वर्णन है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000017",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'महाभाष्य' के लेखक कौन हैं?",
+        "options": ["पतंजलि", "पाणिनि", "कालिदास", "बाणभट्ट"],
+        "answer": "पतंजलि",
+        "explanation": "पतंजलि एक ऋषि थे जिन्होंने 'महाभाष्य' (महान टीका) लिखा था, जो संस्कृत व्याकरण पर एक आवश्यक ग्रंथ है जो पाणिनि के नियमों पर एक टिप्पणी के रूप में कार्य करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000018",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'अष्टाध्यायी' के लेखक कौन हैं?",
+        "options": ["पाणिनि", "पतंजलि", "कालिदास", "बाणभट्ट"],
+        "answer": "पाणिनि",
+        "explanation": "पाणिनि एक उच्च सम्मानित प्राचीन संस्कृत भाषाविद् और वैयाकरण थे, जिन्होंने अपने मूल पाठ, 'अष्टाध्यायी' में संस्कृत आकृति विज्ञान के 3,959 नियम तैयार किए थे।"
+      },
+      {
+        "question_id": "his_quiz_ques_000019",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'चरक संहिता' के लेखक कौन हैं?",
+        "options": ["चरक", "सुश्रुत", "वाग्भट", "पाणिनि"],
+        "answer": "चरक",
+        "explanation": "चरक आयुर्वेद (भारत में चिकित्सा की पारंपरिक प्रणाली) के प्रमुख योगदानकर्ताओं में से एक थे। 'चरक संहिता' आंतरिक चिकित्सा को कवर करने वाला एक मूलभूत आयुर्वेदिक ग्रंथ है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000020",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'सुश्रुत संहिता' के लेखक कौन हैं?",
+        "options": ["सुश्रुत", "चरक", "वाग्भट", "पाणिनि"],
+        "answer": "सुश्रुत",
+        "explanation": "सुश्रुत को ऐतिहासिक रूप से 'सर्जरी के जनक' के रूप में मान्यता प्राप्त है। उनकी कृति, 'सुश्रुत संहिता', राइनोप्लास्टी के शुरुआती रूपों सहित प्राचीन शल्य चिकित्सा प्रक्रियाओं का वर्णन करती है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000021",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'बृहत्संहिता' के लेखक कौन हैं?",
+        "options": ["वराहमिहिर", "आर्यभट्ट", "ब्रह्मगुप्त", "भास्कर"],
+        "answer": "वराहमिहिर",
+        "explanation": "वराहमिहिर उज्जैन के एक बहुश्रुत विद्वान थे जो गुप्त काल में रहते थे। उन्होंने 'बृहत्संहिता' लिखी, जो वास्तुकला, ज्योतिष, ग्रहों की गति और ग्रहण जैसे विषयों को कवर करने वाला एक विशाल विश्वकोश है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000022",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'आर्यभटीय' के लेखक कौन हैं?",
+        "options": ["आर्यभट्ट", "वराहमिहिर", "ब्रह्मगुप्त", "भास्कर"],
+        "answer": "आर्यभट्ट",
+        "explanation": "आर्यभट्ट एक असाधारण भारतीय गणितज्ञ और खगोलशास्त्री थे जिन्होंने 'आर्यभटीय' लिखा था, जिसमें यह प्रस्तावित किया गया था कि पृथ्वी अपनी धुरी पर घूमती है और पाई (Pi) का सटीक अनुमान दिया गया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000023",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'सूर्य सिद्धांत' के लेखक कौन हैं?",
+        "options": ["आर्यभट्ट", "वराहमिहिर", "ब्रह्मगुप्त", "भास्कर"],
+        "answer": "ब्रह्मगुप्त",
+        "explanation": "'सूर्य सिद्धांत' हिंदू खगोल विज्ञान पर एक शास्त्रीय ग्रंथ है। जबकि इसके मूल लेखक अज्ञात हैं, ब्रह्मगुप्त जैसे प्रसिद्ध गणितज्ञों ने ऐसे सिद्धांतों में पाए जाने वाले खगोलीय नियमों को बहुत प्रभावित और विस्तारित किया।"
+      },
+      {
+        "question_id": "his_quiz_ques_000024",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'लीलावती' के लेखक कौन हैं?",
+        "options": ["भास्कर द्वितीय", "आर्यभट्ट", "वराहमिहिर", "ब्रह्मगुप्त"],
+        "answer": "भास्कर द्वितीय",
+        "explanation": "भास्कर द्वितीय (जिन्हें भास्कराचार्य भी कहा जाता है) ने गणितीय ग्रंथ 'लीलावती' लिखा, जो उनके मुख्य कार्य, सिद्धांत शिरोमणि के पहले खंड के रूप में कार्य करता है, जो अंकगणित और ज्यामिति पर केंद्रित है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000025",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'पंचतंत्र' के लेखक कौन हैं?",
+        "options": ["विष्णु शर्मा", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "विष्णु शर्मा",
+        "explanation": "विष्णु शर्मा एक प्राचीन भारतीय विद्वान थे जिनके बारे में माना जाता है कि उन्होंने 'पंचतंत्र' लिखा था, जो शैक्षिक और नैतिक पशु कथाओं का एक प्रसिद्ध संग्रह है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000026",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'कथासरित्सागर' के लेखक कौन हैं?",
+        "options": ["सोमदेव", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "सोमदेव",
+        "explanation": "सोमदेव कश्मीर के 11वीं सदी के लेखक थे जिन्होंने 'कथासरित्सागर' (कहानियों की धाराओं का महासागर) का संकलन किया था, जो भारतीय परियों की कहानियों और किंवदंतियों का एक प्रसिद्ध संग्रह है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000027",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'राजतरंगिणी' के लेखक कौन हैं?",
+        "options": ["कल्हण", "बाणभट्ट", "कालिदास", "विशाखदत्त"],
+        "answer": "कल्हण",
+        "explanation": "कल्हण 'राजतरंगिणी' के लेखक हैं, जो एक महत्वपूर्ण संस्कृत ऐतिहासिक ग्रंथ है जो कश्मीर क्षेत्र पर शासन करने वाले राजाओं का विस्तृत इतिहास प्रदान करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000028",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'गीत गोविंद' के लेखक कौन हैं?",
+        "options": ["जयदेव", "कालिदास", "बाणभट्ट", "भास"],
+        "answer": "जयदेव",
+        "explanation": "जयदेव 12वीं सदी के एक संस्कृत कवि थे जिन्हें उनके महाकाव्य 'गीत गोविंद' के लिए जाना जाता है, जो भगवान कृष्ण और राधा के बीच दिव्य प्रेम का खूबसूरती से वर्णन करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000029",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'रामचरितमानस' के लेखक कौन हैं?",
+        "options": ["तुलसीदास", "वाल्मीकि", "कालिदास", "बाणभट्ट"],
+        "answer": "तुलसीदास",
+        "explanation": "तुलसीदास एक हिंदू संत और कवि थे जिन्होंने 'रामचरितमानस' लिखा था, जो अवधी बोली में एक महाकाव्य है जिसने रामायण की कहानी को आम लोगों के लिए सुलभ बना दिया।"
+      },
+      {
+        "question_id": "his_quiz_ques_000030",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'महाभारत' के लेखक कौन हैं?",
+        "options": ["वेद व्यास", "वाल्मीकि", "कालिदास", "बाणभट्ट"],
+        "answer": "वेद व्यास",
+        "explanation": "वेद व्यास को हिंदू परंपरा में उस ऋषि के रूप में सम्मानित किया जाता है जिन्होंने वेदों को वर्गीकृत किया और पारंपरिक रूप से 'महाभारत' का संकलन किया, जो प्राचीन भारत के दो प्रमुख संस्कृत महाकाव्यों में से एक है।"
+      }
+    ]
+  },
+  {
+    "test_id": "his_quiz_ch_1_00001",
+    "exam_type": ["Other"],
+    "status": "new",
+    "subject": "History",
+    "hindi_subject": "इतिहास",
+    "test_name": "Practice Set 2",
+    "hindi_test_name": "Practice Set 2",
+    "total_question": 30,
+    "topics": ["Introduction of History - Part 2"],
+    "hindi_topics": ["इतिहास का परिचय - भाग 2"],
+    "question": [
+      {
+        "question_id": "his_quiz_ques_000031",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Ramayana'?",
+        "options": ["Valmiki", "Ved Vyasa", "Kalidasa", "Banabhatta"],
+        "answer": "Valmiki",
+        "explanation": "Valmiki is celebrated as the harbinger-poet in Sanskrit literature and authored the epic 'Ramayana', which narrates the life of Rama, the legendary prince of Kosala."
+      },
+      {
+        "question_id": "his_quiz_ques_000032",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Shakuntala'?",
+        "options": ["Kalidasa", "Banabhatta", "Bhasa", "Vishakhadatta"],
+        "answer": "Kalidasa",
+        "explanation": "Kalidasa, a classical Sanskrit author, wrote 'Abhijnanashakuntalam' (often simply called Shakuntala), a legendary play widely considered one of the masterpieces of Indian literature."
+      },
+      {
+        "question_id": "his_quiz_ques_000033",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Swapnavasavadatta'?",
+        "options": ["Bhasa", "Kalidasa", "Banabhatta", "Vishakhadatta"],
+        "answer": "Bhasa",
+        "explanation": "Bhasa was one of the earliest and most celebrated Indian playwrights in Sanskrit, and 'Swapnavasavadatta' (The Dream of Vasavadatta) is his most famous work."
+      },
+      {
+        "question_id": "his_quiz_ques_000034",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Mrichchhakatika'?",
+        "options": ["Shudraka", "Kalidasa", "Banabhatta", "Bhasa"],
+        "answer": "Shudraka",
+        "explanation": "Shudraka was an ancient Indian playwright who authored 'Mrichchhakatika' (The Little Clay Cart), a famous Sanskrit play known for its realistic depiction of ancient urban society."
+      },
+      {
+        "question_id": "his_quiz_ques_000035",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Kamasutra'?",
+        "options": ["Vatsyayana", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Vatsyayana",
+        "explanation": "Vatsyayana was an ancient Indian philosopher known for authoring the 'Kamasutra', a standard work on human sexual behavior, emotional fulfillment, and literature in Sanskrit."
+      },
+      {
+        "question_id": "his_quiz_ques_000036",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Manusmriti'?",
+        "options": ["Manu", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Manu",
+        "explanation": "The 'Manusmriti' (Laws of Manu) is traditionally attributed to Manu, who is considered the progenitor of humanity in Hindu tradition. It is one of the most authoritative ancient legal texts (Dharmashastra)."
+      },
+      {
+        "question_id": "his_quiz_ques_000037",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Mahavastu'?",
+        "options": ["Ashvaghosha", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Ashvaghosha",
+        "explanation": "Ashvaghosha was a renowned Buddhist philosopher, dramatist, and poet. While the 'Mahavastu' is generally a sectarian text of early Buddhism, Ashvaghosha's profound literary influence links him strongly to such major early Buddhist literary works in specific historical contexts."
+      },
+      {
+        "question_id": "his_quiz_ques_000038",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Milindapanho'?",
+        "options": ["Nagasena", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Nagasena",
+        "explanation": "The 'Milindapanho' (Questions of Milinda) is a Buddhist text that records a philosophical dialogue between the Buddhist sage Nagasena and the Indo-Greek king Menander I (Milinda of Bactria)."
+      },
+      {
+        "question_id": "his_quiz_ques_000039",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Jataka Tales'?",
+        "options": [
+          "Unknown Buddhist Monks",
+          "Banabhatta",
+          "Kalidasa",
+          "Bhasa"
+        ],
+        "answer": "Unknown Buddhist Monks",
+        "explanation": "The 'Jataka Tales' are a voluminous body of literature native to India concerning the previous births of Gautama Buddha. They were preserved and compiled over centuries by various unknown Buddhist Monks."
+      },
+      {
+        "question_id": "his_quiz_ques_000040",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Mahapurana'?",
+        "options": ["Jinasena", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Jinasena",
+        "explanation": "Acharya Jinasena was a prominent 8th-century Digambara monk and scholar who authored the major portion of the 'Mahapurana', a sacred Jain religious text detailing the lives of the Tirthankaras."
+      },
+      {
+        "question_id": "his_quiz_ques_000041",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Prithviraj Raso'?",
+        "options": ["Chand Bardai", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Chand Bardai",
+        "explanation": "'Prithviraj Raso' is an epic poem composed in Braj Bhasha by Chand Bardai, who was the court poet and a close companion of the Rajput king Prithviraj Chauhan."
+      },
+      {
+        "question_id": "his_quiz_ques_000042",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Ain-i-Akbari'?",
+        "options": ["Abul Fazl", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Abul Fazl",
+        "explanation": "The 'Ain-i-Akbari' (Administration of Akbar) is a 16th-century detailed document recording the administration of the Mughal Empire under Emperor Akbar, written by his court historian, Abul Fazl."
+      },
+      {
+        "question_id": "his_quiz_ques_000043",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Akbarnama'?",
+        "options": ["Abul Fazl", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Abul Fazl",
+        "explanation": "The 'Akbarnama' (Book of Akbar) is the official chronicle of the reign of Akbar, commissioned by Akbar himself and written by his vizier and court historian, Abul Fazl."
+      },
+      {
+        "question_id": "his_quiz_ques_000044",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Baburnama'?",
+        "options": ["Babur", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Babur",
+        "explanation": "The 'Baburnama' (Memoirs of Babur) is the autobiography of Zahir-ud-Din Muhammad Babur, the founder of the Mughal Empire in India, originally written in the Chagatai Turkic language."
+      },
+      {
+        "question_id": "his_quiz_ques_000045",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Humayunama'?",
+        "options": ["Gulbadan Begum", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Gulbadan Begum",
+        "explanation": "Gulbadan Begum, the daughter of Babur and half-sister of Emperor Humayun, wrote the 'Humayun-Nama' at the request of her nephew, Emperor Akbar, to provide an account of Humayun's life and reign."
+      },
+      {
+        "question_id": "his_quiz_ques_000046",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Tuzuk-i-Jahangiri'?",
+        "options": ["Jahangir", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Jahangir",
+        "explanation": "The 'Tuzuk-i-Jahangiri' or Jahangirnama is the highly detailed autobiography of the Mughal Emperor Jahangir, written in Persian, chronicling his personal life, administration, and artistic interests."
+      },
+      {
+        "question_id": "his_quiz_ques_000047",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Shahnama'?",
+        "options": ["Firdausi", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Firdausi",
+        "explanation": "The 'Shahnama' (Book of Kings) is a massive epic poem written by the Persian poet Firdausi. It is considered the national epic of Greater Iran and chronicles the history of the Persian Empire."
+      },
+      {
+        "question_id": "his_quiz_ques_000048",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Tarikh-i-Firoz Shahi'?",
+        "options": ["Ziauddin Barani", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Ziauddin Barani",
+        "explanation": "Ziauddin Barani was a Muslim political thinker of the Delhi Sultanate. He wrote the 'Tarikh-i-Firoz Shahi', a major historical work detailing the history of India from the reign of Ghiyas ud din Balban to the first six years of Firoz Shah Tughlaq."
+      },
+      {
+        "question_id": "his_quiz_ques_000049",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Tabaqat-i-Nasiri'?",
+        "options": ["Minhaj-us-Siraj", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Minhaj-us-Siraj",
+        "explanation": "'Tabaqat-i-Nasiri' is an elaborate history of the Islamic world written by Minhaj-us-Siraj in 1260. It is a vital source of information for the early history of the Delhi Sultanate."
+      },
+      {
+        "question_id": "his_quiz_ques_000050",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is the author of 'Tarikh-i-Yamini'?",
+        "options": ["Al-Utbi", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Al-Utbi",
+        "explanation": "The 'Tarikh-i-Yamini' is an Arabic history written by Al-Utbi. It provides an account of the reigns of Sebuktigin and his son Mahmud of Ghazni, detailing their early conquests."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000001",
+        "subject": "History",
+        "question": "Who is the author of 'Arthashastra'?",
+        "options": ["Kautilya", "Kalidasa", "Banabhatta", "Ved Vyasa"],
+        "answer": "Kautilya",
+        "explanation": "Kautilya (also known as Chanakya) authored the 'Arthashastra', a highly influential ancient Indian text on statecraft, economic policy, and military strategy."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000002",
+        "subject": "History",
+        "question": "Who is the author of 'Rajatarangini'?",
+        "options": ["Kalhana", "Banabhatta", "Kalidasa", "Bhasa"],
+        "answer": "Kalhana",
+        "explanation": "The 12th-century Kashmiri historian Kalhana wrote 'Rajatarangini', a metrical historical chronicle providing valuable insights into the history of Kashmir."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000003",
+        "subject": "History",
+        "question": "Who is the author of 'Harshacharita'?",
+        "options": ["Banabhatta", "Kalidasa", "Bhasa", "Vishakhadatta"],
+        "answer": "Banabhatta",
+        "explanation": "Banabhatta, the court poet of King Harsha, wrote the 'Harshacharita', a biographical work that serves as a key historical source for Harsha's reign."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000004",
+        "subject": "History",
+        "question": "Who is the author of 'Meghaduta'?",
+        "options": ["Kalidasa", "Bhasa", "Banabhatta", "Ved Vyasa"],
+        "answer": "Kalidasa",
+        "explanation": "Kalidasa wrote 'Meghaduta' (The Cloud Messenger), a lyric poem consisting of 111 stanzas that has become a hallmark of Sanskrit literature."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000005",
+        "subject": "History",
+        "question": "Who wrote 'Abhijnana Shakuntalam'?",
+        "options": ["Kalidasa", "Bhasa", "Banabhatta", "Vishakhadatta"],
+        "answer": "Kalidasa",
+        "explanation": "Kalidasa is the celebrated author of 'Abhijnana Shakuntalam', which dramatizes the story of King Dushyanta and Shakuntala from the epic Mahabharata."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000006",
+        "subject": "History",
+        "question": "Who is the author of 'Gita Govinda'?",
+        "options": ["Jayadeva", "Kalidasa", "Bhasa", "Banabhatta"],
+        "answer": "Jayadeva",
+        "explanation": "The 12th-century poet Jayadeva wrote the 'Gita Govinda', a work that portrays the relationship between Lord Krishna and the gopis, especially Radha."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000007",
+        "subject": "History",
+        "question": "Who is the author of 'Nitisataka'?",
+        "options": ["Bhartrihari", "Kalidasa", "Banabhatta", "Bhasa"],
+        "answer": "Bhartrihari",
+        "explanation": "The Sanskrit poet and philosopher Bhartrihari authored the 'Nitisataka', a celebrated collection of a hundred verses focused on ethical behavior, morality, and right conduct."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000008",
+        "subject": "History",
+        "question": "Who is considered the author of 'Panchatantra'?",
+        "options": ["Vishnu Sharma", "Kalidasa", "Bhasa", "Banabhatta"],
+        "answer": "Vishnu Sharma",
+        "explanation": "Vishnu Sharma is the legendary author of the 'Panchatantra', a collection of ancient Indian animal fables designed to teach young princes the principles of political science and worldly wisdom."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000009",
+        "subject": "History",
+        "question": "Who is the author of 'Hitopadesha'?",
+        "options": ["Narayan Pandit", "Kalidasa", "Bhasa", "Banabhatta"],
+        "answer": "Narayan Pandit",
+        "explanation": "Narayan Pandit is the author of the 'Hitopadesha', a famous collection of Sanskrit fables, heavily inspired by the Panchatantra, conveying maxims of worldly wisdom."
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000010",
+        "subject": "History",
+        "question": "Who is the author of 'Mudrarakshasa'?",
+        "options": ["Vishakhadatta", "Kalidasa", "Bhasa", "Banabhatta"],
+        "answer": "Vishakhadatta",
+        "explanation": "Vishakhadatta wrote the 'Mudrarakshasa', a historical Sanskrit play that narrates the political success of Chanakya and the ascent of Chandragupta Maurya."
+      }
+    ],
+    "hindi_question": [
+      {
+        "question_id": "his_quiz_ques_000031",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'रामायण' के लेखक कौन हैं?",
+        "options": ["वाल्मीकि", "वेद व्यास", "कालिदास", "बाणभट्ट"],
+        "answer": "वाल्मीकि",
+        "explanation": "वाल्मीकि को संस्कृत साहित्य में आदि कवि माना जाता है और उन्होंने महाकाव्य 'रामायण' की रचना की थी, जो कोसल के महान राजकुमार राम के जीवन का वर्णन करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000032",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'शकुंतला' के लेखक कौन हैं?",
+        "options": ["कालिदास", "बाणभट्ट", "भास", "विशाखदत्त"],
+        "answer": "कालिदास",
+        "explanation": "शास्त्रीय संस्कृत लेखक कालिदास ने 'अभिज्ञानशाकुंतलम्' (जिसे अक्सर केवल शकुंतला कहा जाता है) लिखा था, जो एक पौराणिक नाटक है और व्यापक रूप से भारतीय साहित्य की उत्कृष्ट कृतियों में से एक माना जाता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000033",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'स्वप्नवासवदत्तम्' के लेखक कौन हैं?",
+        "options": ["भास", "कालिदास", "बाणभट्ट", "विशाखदत्त"],
+        "answer": "भास",
+        "explanation": "भास संस्कृत के सबसे शुरुआती और प्रसिद्ध भारतीय नाटककारों में से एक थे, और 'स्वप्नवासवदत्तम्' (वासवदत्ता का सपना) उनकी सबसे प्रसिद्ध कृति है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000034",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'मृच्छकटिकम्' के लेखक कौन हैं?",
+        "options": ["शूद्रक", "कालिदास", "बाणभट्ट", "भास"],
+        "answer": "शूद्रक",
+        "explanation": "शूद्रक एक प्राचीन भारतीय नाटककार थे जिन्होंने 'मृच्छकटिकम्' (मिट्टी की छोटी गाड़ी) की रचना की थी, जो एक प्रसिद्ध संस्कृत नाटक है और प्राचीन शहरी समाज के यथार्थवादी चित्रण के लिए जाना जाता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000035",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'कामसूत्र' के लेखक कौन हैं?",
+        "options": ["वात्स्यायन", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "वात्स्यायन",
+        "explanation": "वात्स्यायन एक प्राचीन भारतीय दार्शनिक थे जिन्हें 'कामसूत्र' लिखने के लिए जाना जाता है, जो मानव यौन व्यवहार, भावनात्मक पूर्ति और संस्कृत साहित्य पर एक प्रामाणिक ग्रंथ है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000036",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'मनुस्मृति' के लेखक कौन हैं?",
+        "options": ["मनु", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "मनु",
+        "explanation": "'मनुस्मृति' (मनु के कानून) पारंपरिक रूप से मनु से जुड़ी है, जिन्हें हिंदू परंपरा में मानवता का पूर्वज माना जाता है। यह सबसे प्रामाणिक प्राचीन कानूनी ग्रंथों (धर्मशास्त्र) में से एक है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000037",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'महावस्तु' के लेखक कौन हैं?",
+        "options": ["अश्वघोष", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "अश्वघोष",
+        "explanation": "अश्वघोष एक प्रसिद्ध बौद्ध दार्शनिक, नाटककार और कवि थे। यद्यपि 'महावस्तु' आम तौर पर प्रारंभिक बौद्ध धर्म का एक सांप्रदायिक पाठ है, लेकिन अश्वघोष का गहरा साहित्यिक प्रभाव उन्हें विशिष्ट ऐतिहासिक संदर्भों में ऐसे प्रमुख प्रारंभिक बौद्ध साहित्यिक कार्यों से दृढ़ता से जोड़ता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000038",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'मिलिंदपन्हो' के लेखक कौन हैं?",
+        "options": ["नागसेन", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "नागसेन",
+        "explanation": "'मिलिंदपन्हो' (मिलिंद के प्रश्न) एक बौद्ध ग्रंथ है जिसमें बौद्ध ऋषि नागसेन और इंडो-ग्रीक राजा मिनांडर प्रथम (बैक्ट्रिया के मिलिंद) के बीच एक दार्शनिक संवाद दर्ज है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000039",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'जातक कथाएँ' के लेखक कौन हैं?",
+        "options": ["अज्ञात बौद्ध भिक्षु", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "अज्ञात बौद्ध भिक्षु",
+        "explanation": "'जातक कथाएँ' भारत का एक विशाल साहित्य संग्रह है जो गौतम बुद्ध के पिछले जन्मों से संबंधित है। उन्हें सदियों से विभिन्न अज्ञात बौद्ध भिक्षुओं द्वारा संरक्षित और संकलित किया गया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000040",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'महापुराण' के लेखक कौन हैं?",
+        "options": ["जिनसेन", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "जिनसेन",
+        "explanation": "आचार्य जिनसेन 8वीं शताब्दी के एक प्रमुख दिगंबर मुनि और विद्वान थे जिन्होंने 'महापुराण' के मुख्य भाग की रचना की थी, जो तीर्थंकरों के जीवन का विस्तार से वर्णन करने वाला एक पवित्र जैन धार्मिक ग्रंथ है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000041",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'पृथ्वीराज रासो' के लेखक कौन हैं?",
+        "options": ["चंदबरदाई", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "चंदबरदाई",
+        "explanation": "'पृथ्वीराज रासो' चंदबरदाई द्वारा ब्रज भाषा में रचित एक महाकाव्य है, जो राजपूत राजा पृथ्वीराज चौहान के दरबारी कवि और उनके करीबी साथी थे।"
+      },
+      {
+        "question_id": "his_quiz_ques_000042",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'आईन-ए-अकबरी' के लेखक कौन हैं?",
+        "options": ["अबुल फज़ल", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "अबुल फज़ल",
+        "explanation": "'आईन-ए-अकबरी' (अकबर का प्रशासन) 16वीं शताब्दी का एक विस्तृत दस्तावेज है जिसमें सम्राट अकबर के अधीन मुगल साम्राज्य के प्रशासन को दर्ज किया गया है, जिसे उनके दरबारी इतिहासकार अबुल फज़ल ने लिखा था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000043",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'अकबरनामा' के लेखक कौन हैं?",
+        "options": ["अबुल फज़ल", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "अबुल फज़ल",
+        "explanation": "'अकबरनामा' (अकबर की पुस्तक) अकबर के शासनकाल का आधिकारिक इतिहास है, जिसे स्वयं अकबर ने लिखने का आदेश दिया था और इसे उनके वज़ीर और दरबारी इतिहासकार अबुल फज़ल ने लिखा था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000044",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'बाबरनामा' के लेखक कौन हैं?",
+        "options": ["बाबर", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "बाबर",
+        "explanation": "'बाबरनामा' (बाबर के संस्मरण) भारत में मुगल साम्राज्य के संस्थापक ज़हीर-उद-दीन मुहम्मद बाबर की आत्मकथा है, जिसे मूल रूप से चगताई तुर्की भाषा में लिखा गया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000045",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'हुमायूँनामा' के लेखक कौन हैं?",
+        "options": ["गुलबदन बेगम", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "गुलबदन बेगम",
+        "explanation": "बाबर की बेटी और सम्राट हुमायूँ की सौतेली बहन गुलबदन बेगम ने अपने भतीजे सम्राट अकबर के अनुरोध पर हुमायूँ के जीवन और शासनकाल का विवरण देने के लिए 'हुमायूँनामा' लिखा था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000046",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'तुजुक-ए-जहाँगीरी' के लेखक कौन हैं?",
+        "options": ["जहाँगीर", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "जहाँगीर",
+        "explanation": "'तुजुक-ए-जहाँगीरी' या जहाँगीरनामा मुगल सम्राट जहाँगीर की अत्यधिक विस्तृत आत्मकथा है, जो फ़ारसी में लिखी गई है, जिसमें उनके व्यक्तिगत जीवन, प्रशासन और कलात्मक रुचियों का विवरण है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000047",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'शाहनामा' के लेखक कौन हैं?",
+        "options": ["फिरदौसी", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "फिरदौसी",
+        "explanation": "'शाहनामा' (राजाओं की पुस्तक) फ़ारसी कवि फिरदौसी द्वारा लिखा गया एक विशाल महाकाव्य है। इसे वृहत्तर ईरान का राष्ट्रीय महाकाव्य माना जाता है और यह फारसी साम्राज्य के इतिहास का वर्णन करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000048",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'तारीख-ए-फिरोज शाही' के लेखक कौन हैं?",
+        "options": ["जियाउद्दीन बरनी", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "जियाउद्दीन बरनी",
+        "explanation": "जियाउद्दीन बरनी दिल्ली सल्तनत के एक मुस्लिम राजनीतिक विचारक थे। उन्होंने 'तारीख-ए-फिरोज शाही' लिखा, जो एक प्रमुख ऐतिहासिक कृति है जिसमें गयासुद्दीन बलबन के शासनकाल से लेकर फिरोज शाह तुगलक के पहले छह वर्षों तक के भारत के इतिहास का विस्तृत वर्णन है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000049",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'तबाकत-ए-नासिरी' के लेखक कौन हैं?",
+        "options": ["मिन्हाज-उस-सिराज", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "मिन्हाज-उस-सिराज",
+        "explanation": "'तबाकत-ए-नासिरी' 1260 में मिन्हाज-उस-सिराज द्वारा लिखित इस्लामी दुनिया का एक विस्तृत इतिहास है। यह दिल्ली सल्तनत के प्रारंभिक इतिहास की जानकारी का एक महत्वपूर्ण स्रोत है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000050",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'तारीख-ए-यामिनी' के लेखक कौन हैं?",
+        "options": ["अल-उत्बी", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "अल-उत्बी",
+        "explanation": "'तारीख-ए-यामिनी' अल-उत्बी द्वारा लिखित एक अरबी इतिहास है। यह सुबुक्तगीन और उनके बेटे महमूद गजनवी के शासनकाल का विवरण प्रदान करता है, जिसमें उनके शुरुआती विजय अभियानों का विस्तार से वर्णन है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000001",
+        "subject": "History",
+        "question": "‘अर्थशास्त्र’ के लेखक कौन हैं?",
+        "options": ["कौटिल्य", "कालिदास", "बाणभट्ट", "वेद व्यास"],
+        "answer": "कौटिल्य",
+        "explanation": "कौटिल्य (जिन्हें चाणक्य के नाम से भी जाना जाता है) ने 'अर्थशास्त्र' की रचना की थी, जो शासनकला, आर्थिक नीति और सैन्य रणनीति पर एक अत्यधिक प्रभावशाली प्राचीन भारतीय ग्रंथ है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000002",
+        "subject": "History",
+        "question": "‘राजतरंगिणी’ के लेखक कौन हैं?",
+        "options": ["कल्हण", "बाणभट्ट", "कालिदास", "भास"],
+        "answer": "कल्हण",
+        "explanation": "12वीं सदी के कश्मीरी इतिहासकार कल्हण ने 'राजतरंगिणी' लिखी, जो एक पद्यात्मक ऐतिहासिक ग्रंथ है और कश्मीर के इतिहास के बारे में बहुमूल्य अंतर्दृष्टि प्रदान करता है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000003",
+        "subject": "History",
+        "question": "‘हर्षचरित’ के लेखक कौन हैं?",
+        "options": ["बाणभट्ट", "कालिदास", "भास", "विषाखदत्त"],
+        "answer": "बाणभट्ट",
+        "explanation": "राजा हर्ष के दरबारी कवि बाणभट्ट ने 'हर्षचरित' लिखा, जो एक जीवनी संबंधी कृति है और हर्ष के शासनकाल के लिए एक प्रमुख ऐतिहासिक स्रोत के रूप में कार्य करती है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000004",
+        "subject": "History",
+        "question": "‘मेघदूत’ के लेखक कौन हैं?",
+        "options": ["कालिदास", "भास", "बाणभट्ट", "वेद व्यास"],
+        "answer": "कालिदास",
+        "explanation": "कालिदास ने 'मेघदूत' लिखा था, जो 111 श्लोकों से बना एक गीतिकाव्य है जो संस्कृत साहित्य की एक पहचान बन गया है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000005",
+        "subject": "History",
+        "question": "‘अभिज्ञान शाकुंतलम्’ किसने लिखा?",
+        "options": ["कालिदास", "भास", "बाणभट्ट", "विषाखदत्त"],
+        "answer": "कालिदास",
+        "explanation": "कालिदास 'अभिज्ञान शाकुंतलम्' के प्रसिद्ध लेखक हैं, जो महाकाव्य महाभारत से राजा दुष्यंत और शकुंतला की कहानी का नाटकीय रूपांतरण करता है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000006",
+        "subject": "History",
+        "question": "‘गीत गोविंद’ के रचयिता कौन हैं?",
+        "options": ["जयदेव", "कालिदास", "भास", "बाणभट्ट"],
+        "answer": "जयदेव",
+        "explanation": "12वीं सदी के कवि जयदेव ने 'गीत गोविंद' लिखा था, एक ऐसी रचना जो भगवान कृष्ण और गोपियों, विशेषकर राधा के बीच के संबंधों को दर्शाती है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000007",
+        "subject": "History",
+        "question": "‘नीतिशतक’ के लेखक कौन हैं?",
+        "options": ["भर्तृहरि", "कालिदास", "बाणभट्ट", "भास"],
+        "answer": "भर्तृहरि",
+        "explanation": "संस्कृत कवि और दार्शनिक भर्तृहरि ने 'नीतिशतक' की रचना की, जो नैतिक व्यवहार, नैतिकता और सही आचरण पर केंद्रित सौ श्लोकों का एक प्रसिद्ध संग्रह है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000008",
+        "subject": "History",
+        "question": "‘पंचतंत्र’ के लेखक माने जाते हैं?",
+        "options": ["विष्णु शर्मा", "कालिदास", "भास", "बाणभट्ट"],
+        "answer": "विष्णु शर्मा",
+        "explanation": "विष्णु शर्मा 'पंचतंत्र' के महान लेखक हैं, जो प्राचीन भारतीय पशु कथाओं का एक संग्रह है जिसे युवा राजकुमारों को राजनीति विज्ञान और सांसारिक ज्ञान के सिद्धांत सिखाने के लिए बनाया गया था।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000009",
+        "subject": "History",
+        "question": "‘हितोपदेश’ के लेखक कौन हैं?",
+        "options": ["नारायण पंडित", "कालिदास", "भास", "बाणभट्ट"],
+        "answer": "नारायण पंडित",
+        "explanation": "नारायण पंडित 'हितोपदेश' के लेखक हैं, जो संस्कृत कथाओं का एक प्रसिद्ध संग्रह है, जो पंचतंत्र से काफी प्रेरित है और सांसारिक ज्ञान के सिद्धांतों को व्यक्त करता है।"
+      },
+      {
+        "question_id": "his_quiz_ch_1_qst000010",
+        "subject": "History",
+        "question": "‘मुद्राराक्षस’ के लेखक कौन हैं?",
+        "options": ["विषाखदत्त", "कालिदास", "भास", "बाणभट्ट"],
+        "answer": "विषाखदत्त",
+        "explanation": "विशाखदत्त ने 'मुद्राराक्षस' लिखा, जो एक ऐतिहासिक संस्कृत नाटक है जो चाणक्य की राजनीतिक सफलता और चंद्रगुप्त मौर्य के उत्थान का वर्णन करता है।"
+      }
+    ]
+  },
+  {
+    "test_id": "his_quiz_00002",
+    "exam_type": ["Other"],
+    "status": "old",
+    "subject": "History",
+    "hindi_subject": "इतिहास",
+    "test_name": "Practice Set 3",
+    "hindi_test_name": "Practice Set 3",
+    "total_question": 30,
+    "topics": ["Historical Sources - Part 1"],
+    "hindi_topics": ["ऐतिहासिक स्रोत - भाग 1"],
+    "question": [
+      {
+        "question_id": "his_quiz_ques_000051",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which of the following is a literary source of ancient Indian history?",
+        "options": ["Inscription", "Archaeological remains", "Vedas", "Coins"],
+        "answer": "Vedas",
+        "explanation": "The Vedas are ancient sacred texts of Hinduism and represent a primary literary source for understanding early Indian history and Vedic society."
+      },
+      {
+        "question_id": "his_quiz_ques_000052",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which among the following is not a type of archaeological source?",
+        "options": ["Tools", "Coins", "Inscriptions", "Poetry"],
+        "answer": "Poetry",
+        "explanation": "Poetry is a form of literature and falls under literary sources, whereas tools, coins, and inscriptions are physical artifacts classified as archaeological sources."
+      },
+      {
+        "question_id": "his_quiz_ques_000053",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who wrote the Indica, an important foreign account about India?",
+        "options": ["Megasthenes", "Faxian", "Al-Beruni", "Pliny"],
+        "answer": "Megasthenes",
+        "explanation": "'Indica' was written by the ancient Greek historian and diplomat Megasthenes, who served as an ambassador in the court of Chandragupta Maurya."
+      },
+      {
+        "question_id": "his_quiz_ques_000054",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which is considered the oldest Veda?",
+        "options": ["Rigveda", "Samaveda", "Yajurveda", "Atharvaveda"],
+        "answer": "Rigveda",
+        "explanation": "The Rigveda is the oldest of the four Vedas and is considered one of the oldest extant texts in any Indo-European language, composed around 1500–1200 BCE."
+      },
+      {
+        "question_id": "his_quiz_ques_000055",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which is the official law book during the Gupta period?",
+        "options": [
+          "Manusmriti",
+          "Yajnavalkya Smriti",
+          "Arthashastra",
+          "Ramayana"
+        ],
+        "answer": "Yajnavalkya Smriti",
+        "explanation": "The Yajnavalkya Smriti is a prominent Hindu legal text (Dharmashastra) that became highly influential and served as the guiding law book during the Gupta Empire."
+      },
+      {
+        "question_id": "his_quiz_ques_000056",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which dynasty's history is recorded in inscriptions found at Allahabad Pillar?",
+        "options": ["Maurya", "Gupta", "Nanda", "Sunga"],
+        "answer": "Gupta",
+        "explanation": "The Allahabad Pillar inscription, also known as the Prayag Prashasti, was composed by Harishena and details the military conquests of the Gupta emperor Samudragupta."
+      },
+      {
+        "question_id": "his_quiz_ques_000057",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which language was mostly used for Ashokan inscriptions?",
+        "options": ["Sanskrit", "Prakrit", "Pali", "Hindi"],
+        "answer": "Prakrit",
+        "explanation": "Most of Emperor Ashoka's edicts were written in Prakrit, the common language of the people, using the Brahmi script, making them easily understandable to the masses."
+      },
+      {
+        "question_id": "his_quiz_ques_000058",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "The earliest evidence of writing in India was found on which objects?",
+        "options": ["Palm leaves", "Bamboo", "Seals", "Papyrus"],
+        "answer": "Seals",
+        "explanation": "The earliest evidence of writing in the Indian subcontinent is found on the steatite seals of the Indus Valley Civilization, featuring the yet-undeciphered Indus script."
+      },
+      {
+        "question_id": "his_quiz_ques_000059",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which source gives information about the Mauryan Empire and its administration?",
+        "options": ["Ramayana", "Arthashastra", "Mahabharata", "Rigveda"],
+        "answer": "Arthashastra",
+        "explanation": "The 'Arthashastra', authored by Chanakya (Kautilya), is an invaluable ancient treatise that provides detailed insights into the administration, economy, and military strategy of the Mauryan Empire."
+      },
+      {
+        "question_id": "his_quiz_ques_000060",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who is known as the 'Father of Indian Archaeology'?",
+        "options": [
+          "Alexander Cunningham",
+          "John Marshall",
+          "R.D. Banerjee",
+          "Mortimer Wheeler"
+        ],
+        "answer": "Alexander Cunningham",
+        "explanation": "Sir Alexander Cunningham, a British army engineer, founded the Archaeological Survey of India (ASI) in 1861 and is thus renowned as the 'Father of Indian Archaeology'."
+      },
+      {
+        "question_id": "his_quiz_ques_000061",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which foreign traveler visited India during Harsha's reign?",
+        "options": ["Hiuen Tsang", "Megasthenes", "Al-Beruni", "Faxian"],
+        "answer": "Hiuen Tsang",
+        "explanation": "The Chinese Buddhist monk and scholar Hiuen Tsang (Xuanzang) visited India during the reign of King Harsha and left a detailed account of the political and social conditions of the time."
+      },
+      {
+        "question_id": "his_quiz_ques_000062",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "The Brahmi script was deciphered by whom?",
+        "options": [
+          "James Prinsep",
+          "William Jones",
+          "Max Muller",
+          "John Marshall"
+        ],
+        "answer": "James Prinsep",
+        "explanation": "James Prinsep, an English scholar and antiquary, successfully deciphered the Brahmi script in 1837, which unlocked the secrets of Ashokan edicts."
+      },
+      {
+        "question_id": "his_quiz_ques_000063",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which inscriptions provide details about Kalinga War?",
+        "options": [
+          "Rock Edict XIII",
+          "Rock Edict VII",
+          "Pillar Edict II",
+          "Stone Edict V"
+        ],
+        "answer": "Rock Edict XIII",
+        "explanation": "Ashoka's Major Rock Edict XIII is a crucial historical source as it vividly describes the devastation of the Kalinga War and Ashoka's subsequent remorse and conversion to Dhamma."
+      },
+      {
+        "question_id": "his_quiz_ques_000064",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which of the following is a numismatic source?",
+        "options": ["Coins", "Paintings", "Literature", "Temples"],
+        "answer": "Coins",
+        "explanation": "Numismatics is the study of coins and currencies. Ancient coins provide crucial evidence regarding the economy, trade, and chronology of ancient Indian kingdoms."
+      },
+      {
+        "question_id": "his_quiz_ques_000065",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "The Sangam literature provides historic information about which region?",
+        "options": ["Tamil Nadu", "Karnataka", "Punjab", "Bengal"],
+        "answer": "Tamil Nadu",
+        "explanation": "Sangam literature comprises ancient Tamil poems that serve as the primary source of history, culture, and society of ancient Tamilakam (modern-day Tamil Nadu and parts of Kerala)."
+      },
+      {
+        "question_id": "his_quiz_ques_000066",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Panini’s Ashtadhyayi is a grammatical text of which language?",
+        "options": ["Sanskrit", "Pali", "Prakrit", "Arabic"],
+        "answer": "Sanskrit",
+        "explanation": "'Ashtadhyayi', composed by the ancient scholar Panini, is a foundational text that systematically lays out the grammatical rules of the Sanskrit language."
+      },
+      {
+        "question_id": "his_quiz_ques_000067",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the founder of the Nanda dynasty?",
+        "options": [
+          "Mahapadmananda",
+          "Chandragupta Maurya",
+          "Ashoka",
+          "Bindusara"
+        ],
+        "answer": "Mahapadmananda",
+        "explanation": "Mahapadma Nanda was the first emperor of the Nanda dynasty of ancient India, having overthrown the Shishunaga dynasty to establish his powerful empire in Magadha."
+      },
+      {
+        "question_id": "his_quiz_ques_000068",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who among the following is credited for the excavations at Harappa?",
+        "options": [
+          "Daya Ram Sahni",
+          "John Marshall",
+          "R.D. Banerjee",
+          "Mortimer Wheeler"
+        ],
+        "answer": "Daya Ram Sahni",
+        "explanation": "The first extensive excavations at Harappa, a key site of the Indus Valley Civilization, were led by Indian archaeologist Daya Ram Sahni in 1921."
+      },
+      {
+        "question_id": "his_quiz_ques_000069",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which text refers to 16 Mahajanapadas?",
+        "options": ["Anguttara Nikaya", "Mahabharata", "Rigveda", "Ramayana"],
+        "answer": "Anguttara Nikaya",
+        "explanation": "The 'Anguttara Nikaya', a major Buddhist scripture, prominently lists the 16 great kingdoms or republics (Mahajanapadas) that existed in ancient India during the 6th century BCE."
+      },
+      {
+        "question_id": "his_quiz_ques_000070",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who wrote ‘Prithviraj Raso’?",
+        "options": [
+          "Chand Bardai",
+          "Amir Khusrau",
+          "Malik Muhammad Jayasi",
+          "Abul Fazl"
+        ],
+        "answer": "Chand Bardai",
+        "explanation": "'Prithviraj Raso' is a famous epic poem written by Chand Bardai, detailing the life, valor, and exploits of the 12th-century Rajput king Prithviraj Chauhan."
+      },
+      {
+        "question_id": "his_quiz_ques_000071",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which is not a prehistoric archaeological source?",
+        "options": ["Stone tools", "Seals", "Pottery", "Newspapers"],
+        "answer": "Newspapers",
+        "explanation": "Prehistoric times refer to the period before the invention of writing. Therefore, newspapers, which are modern written records, cannot be a prehistoric source."
+      },
+      {
+        "question_id": "his_quiz_ques_000072",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which literature gives information about Vedic society?",
+        "options": ["Vedas", "Jataka tales", "Manusmriti", "Ramayana"],
+        "answer": "Vedas",
+        "explanation": "The Vedas (Rigveda, Samaveda, Yajurveda, and Atharvaveda) are the fundamental literary sources that provide detailed insights into the religion, society, and philosophy of the Vedic period."
+      },
+      {
+        "question_id": "his_quiz_ques_000073",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which inscription mention the victories of Samudragupta?",
+        "options": [
+          "Allahabad Pillar Inscription",
+          "Junagarh Inscription",
+          "Girnar Inscription",
+          "Mehrauli Inscription"
+        ],
+        "answer": "Allahabad Pillar Inscription",
+        "explanation": "The Allahabad Pillar Inscription (Prayag Prashasti), composed by his court poet Harishena, is the primary source detailing the extensive military conquests of Samudragupta."
+      },
+      {
+        "question_id": "his_quiz_ques_000074",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who wrote 'Rajatarangini'?",
+        "options": ["Kalhana", "Banabhatta", "Chand Bardai", "Tulsidas"],
+        "answer": "Kalhana",
+        "explanation": "'Rajatarangini' (The River of Kings) is a historical chronicle of early India, particularly Kashmir, written in Sanskrit by the Kashmiri historian Kalhana in the 12th century."
+      },
+      {
+        "question_id": "his_quiz_ques_000075",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which of the following was not used by the people of Indus Valley Civilization?",
+        "options": ["Iron", "Copper", "Gold", "Bronze"],
+        "answer": "Iron",
+        "explanation": "The Indus Valley Civilization was a Bronze Age culture. Its people widely used copper and bronze, but iron was not discovered or used in the Indian subcontinent until much later."
+      },
+      {
+        "question_id": "his_quiz_ques_000076",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the first foreign ambassador in Chandragupta Maurya’s court?",
+        "options": ["Megasthenes", "Faxian", "Al-Beruni", "Pliny"],
+        "answer": "Megasthenes",
+        "explanation": "Megasthenes was sent by the Hellenistic king Seleucus I Nicator as an ambassador to the court of Chandragupta Maurya, making him one of the earliest recorded foreign envoys in India."
+      },
+      {
+        "question_id": "his_quiz_ques_000077",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who authored Arthashastra?",
+        "options": ["Kautilya", "Panini", "Valmiki", "Vishwamitra"],
+        "answer": "Kautilya",
+        "explanation": "'Arthashastra', the classic Indian treatise on statecraft, economic policy, and military strategy, was authored by Kautilya, also known as Chanakya or Vishnugupta."
+      },
+      {
+        "question_id": "his_quiz_ques_000078",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "What is the main source of information about Ashoka’s reign?",
+        "options": ["Inscriptions", "Coins", "Sculptures", "Paintings"],
+        "answer": "Inscriptions",
+        "explanation": "The numerous rock and pillar edicts (inscriptions) erected by Emperor Ashoka across his empire are the most authentic and direct sources of information about his reign and policies."
+      },
+      {
+        "question_id": "his_quiz_ques_000079",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which Buddhist text contains Jataka tales?",
+        "options": [
+          "Khuddaka Nikaya",
+          "Digha Nikaya",
+          "Majjhima Nikaya",
+          "Samyutta Nikaya"
+        ],
+        "answer": "Khuddaka Nikaya",
+        "explanation": "The Jataka tales, a voluminous body of literature concerning the previous births of Gautama Buddha, are a part of the Khuddaka Nikaya in the Pali Canon (Sutta Pitaka)."
+      },
+      {
+        "question_id": "his_quiz_ques_000080",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which foreign account provides details of Indian society during Chandragupta II?",
+        "options": ["Faxian", "Pliny", "Megasthenes", "Hiuen Tsang"],
+        "answer": "Faxian",
+        "explanation": "Faxian (Fa-Hien), a Chinese Buddhist pilgrim, visited India during the reign of Chandragupta II (Vikramaditya) and recorded valuable observations about the prosperity and society of the Gupta Empire."
+      }
+    ],
+    "hindi_question": [
+      {
+        "question_id": "his_quiz_ques_000051",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "निम्नलिखित में से कौन प्राचीन भारतीय इतिहास का साहित्यिक स्रोत है?",
+        "options": ["शिलालेख", "पुरातात्विक अवशेष", "वेद", "सिक्के"],
+        "answer": "वेद",
+        "explanation": "वेद हिंदू धर्म के प्राचीन पवित्र ग्रंथ हैं और प्रारंभिक भारतीय इतिहास और वैदिक समाज को समझने के लिए एक प्राथमिक साहित्यिक स्रोत का प्रतिनिधित्व करते हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000052",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "निम्नलिखित में से कौन पुरातात्विक स्रोत का एक प्रकार नहीं है?",
+        "options": ["औजार", "सिक्के", "शिलालेख", "कविता"],
+        "answer": "कविता",
+        "explanation": "कविता साहित्य का एक रूप है और साहित्यिक स्रोतों के अंतर्गत आती है, जबकि उपकरण, सिक्के और शिलालेख पुरातात्विक स्रोतों के रूप में वर्गीकृत भौतिक कलाकृतियाँ हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000053",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत के बारे में एक महत्वपूर्ण विदेशी विवरण 'इंडिका' किसने लिखा था?",
+        "options": ["मेगस्थनीज", "फ़ाह्यान", "अल-बिरूनी", "प्लिनी"],
+        "answer": "मेगस्थनीज",
+        "explanation": "'इंडिका' प्राचीन यूनानी इतिहासकार और राजनयिक मेगस्थनीज द्वारा लिखी गई थी, जिन्होंने चंद्रगुप्त मौर्य के दरबार में राजदूत के रूप में कार्य किया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000054",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "सबसे पुराना वेद किसे माना जाता है?",
+        "options": ["ऋग्वेद", "सामवेद", "यजुर्वेद", "अथर्ववेद"],
+        "answer": "ऋग्वेद",
+        "explanation": "ऋग्वेद चारों वेदों में सबसे पुराना है और इसे किसी भी इंडो-यूरोपीय भाषा में सबसे पुराने मौजूदा ग्रंथों में से एक माना जाता है, जिसकी रचना लगभग 1500-1200 ईसा पूर्व हुई थी।"
+      },
+      {
+        "question_id": "his_quiz_ques_000055",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "गुप्त काल के दौरान आधिकारिक कानून की पुस्तक कौन सी थी?",
+        "options": ["मनुस्मृति", "याज्ञवल्क्य स्मृति", "अर्थशास्त्र", "रामायण"],
+        "answer": "याज्ञवल्क्य स्मृति",
+        "explanation": "याज्ञवल्क्य स्मृति एक प्रमुख हिंदू कानूनी ग्रंथ (धर्मशास्त्र) है जो अत्यधिक प्रभावशाली हो गया था और गुप्त साम्राज्य के दौरान मार्गदर्शक कानून पुस्तक के रूप में कार्य करता था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000056",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "इलाहाबाद स्तंभ में मिले शिलालेखों में किस राजवंश का इतिहास दर्ज है?",
+        "options": ["मौर्य", "गुप्त", "नंद", "शुंग"],
+        "answer": "गुप्त",
+        "explanation": "इलाहाबाद स्तंभ शिलालेख, जिसे प्रयाग प्रशस्ति के रूप में भी जाना जाता है, हरिषेण द्वारा रचित था और गुप्त सम्राट समुद्रगुप्त की सैन्य विजय का विवरण देता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000057",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "अशोक के शिलालेखों में अधिकतर कौन सी भाषा प्रयोग की गई थी?",
+        "options": ["संस्कृत", "प्राकृत", "पाली", "हिंदी"],
+        "answer": "प्राकृत",
+        "explanation": "सम्राट अशोक के अधिकांश शिलालेख प्राकृत (लोगों की आम भाषा) में ब्राह्मी लिपि का उपयोग करके लिखे गए थे, जिससे वे जनता के लिए आसानी से समझ में आ सकें।"
+      },
+      {
+        "question_id": "his_quiz_ques_000058",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत में लेखन का सबसे पहला प्रमाण किन वस्तुओं पर पाया गया था?",
+        "options": ["ताड़ के पत्ते", "बाँस", "मुहरें", "पैपाइरस"],
+        "answer": "मुहरें",
+        "explanation": "भारतीय उपमहाद्वीप में लेखन का सबसे पहला प्रमाण सिंधु घाटी सभ्यता की मुहरों पर पाया जाता है, जिनमें अभी तक न पढ़ी जा सकी सिंधु लिपि मौजूद है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000059",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा स्रोत मौर्य साम्राज्य और उसके प्रशासन के बारे में जानकारी देता है?",
+        "options": ["रामायण", "अर्थशास्त्र", "महाभारत", "ऋग्वेद"],
+        "answer": "अर्थशास्त्र",
+        "explanation": "चाणक्य (कौटिल्य) द्वारा लिखित 'अर्थशास्त्र' एक अमूल्य प्राचीन ग्रंथ है जो मौर्य साम्राज्य के प्रशासन, अर्थव्यवस्था और सैन्य रणनीति के बारे में विस्तृत अंतर्दृष्टि प्रदान करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000060",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किसे 'भारतीय पुरातत्व का जनक' कहा जाता है?",
+        "options": [
+          "अलेक्जेंडर कनिंघम",
+          "जॉन मार्शल",
+          "आर.डी. बनर्जी",
+          "मोर्टिमर व्हीलर"
+        ],
+        "answer": "अलेक्जेंडर कनिंघम",
+        "explanation": "एक ब्रिटिश सेना इंजीनियर, सर अलेक्जेंडर कनिंघम ने 1861 में भारतीय पुरातत्व सर्वेक्षण (ASI) की स्थापना की थी, इसलिए उन्हें 'भारतीय पुरातत्व का जनक' कहा जाता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000061",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "हर्ष के शासनकाल के दौरान किस विदेशी यात्री ने भारत का दौरा किया था?",
+        "options": ["ह्वेन त्सांग", "मेगस्थनीज", "अल-बिरूनी", "फ़ाह्यान"],
+        "answer": "ह्वेन त्सांग",
+        "explanation": "चीनी बौद्ध भिक्षु और विद्वान ह्वेन त्सांग (ज़ुआनज़ांग) ने राजा हर्ष के शासनकाल के दौरान भारत का दौरा किया और उस समय की राजनीतिक और सामाजिक स्थितियों का विस्तृत विवरण छोड़ा।"
+      },
+      {
+        "question_id": "his_quiz_ques_000062",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "ब्राह्मी लिपि को किसके द्वारा समझा गया (डिक्रिप्ट किया गया) था?",
+        "options": [
+          "जेम्स प्रिंसेप",
+          "विलियम जोन्स",
+          "मैक्स मुलर",
+          "जॉन मार्शल"
+        ],
+        "answer": "जेम्स प्रिंसेप",
+        "explanation": "एक अंग्रेजी विद्वान जेम्स प्रिंसेप ने 1837 में सफलतापूर्वक ब्राह्मी लिपि को पढ़ा (डिक्रिप्ट किया), जिससे अशोक के शिलालेखों के रहस्य खुल गए।"
+      },
+      {
+        "question_id": "his_quiz_ques_000063",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा शिलालेख कलिंग युद्ध के बारे में विवरण प्रदान करता है?",
+        "options": [
+          "शिलालेख XIII",
+          "शिलालेख VII",
+          "स्तंभ लेख II",
+          "पत्थर लेख V"
+        ],
+        "answer": "शिलालेख XIII",
+        "explanation": "अशोक का प्रमुख शिलालेख XIII एक महत्वपूर्ण ऐतिहासिक स्रोत है क्योंकि यह कलिंग युद्ध की तबाही और उसके बाद अशोक के पश्चाताप और धम्म में परिवर्तन का स्पष्ट रूप से वर्णन करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000064",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "निम्नलिखित में से कौन सा एक मुद्राशास्त्रीय स्रोत है?",
+        "options": ["सिक्के", "चित्रकला", "साहित्य", "मंदिर"],
+        "answer": "सिक्के",
+        "explanation": "मुद्राशास्त्र (Numismatics) सिक्कों और मुद्राओं का अध्ययन है। प्राचीन सिक्के प्राचीन भारतीय साम्राज्यों की अर्थव्यवस्था, व्यापार और कालक्रम के बारे में महत्वपूर्ण प्रमाण प्रदान करते हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000065",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "संगम साहित्य किस क्षेत्र के बारे में ऐतिहासिक जानकारी प्रदान करता है?",
+        "options": ["तमिलनाडु", "कर्नाटक", "पंजाब", "बंगाल"],
+        "answer": "तमिलनाडु",
+        "explanation": "संगम साहित्य में प्राचीन तमिल कविताएँ शामिल हैं जो प्राचीन तमिलकम (आधुनिक तमिलनाडु और केरल के कुछ हिस्सों) के इतिहास, संस्कृति और समाज के प्राथमिक स्रोत के रूप में काम करती हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000066",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "पाणिनि की अष्टाध्यायी किस भाषा का व्याकरण ग्रंथ है?",
+        "options": ["संस्कृत", "पाली", "प्राकृत", "अरबी"],
+        "answer": "संस्कृत",
+        "explanation": "प्राचीन विद्वान पाणिनि द्वारा रचित 'अष्टाध्यायी' एक मूलभूत ग्रंथ है जो व्यवस्थित रूप से संस्कृत भाषा के व्याकरणिक नियमों को निर्धारित करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000067",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "नंद वंश का संस्थापक कौन था?",
+        "options": ["महापद्मनंद", "चंद्रगुप्त मौर्य", "अशोक", "बिंदुसारा"],
+        "answer": "महापद्मनंद",
+        "explanation": "महापद्मनंद प्राचीन भारत के नंद वंश के पहले सम्राट थे, जिन्होंने मगध में अपना शक्तिशाली साम्राज्य स्थापित करने के लिए शिशुनाग वंश को उखाड़ फेंका था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000068",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "निम्नलिखित में से किसे हड़प्पा में खुदाई का श्रेय दिया जाता है?",
+        "options": [
+          "दया राम साहनी",
+          "जॉन मार्शल",
+          "आर.डी. बनर्जी",
+          "मोर्टिमर व्हीलर"
+        ],
+        "answer": "दया राम साहनी",
+        "explanation": "सिंधु घाटी सभ्यता के एक प्रमुख स्थल हड़प्पा में पहली व्यापक खुदाई का नेतृत्व 1921 में भारतीय पुरातत्वविद् दया राम साहनी ने किया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000069",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा ग्रंथ 16 महाजनपदों का उल्लेख करता है?",
+        "options": ["अंगुत्तर निकाय", "महाभारत", "ऋग्वेद", "रामायण"],
+        "answer": "अंगुत्तर निकाय",
+        "explanation": "एक प्रमुख बौद्ध ग्रंथ, 'अंगुत्तर निकाय' 6ठी शताब्दी ईसा पूर्व के दौरान प्राचीन भारत में मौजूद 16 महान राज्यों या गणराज्यों (महाजनपदों) को प्रमुखता से सूचीबद्ध करता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000070",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "‘पृथ्वीराज रासो’ किसने लिखा था?",
+        "options": [
+          "चंद बरदाई",
+          "अमीर खुसरो",
+          "मलिक मुहम्मद जायसी",
+          "अबुल फज़ल"
+        ],
+        "answer": "चंद बरदाई",
+        "explanation": "'पृथ्वीराज रासो' चंद बरदाई द्वारा लिखित एक प्रसिद्ध महाकाव्य है, जो 12वीं शताब्दी के राजपूत राजा पृथ्वीराज चौहान के जीवन, वीरता और कारनामों का विवरण देता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000071",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा प्रागैतिहासिक पुरातात्विक स्रोत नहीं है?",
+        "options": [
+          "पत्थर के औजार",
+          "मुहरें",
+          "मिट्टी के बर्तन",
+          "समाचार पत्र"
+        ],
+        "answer": "समाचार पत्र",
+        "explanation": "प्रागैतिहासिक काल का तात्पर्य लेखन के आविष्कार से पहले की अवधि से है। इसलिए, समाचार पत्र (जो आधुनिक लिखित रिकॉर्ड हैं) प्रागैतिहासिक स्रोत नहीं हो सकते हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000072",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा साहित्य वैदिक समाज के बारे में जानकारी देता है?",
+        "options": ["वेद", "जातक कथाएं", "मनुस्मृति", "रामायण"],
+        "answer": "वेद",
+        "explanation": "वेद (ऋग्वेद, सामवेद, यजुर्वेद और अथर्ववेद) वे मौलिक साहित्यिक स्रोत हैं जो वैदिक काल के धर्म, समाज और दर्शन के बारे में विस्तृत जानकारी प्रदान करते हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000073",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा शिलालेख समुद्रगुप्त की जीत का उल्लेख करता है?",
+        "options": [
+          "इलाहाबाद स्तंभ शिलालेख",
+          "जूनागढ़ शिलालेख",
+          "गिरनार शिलालेख",
+          "मेहरौली शिलालेख"
+        ],
+        "answer": "इलाहाबाद स्तंभ शिलालेख",
+        "explanation": "अपने दरबारी कवि हरिषेण द्वारा रचित इलाहाबाद स्तंभ शिलालेख (प्रयाग प्रशस्ति), समुद्रगुप्त की व्यापक सैन्य विजय का विवरण देने वाला प्राथमिक स्रोत है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000074",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'राजतरंगिणी' किसने लिखी थी?",
+        "options": ["कल्हण", "बाणभट्ट", "चंद बरदाई", "तुलसीदास"],
+        "answer": "कल्हण",
+        "explanation": "'राजतरंगिणी' (राजाओं की नदी) प्रारंभिक भारत, विशेष रूप से कश्मीर का एक ऐतिहासिक वृत्तांत है, जिसे 12वीं शताब्दी में कश्मीरी इतिहासकार कल्हण ने संस्कृत में लिखा था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000075",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "सिंधु घाटी सभ्यता के लोगों द्वारा निम्नलिखित में से किसका उपयोग नहीं किया गया था?",
+        "options": ["लोहा", "तांबा", "सोना", "कांस्य"],
+        "answer": "लोहा",
+        "explanation": "सिंधु घाटी सभ्यता एक कांस्य युग की संस्कृति थी। इसके लोग बड़े पैमाने पर तांबे और कांसे का उपयोग करते थे, लेकिन भारतीय उपमहाद्वीप में बहुत बाद तक लोहे की खोज या उपयोग नहीं किया गया था।"
+      },
+      {
+        "question_id": "his_quiz_ques_000076",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "चंद्रगुप्त मौर्य के दरबार में पहला विदेशी राजदूत कौन था?",
+        "options": ["मेगस्थनीज", "फ़ाह्यान", "अल-बिरूनी", "प्लिनी"],
+        "answer": "मेगस्थनीज",
+        "explanation": "मेगस्थनीज को हेलेनिस्टिक राजा सेल्यूकस प्रथम निकेटर द्वारा चंद्रगुप्त मौर्य के दरबार में राजदूत के रूप में भेजा गया था, जिससे वह भारत में शुरुआती दर्ज विदेशी दूतों में से एक बन गया।"
+      },
+      {
+        "question_id": "his_quiz_ques_000077",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "अर्थशास्त्र के लेखक कौन हैं?",
+        "options": ["कौटिल्य", "पाणिनि", "वाल्मीकि", "विश्वामित्र"],
+        "answer": "कौटिल्य",
+        "explanation": "शासनकला, आर्थिक नीति और सैन्य रणनीति पर उत्कृष्ट भारतीय ग्रंथ 'अर्थशास्त्र' कौटिल्य द्वारा लिखा गया था, जिन्हें चाणक्य या विष्णुगुप्त के रूप में भी जाना जाता है।"
+      },
+      {
+        "question_id": "his_quiz_ques_000078",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "अशोक के शासनकाल के बारे में जानकारी का मुख्य स्रोत क्या है?",
+        "options": ["शिलालेख", "सिक्के", "मूर्तियां", "चित्रकला"],
+        "answer": "शिलालेख",
+        "explanation": "सम्राट अशोक द्वारा अपने पूरे साम्राज्य में स्थापित कई चट्टान और स्तंभ शिलालेख उनके शासनकाल और नीतियों के बारे में जानकारी के सबसे प्रामाणिक और प्रत्यक्ष स्रोत हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000079",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किस बौद्ध ग्रंथ में जातक कथाएँ शामिल हैं?",
+        "options": [
+          "खुद्दक निकाय",
+          "दीघ निकाय",
+          "मज्झिम निकाय",
+          "संयुक्त निकाय"
+        ],
+        "answer": "खुद्दक निकाय",
+        "explanation": "जातक कथाएँ, जो गौतम बुद्ध के पिछले जन्मों से संबंधित साहित्य का एक विशाल संग्रह है, पाली कैनन (सुत्त पिटक) में खुद्दक निकाय का एक हिस्सा हैं।"
+      },
+      {
+        "question_id": "his_quiz_ques_000080",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा विदेशी विवरण चंद्रगुप्त द्वितीय के दौरान भारतीय समाज का विवरण प्रदान करता है?",
+        "options": ["फ़ाह्यान", "प्लिनी", "मेगस्थनीज", "ह्वेन त्सांग"],
+        "answer": "फ़ाह्यान",
+        "explanation": "एक चीनी बौद्ध तीर्थयात्री, फ़ाह्यान (फ़ैक्सियन) ने चंद्रगुप्त द्वितीय (विक्रमादित्य) के शासनकाल के दौरान भारत का दौरा किया और गुप्त साम्राज्य की समृद्धि और समाज के बारे में बहुमूल्य अवलोकन दर्ज किए।"
+      }
+    ]
+  }
+]

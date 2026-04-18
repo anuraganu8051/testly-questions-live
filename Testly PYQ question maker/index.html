@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Exam Player</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="testTitle"></h1>
+
+      <div class="top-bar">
+        <div>
+          <select id="subjectDropdown"></select>
+          <select id="language"></select>
+        </div>
+        <span id="questionCount"></span>
+      </div>
+
+      <div id="quiz"></div>
+    </div>
+
+    <!-- KaTeX -->
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+    ></script>
+
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+    ></script>
+
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/mhchem.min.js"
+    ></script>
+
+    <script src="/images/imageMap.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
