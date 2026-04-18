@@ -1,3 +1,603 @@
 [
- 
+  {
+    "test_id": "his_quiz_00003",
+    "exam_type": ["Other"],
+    "status": "old",
+    "subject": "History",
+    "hindi_subject": "इतिहास",
+    "test_name": "Practice Set 4",
+    "hindi_test_name": "Practice Set 4",
+    "total_question": 30,
+    "topics": ["Historical Sources - Part 2"],
+    "hindi_topics": ["ऐतिहासिक स्रोत - भाग 2"],
+    "question": [
+      {
+        "question_id": "his_quiz_ques_000101",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which type of source includes artifacts found at excavation sites?",
+        "options": ["Archaeological", "Literary", "Numismatic", "Epigraphic"],
+        "answer": "Archaeological"
+      },
+      {
+        "question_id": "his_quiz_ques_000102",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which ancient text is a legal code from India?",
+        "options": ["Manusmriti", "Ramayana", "Arthashastra", "Rigveda"],
+        "answer": "Manusmriti"
+      },
+      {
+        "question_id": "his_quiz_ques_000103",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Epigraphy is the study of what?",
+        "options": ["Inscriptions", "Coins", "Pottery", "Manuscripts"],
+        "answer": "Inscriptions"
+      },
+      {
+        "question_id": "his_quiz_ques_000104",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "The earliest inscriptions in India used which script?",
+        "options": ["Brahmi", "Kharosthi", "Tamil", "Devanagari"],
+        "answer": "Brahmi"
+      },
+      {
+        "question_id": "his_quiz_ques_000105",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which ancient site is famous for prehistoric cave paintings?",
+        "options": ["Bhimbetka", "Halebidu", "Konark", "Sanchi"],
+        "answer": "Bhimbetka"
+      },
+      {
+        "question_id": "his_quiz_ques_000106",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which literature is related to Buddhist teachings?",
+        "options": ["Jataka tales", "Mahabharata", "Ramayana", "Manusmriti"],
+        "answer": "Jataka tales"
+      },
+      {
+        "question_id": "his_quiz_ques_000107",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Numismatics is the study of which kind of historical source?",
+        "options": ["Coins", "Inscriptions", "Literature", "Paintings"],
+        "answer": "Coins"
+      },
+      {
+        "question_id": "his_quiz_ques_000108",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which ruler’s reign is known majorly through the Allahabad Pillar inscription?",
+        "options": ["Samudragupta", "Ashoka", "Harsha", "Pulakeshin II"],
+        "answer": "Samudragupta"
+      },
+      {
+        "question_id": "his_quiz_ques_000109",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who composed the book ‘Rajatarangini’?",
+        "options": ["Kalhana", "Banabhatta", "Tulsidas", "Chand Bardai"],
+        "answer": "Kalhana"
+      },
+      {
+        "question_id": "his_quiz_ques_000110",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "The Hathigumpha inscription is related to which king?",
+        "options": [
+          "Kharavela",
+          "Ashoka",
+          "Samudragupta",
+          "Chandragupta Maurya"
+        ],
+        "answer": "Kharavela"
+      },
+      {
+        "question_id": "his_quiz_ques_000111",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which Buddhist text contains biographies of Buddha’s previous births?",
+        "options": ["Jataka", "Dhammapada", "Sutta Nipata", "Vinaya Pitaka"],
+        "answer": "Jataka"
+      },
+      {
+        "question_id": "his_quiz_ques_000112",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who was the first Surveyor General of the Archaeological Survey of India?",
+        "options": [
+          "Alexander Cunningham",
+          "James Burgess",
+          "James Prinsep",
+          "John Marshall"
+        ],
+        "answer": "Alexander Cunningham"
+      },
+      {
+        "question_id": "his_quiz_ques_000113",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which council led to the compilation of Buddhist Tripitakas?",
+        "options": [
+          "Third Council",
+          "First Council",
+          "Second Council",
+          "Fourth Council"
+        ],
+        "answer": "Third Council"
+      },
+      {
+        "question_id": "his_quiz_ques_000114",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which ancient Indian source is considered both religious and historical?",
+        "options": ["Vedas", "Ramayana", "Mahabharata", "All of these"],
+        "answer": "All of these"
+      },
+      {
+        "question_id": "his_quiz_ques_000115",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which of these is an example of a numismatic source?",
+        "options": [
+          "Gupta coins",
+          "Bhimbetka paintings",
+          "Prithviraj Raso",
+          "Ajanta Sculpture"
+        ],
+        "answer": "Gupta coins"
+      },
+      {
+        "question_id": "his_quiz_ques_000116",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "What is the primary source about Harappan Civilization?",
+        "options": [
+          "Excavations",
+          "Manuscripts",
+          "Foreign accounts",
+          "Primary literature"
+        ],
+        "answer": "Excavations"
+      },
+      {
+        "question_id": "his_quiz_ques_000117",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who published the decipherment of Brahmi script?",
+        "options": [
+          "James Prinsep",
+          "William Jones",
+          "Max Muller",
+          "John Marshall"
+        ],
+        "answer": "James Prinsep"
+      },
+      {
+        "question_id": "his_quiz_ques_000118",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which literary text provides information on Mahajanapadas?",
+        "options": [
+          "Anguttara Nikaya",
+          "Ramayana",
+          "Rigveda",
+          "Aitareya Brahmana"
+        ],
+        "answer": "Anguttara Nikaya"
+      },
+      {
+        "question_id": "his_quiz_ques_000119",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which of the following is NOT an archaeological source?",
+        "options": ["Coins", "Pottery", "Temples", "Legends"],
+        "answer": "Legends"
+      },
+      {
+        "question_id": "his_quiz_ques_000120",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which is the main source for the study of the Mauryan administration?",
+        "options": [
+          "Arthashastra",
+          "Prithviraj Raso",
+          "Mokshadharma",
+          "Vinaya Pitaka"
+        ],
+        "answer": "Arthashastra"
+      },
+      {
+        "question_id": "his_quiz_ques_000121",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who wrote 'Kitab-ul-Hind'?",
+        "options": ["Al-Beruni", "Al-Masudi", "Amir Khusrau", "Abul Fazl"],
+        "answer": "Al-Beruni"
+      },
+      {
+        "question_id": "his_quiz_ques_000122",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which aspect is covered by the inscriptions found at Sanchi?",
+        "options": [
+          "Religious donation details",
+          "Political treaties",
+          "Economic agreements",
+          "Foreign accounts"
+        ],
+        "answer": "Religious donation details"
+      },
+      {
+        "question_id": "his_quiz_ques_000123",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which inscription commemorates victories of Samudragupta?",
+        "options": [
+          "Allahabad Pillar",
+          "Girnar Inscription",
+          "Junagarh Rock",
+          "Hathigumpha Inscription"
+        ],
+        "answer": "Allahabad Pillar"
+      },
+      {
+        "question_id": "his_quiz_ques_000124",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Ashoka’s inscriptions are found in which language?",
+        "options": ["Prakrit", "Sanskrit", "Persian", "Hindi"],
+        "answer": "Prakrit"
+      },
+      {
+        "question_id": "his_quiz_ques_000125",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which ancient document gives insight into the society of South India?",
+        "options": ["Sangam literature", "Mahabharata", "Ramayana", "Puranas"],
+        "answer": "Sangam literature"
+      },
+      {
+        "question_id": "his_quiz_ques_000126",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which source gives earliest information about agriculture in prehistoric India?",
+        "options": ["Excavated tools", "Coins", "Paintings", "Literature"],
+        "answer": "Excavated tools"
+      },
+      {
+        "question_id": "his_quiz_ques_000127",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who discovered the ruins of Mohenjo Daro?",
+        "options": [
+          "R.D. Banerjee",
+          "John Marshall",
+          "Daya Ram Sahni",
+          "Alexander Cunningham"
+        ],
+        "answer": "R.D. Banerjee"
+      },
+      {
+        "question_id": "his_quiz_ques_000128",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Which ancient historian wrote about Alexander’s invasion?",
+        "options": ["Megasthenes", "Arrian", "Pliny", "Herodotus"],
+        "answer": "Arrian"
+      },
+      {
+        "question_id": "his_quiz_ques_000129",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Rock Edict XIII mentions which war?",
+        "options": [
+          "Kalinga war",
+          "Kurukshetra war",
+          "Battle of Plassey",
+          "Battle of Panipat"
+        ],
+        "answer": "Kalinga war"
+      },
+      {
+        "question_id": "his_quiz_ques_000130",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "Who wrote 'Tarikh-i-Firozshahi'?",
+        "options": [
+          "Zia-ud-din Barani",
+          "Abul Fazl",
+          "Banabhatta",
+          "Chand Bardai"
+        ],
+        "answer": "Zia-ud-din Barani"
+      }
+    ],
+    "hindi_question": [
+      {
+        "question_id": "his_quiz_ques_000101",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "उत्खनन स्थलों पर मिली कलाकृतियाँ किस प्रकार के स्रोत में शामिल हैं?",
+        "options": ["पुरातात्विक", "साहित्यिक", "मुद्राशास्त्रीय", "शिलालेखीय"],
+        "answer": "पुरातात्विक"
+      },
+      {
+        "question_id": "his_quiz_ques_000102",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा प्राचीन ग्रंथ भारत से एक कानूनी संहिता है?",
+        "options": ["मनुस्मृति", "रामायण", "अर्थशास्त्र", "ऋग्वेद"],
+        "answer": "मनुस्मृति"
+      },
+      {
+        "question_id": "his_quiz_ques_000103",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "पुरालेखशास्त्र (Epigraphy) किसका अध्ययन है?",
+        "options": ["शिलालेख", "सिक्के", "मिट्टी के बर्तन", "पांडुलिपियाँ"],
+        "answer": "शिलालेख"
+      },
+      {
+        "question_id": "his_quiz_ques_000104",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारत में शुरुआती शिलालेखों में किस लिपि का उपयोग किया गया था?",
+        "options": ["ब्राह्मी", "खरोष्ठी", "तमिल", "देवनागरी"],
+        "answer": "ब्राह्मी"
+      },
+      {
+        "question_id": "his_quiz_ques_000105",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा प्राचीन स्थल प्रागैतिहासिक गुफा चित्रों के लिए प्रसिद्ध है?",
+        "options": ["भीमबेटका", "हलेबिदु", "कोणार्क", "साँची"],
+        "answer": "भीमबेटका"
+      },
+      {
+        "question_id": "his_quiz_ques_000106",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा साहित्य बौद्ध शिक्षाओं से संबंधित है?",
+        "options": ["जातक कथाएँ", "महाभारत", "रामायण", "मनुस्मृति"],
+        "answer": "जातक कथाएँ"
+      },
+      {
+        "question_id": "his_quiz_ques_000107",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "मुद्राशास्त्र (Numismatics) किस प्रकार के ऐतिहासिक स्रोत का अध्ययन है?",
+        "options": ["सिक्के", "शिलालेख", "साहित्य", "चित्रकला"],
+        "answer": "सिक्के"
+      },
+      {
+        "question_id": "his_quiz_ques_000108",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किस शासक के शासनकाल को मुख्य रूप से इलाहाबाद स्तंभ शिलालेख से जाना जाता है?",
+        "options": ["समुद्रगुप्त", "अशोक", "हर्ष", "पुलकेशिन द्वितीय"],
+        "answer": "समुद्रगुप्त"
+      },
+      {
+        "question_id": "his_quiz_ques_000109",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "पुस्तक 'राजतरंगिणी' की रचना किसने की?",
+        "options": ["कल्हण", "बाणभट्ट", "तुलसीदास", "चंद बरदाई"],
+        "answer": "कल्हण"
+      },
+      {
+        "question_id": "his_quiz_ques_000110",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "हाथीगुम्फा शिलालेख किस राजा से संबंधित है?",
+        "options": ["खारवेल", "अशोक", "समुद्रगुप्त", "चंद्रगुप्त मौर्य"],
+        "answer": "खारवेल"
+      },
+      {
+        "question_id": "his_quiz_ques_000111",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किस बौद्ध ग्रंथ में बुद्ध के पिछले जन्मों की जीवनियाँ शामिल हैं?",
+        "options": ["जातक", "धम्मपद", "सुत्त निपात", "विनय पिटक"],
+        "answer": "जातक"
+      },
+      {
+        "question_id": "his_quiz_ques_000112",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "भारतीय पुरातत्व सर्वेक्षण (ASI) के पहले सर्वेयर जनरल कौन थे?",
+        "options": [
+          "अलेक्जेंडर कनिंघम",
+          "जेम्स बर्गेस",
+          "जेम्स प्रिंसेप",
+          "जॉन मार्शल"
+        ],
+        "answer": "अलेक्जेंडर कनिंघम"
+      },
+      {
+        "question_id": "his_quiz_ques_000113",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किस परिषद (संगति) के कारण बौद्ध त्रिपिटकों का संकलन हुआ?",
+        "options": ["तीसरी परिषद", "पहली परिषद", "दूसरी परिषद", "चौथी परिषद"],
+        "answer": "तीसरी परिषद"
+      },
+      {
+        "question_id": "his_quiz_ques_000114",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा प्राचीन भारतीय स्रोत धार्मिक और ऐतिहासिक दोनों माना जाता है?",
+        "options": ["वेद", "रामायण", "महाभारत", "ये सभी"],
+        "answer": "ये सभी"
+      },
+      {
+        "question_id": "his_quiz_ques_000115",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "इनमें से कौन सा मुद्राशास्त्रीय स्रोत का एक उदाहरण है?",
+        "options": [
+          "गुप्त सिक्के",
+          "भीमबेटका चित्रकला",
+          "पृथ्वीराज रासो",
+          "अजंता मूर्तिकला"
+        ],
+        "answer": "गुप्त सिक्के"
+      },
+      {
+        "question_id": "his_quiz_ques_000116",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "हड़प्पा सभ्यता के बारे में प्राथमिक स्रोत क्या है?",
+        "options": [
+          "उत्खनन",
+          "पांडुलिपियाँ",
+          "विदेशी विवरण",
+          "प्राथमिक साहित्य"
+        ],
+        "answer": "उत्खनन"
+      },
+      {
+        "question_id": "his_quiz_ques_000117",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "ब्राह्मी लिपि को समझने (डिक्रिप्ट करने) का प्रकाशन किसने किया?",
+        "options": [
+          "जेम्स प्रिंसेप",
+          "विलियम जोन्स",
+          "मैक्स मुलर",
+          "जॉन मार्शल"
+        ],
+        "answer": "जेम्स प्रिंसेप"
+      },
+      {
+        "question_id": "his_quiz_ques_000118",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा साहित्यिक ग्रंथ महाजनपदों के बारे में जानकारी प्रदान करता है?",
+        "options": ["अंगुत्तर निकाय", "रामायण", "ऋग्वेद", "ऐतरेय ब्राह्मण"],
+        "answer": "अंगुत्तर निकाय"
+      },
+      {
+        "question_id": "his_quiz_ques_000119",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "निम्नलिखित में से कौन सा पुरातात्विक स्रोत नहीं है?",
+        "options": ["सिक्के", "मिट्टी के बर्तन", "मंदिर", "किंवदंतियाँ"],
+        "answer": "किंवदंतियाँ"
+      },
+      {
+        "question_id": "his_quiz_ques_000120",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "मौर्य प्रशासन के अध्ययन का मुख्य स्रोत क्या है?",
+        "options": ["अर्थशास्त्र", "पृथ्वीराज रासो", "मोक्षधर्म", "विनय पिटक"],
+        "answer": "अर्थशास्त्र"
+      },
+      {
+        "question_id": "his_quiz_ques_000121",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'किताब-उल-हिंद' किसने लिखी?",
+        "options": ["अल-बिरूनी", "अल-मसूदी", "अमीर खुसरो", "अबुल फज़ल"],
+        "answer": "अल-बिरूनी"
+      },
+      {
+        "question_id": "his_quiz_ques_000122",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "साँची में मिले शिलालेखों में किस पहलू को शामिल किया गया है?",
+        "options": [
+          "धार्मिक दान का विवरण",
+          "राजनीतिक संधियाँ",
+          "आर्थिक समझौते",
+          "विदेशी विवरण"
+        ],
+        "answer": "धार्मिक दान का विवरण"
+      },
+      {
+        "question_id": "his_quiz_ques_000123",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा शिलालेख समुद्रगुप्त की विजयों का स्मरण कराता है?",
+        "options": [
+          "इलाहाबाद स्तंभ",
+          "गिरनार शिलालेख",
+          "जूनागढ़ चट्टान",
+          "हाथीगुम्फा शिलालेख"
+        ],
+        "answer": "इलाहाबाद स्तंभ"
+      },
+      {
+        "question_id": "his_quiz_ques_000124",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "अशोक के शिलालेख किस भाषा में पाए जाते हैं?",
+        "options": ["प्राकृत", "संस्कृत", "फ़ारसी", "हिंदी"],
+        "answer": "प्राकृत"
+      },
+      {
+        "question_id": "his_quiz_ques_000125",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा प्राचीन दस्तावेज़ दक्षिण भारत के समाज की अंतर्दृष्टि देता है?",
+        "options": ["संगम साहित्य", "महाभारत", "रामायण", "पुराण"],
+        "answer": "संगम साहित्य"
+      },
+      {
+        "question_id": "his_quiz_ques_000126",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "कौन सा स्रोत प्रागैतिहासिक भारत में कृषि के बारे में सबसे शुरुआती जानकारी देता है?",
+        "options": ["उत्खनित औजार", "सिक्के", "चित्रकला", "साहित्य"],
+        "answer": "उत्खनित औजार"
+      },
+      {
+        "question_id": "his_quiz_ques_000127",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "मोहनजोदड़ो के खंडहरों की खोज किसने की?",
+        "options": [
+          "आर.डी. बनर्जी",
+          "जॉन मार्शल",
+          "दया राम साहनी",
+          "अलेक्जेंडर कनिंघम"
+        ],
+        "answer": "आर.डी. बनर्जी"
+      },
+      {
+        "question_id": "his_quiz_ques_000128",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "किस प्राचीन इतिहासकार ने सिकंदर के आक्रमण के बारे में लिखा था?",
+        "options": ["मेगस्थनीज", "एरियन", "प्लिनी", "हेरोडोटस"],
+        "answer": "एरियन"
+      },
+      {
+        "question_id": "his_quiz_ques_000129",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "शिलालेख XIII में किस युद्ध का उल्लेख है?",
+        "options": [
+          "कलिंग युद्ध",
+          "कुरुक्षेत्र युद्ध",
+          "प्लासी का युद्ध",
+          "पानीपत का युद्ध"
+        ],
+        "answer": "कलिंग युद्ध"
+      },
+      {
+        "question_id": "his_quiz_ques_000130",
+        "exam_type": ["Other"],
+        "subject": "History",
+        "question": "'तारीख-ए-फिरोजशाही' किसने लिखी?",
+        "options": ["जिया-उद-दीन बरनी", "अबुल फज़ल", "बाणभट्ट", "चंद बरदाई"],
+        "answer": "जिया-उद-दीन बरनी"
+      }
+    ]
+  }
 ]
