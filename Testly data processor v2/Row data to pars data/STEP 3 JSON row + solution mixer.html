@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JSON Data Merger</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+        background: #f4f4f9;
+        margin: 0;
+      }
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-bottom: 15px;
+      }
+
+      textarea {
+        width: 100%;
+        height: 350px;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        font-family: monospace;
+        resize: vertical;
+        white-space: pre;
+      }
+      label {
+        font-weight: bold;
+        margin-bottom: 8px;
+        display: block;
+        color: #333;
+      }
+
+      .main-btn {
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 15px 20px;
+        cursor: pointer;
+        border-radius: 4px;
+        font-size: 18px;
+        width: 100%;
+        margin: 10px 0 25px 0;
+        font-weight: bold;
+        transition: background 0.2s;
+      }
+      .main-btn:hover {
+        background: #0056b3;
+      }
+
+      .output-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+      }
+      .output-header h3 {
+        margin: 0;
+      }
+
+      pre {
+        background: #272822;
+        color: #f8f8f2;
+        padding: 15px;
+        overflow-x: auto;
+        border-radius: 5px;
+        max-height: 600px;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        margin-top: 0;
+      }
+
+      .copy-btn {
+        background: #28a745;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        cursor: pointer;
+        border-radius: 4px;
+        font-weight: bold;
+        transition: background 0.2s;
+      }
+      .copy-btn:hover {
+        background: #218838;
+      }
+
+      .error-msg {
+        color: #dc3545;
+        font-weight: bold;
+        display: none;
+        margin-bottom: 15px;
+        text-align: center;
+        padding: 10px;
+        background: #f8d7da;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Question & Explanation JSON Merger</h2>
+      <p style="color: #666; margin-bottom: 20px">
+        Paste your two JSON arrays below. The tool will merge them based on
+        their matching <code>"id"</code>.
+      </p>
+
+      <div id="errorBox" class="error-msg"></div>
+
+      <div class="grid-2">
+        <!-- Input 1: Main Data -->
+        <div>
+          <label for="mainInput">1. Main Question JSON (Array):</label>
+          <textarea
+            id="mainInput"
+            placeholder='[\n  {\n    "id": "rrb_group_d_02_02_2026_shift_2_q1",\n    "question": "..."\n  }\n]'
+          ></textarea>
+        </div>
+
+        <!-- Input 2: Explanation Data -->
+        <div>
+          <label for="expInput">2. Explanation JSON (Array):</label>
+          <textarea
+            id="expInput"
+            placeholder='[\n  {\n    "id": "rrb_group_d_02_02_2026_shift_2_q1",\n    "difficulty": "moderate",\n    "tags": ["math"],\n    "explanation": "..."\n  }\n]'
+          ></textarea>
+        </div>
+      </div>
+
+      <button class="main-btn" onclick="mergeData()">Merge Data ↓</button>
+
+      <div class="output-header">
+        <h3>Merged Output JSON</h3>
+        <button id="copyBtn" class="copy-btn" onclick="copyJson()">
+          Copy JSON
+        </button>
+      </div>
+      <pre id="output">Your merged JSON will appear here...</pre>
+    </div>
+
+    <script>
+      let finalJsonText = "";
+
+      function mergeData() {
+        const mainText = document.getElementById("mainInput").value.trim();
+        const expText = document.getElementById("expInput").value.trim();
+        const errorBox = document.getElementById("errorBox");
+
+        // Reset Error Box
+        errorBox.style.display = "none";
+        errorBox.textContent = "";
+
+        if (!mainText || !expText) {
+          showError("Please paste JSON data into both input boxes.");
+          return;
+        }
+
+        try {
+          // Parse both JSON strings into Arrays
+          const mainArray = JSON.parse(mainText);
+          const expArray = JSON.parse(expText);
+
+          if (!Array.isArray(mainArray) || !Array.isArray(expArray)) {
+            showError(
+              "Both inputs must be valid JSON Arrays (starting with [ and ending with ]).",
+            );
+            return;
+          }
+
+          // Convert the Explanation array into a Dictionary/Map for incredibly fast lookups by ID
+          const expMap = {};
+          expArray.forEach((item) => {
+            if (item.id) {
+              expMap[item.id] = item;
+            }
+          });
+
+          // Merge the data
+          const mergedArray = mainArray.map((mainItem) => {
+            // Find the matching explanation by ID (or use an empty object if missing)
+            const matchedExp = expMap[mainItem.id] || {};
+
+            // Start building the combined object
+            let combinedItem = { ...mainItem };
+
+            // 1. Handle Subject ID (Takes it from Main, if missing takes from Explanation)
+            const finalSubjectId = mainItem.subject_id || matchedExp.subject_id;
+            if (finalSubjectId) {
+              combinedItem.subject_id = finalSubjectId;
+            }
+
+            // 2. Add Difficulty and Tags
+            if (matchedExp.difficulty) {
+              combinedItem.difficulty = matchedExp.difficulty;
+            }
+            if (matchedExp.tags) {
+              combinedItem.tags = matchedExp.tags;
+            }
+
+            // 3. Format "explanation" string into a flat "solution" string
+            if (matchedExp.explanation) {
+              combinedItem.solution = matchedExp.explanation;
+            } else if (!combinedItem.solution) {
+              // Ensure solution key exists even if there is no explanation
+              combinedItem.solution = "";
+            }
+
+            // Remove the temporary "explanation" key if it somehow got copied over
+            delete combinedItem.explanation;
+
+            return combinedItem;
+          });
+
+          // Display Success
+          finalJsonText = JSON.stringify(mergedArray, null, 4);
+          document.getElementById("output").textContent = finalJsonText;
+        } catch (e) {
+          showError(
+            "Invalid JSON detected. Please check your data for missing quotes or trailing commas. Error: " +
+              e.message,
+          );
+        }
+      }
+
+      function showError(msg) {
+        const errorBox = document.getElementById("errorBox");
+        errorBox.textContent = msg;
+        errorBox.style.display = "block";
+      }
+
+      function copyJson() {
+        if (!finalJsonText) {
+          alert("Nothing to copy! Please merge data first.");
+          return;
+        }
+
+        navigator.clipboard
+          .writeText(finalJsonText)
+          .then(() => {
+            const btn = document.getElementById("copyBtn");
+            btn.innerText = "Copied!";
+            btn.style.backgroundColor = "#1e7e34";
+
+            setTimeout(() => {
+              btn.innerText = "Copy JSON";
+              btn.style.backgroundColor = "#28a745";
+            }, 2000);
+          })
+          .catch((err) => {
+            alert("Failed to copy to clipboard.");
+          });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exam Data to JSON Parser</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+        background: #f4f4f9;
+      }
+      .container {
+        max-width: 900px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      textarea {
+        width: 100%;
+        height: 200px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 4px;
+        font-family: monospace;
+      }
+      input[type="text"],
+      input[type="number"] {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        border-radius: 4px;
+        margin-bottom: 15px;
+      }
+      label {
+        font-weight: bold;
+        margin-bottom: 5px;
+        display: block;
+      }
+      .main-btn {
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        cursor: pointer;
+        border-radius: 4px;
+        font-size: 16px;
+        width: 100%;
+        margin: 15px 0;
+        font-weight: bold;
+      }
+      .main-btn:hover {
+        background: #0056b3;
+      }
+      pre {
+        background: #272822;
+        color: #f8f8f2;
+        padding: 15px;
+        overflow-x: auto;
+        border-radius: 5px;
+        max-height: 500px;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+      }
+      .config-group {
+        background: #f8f9fa;
+        padding: 15px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #e9ecef;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+      .search-container {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 10px;
+        align-items: center;
+      }
+      .search-container input {
+        margin-bottom: 0;
+        flex-grow: 1;
+      }
+      mark {
+        background-color: #ffeb3b;
+        color: black;
+        padding: 0 2px;
+        border-radius: 2px;
+      }
+
+      /* New Copy Button Styles */
+      .copy-btn {
+        background: #28a745;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-weight: bold;
+      }
+      .copy-btn:hover {
+        background: #218838;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Raw Exam Data to Review JSON</h2>
+
+      <div class="config-group">
+        <label for="idPrefix">Constant ID Prefix:</label>
+        <input
+          type="text"
+          id="idPrefix"
+          value="rrb_group_d_02_02_2026_shift_2_q"
+          placeholder="e.g., rrb_group_d_02_02_2026_shift_2_q"
+        />
+
+        <div class="grid-2">
+          <div>
+            <label for="breakPoint">Question Break Point:</label>
+            <input
+              type="text"
+              id="breakPoint"
+              value="Q."
+              placeholder="e.g., Q."
+            />
+          </div>
+          <div>
+            <label for="startNum">Starting Question Number:</label>
+            <input type="number" id="startNum" value="1" />
+          </div>
+        </div>
+      </div>
+
+      <label for="rawInput"
+        >Paste Raw Data Here (Include "Section :" headers if possible):</label
+      >
+      <textarea
+        id="rawInput"
+        placeholder="Paste your raw exam text here..."
+      ></textarea>
+
+      <button class="main-btn" onclick="parseData()">
+        Convert to Flat JSON ↓
+      </button>
+
+      <div class="search-container">
+        <input
+          type="text"
+          id="searchJson"
+          placeholder="Live search in JSON..."
+          oninput="highlightJson()"
+        />
+        <!-- Added Copy Button -->
+        <button id="copyBtn" class="copy-btn" onclick="copyJson()">
+          Copy JSON
+        </button>
+      </div>
+      <pre id="output">JSON will appear here...</pre>
+    </div>
+
+    <script>
+      let currentJsonText = "";
+
+      function formatSubjectId(sectionName) {
+        return sectionName.trim().toLowerCase().replace(/\s+/g, "_");
+      }
+
+      function parseData() {
+        const input = document.getElementById("rawInput").value;
+        const idPrefix = document.getElementById("idPrefix").value.trim();
+        const breakPoint = document.getElementById("breakPoint").value || "Q.";
+        let qCounter = parseInt(document.getElementById("startNum").value) || 1;
+
+        const sectionBlocks = input.split(/Section\s*:/i);
+        let results = [];
+
+        const escapedBreakPoint = breakPoint.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          "\\$&",
+        );
+        const patternString =
+          escapedBreakPoint +
+          `\\s*(\\d[\\d\\s]*)?\\s*([\\s\\S]*?)Ans\\s+([\\s\\S]*?)Question Type\\s*:\\s*(\\w+)`;
+        const qPattern = new RegExp(patternString, "g");
+
+        sectionBlocks.forEach((block, index) => {
+          let currentSubject = null;
+
+          // Check if there is a section header to extract
+          if (index > 0) {
+            const firstNewlineIndex = block.indexOf("\n");
+            if (firstNewlineIndex !== -1) {
+              currentSubject = formatSubjectId(
+                block.substring(0, firstNewlineIndex),
+              );
+            } else {
+              currentSubject = formatSubjectId(block);
+            }
+          }
+
+          let match;
+          while ((match = qPattern.exec(block)) !== null) {
+            const cleanQuestion = match[2].trim();
+            const fullOptionsText = match[3].trim();
+            const qType = match[4].toLowerCase();
+
+            const options = [];
+            const optMatches = fullOptionsText.match(
+              /[A-D]\.\s+[\s\S]*?(?=[A-D]\.\s+|$)/g,
+            );
+            if (optMatches) {
+              optMatches.forEach((opt) => {
+                // Strips the "A. " part so you just get the text for easy reading
+                options.push(opt.replace(/^[A-D]\.\s*/, "").trim());
+              });
+            }
+
+            // Build the object dynamically
+            let questionObj = {
+              q_number: qCounter,
+              q_order: qCounter,
+              id: `${idPrefix}${qCounter}`,
+              question_type: qType,
+            };
+
+            // Only add subject_id if it was actually found
+            if (currentSubject && currentSubject !== "unassigned") {
+              questionObj.subject_id = currentSubject;
+            }
+
+            // Add the flat text properties
+            questionObj.question = cleanQuestion;
+            questionObj.options = options;
+
+            results.push(questionObj);
+            qCounter++;
+          }
+        });
+
+        if (results.length === 0) {
+          currentJsonText =
+            "No questions found. Check your data or your break point.";
+        } else {
+          currentJsonText = JSON.stringify(results, null, 4);
+        }
+
+        highlightJson();
+      }
+
+      function highlightJson() {
+        const term = document.getElementById("searchJson").value;
+        const outputEl = document.getElementById("output");
+
+        let safeHtml = currentJsonText
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+
+        if (!term) {
+          outputEl.innerHTML = safeHtml;
+          return;
+        }
+
+        const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const regex = new RegExp(`(${escapedTerm})`, "gi");
+        outputEl.innerHTML = safeHtml.replace(regex, "<mark>$1</mark>");
+      }
+
+      // New Copy Function
+      function copyJson() {
+        if (
+          !currentJsonText ||
+          currentJsonText ===
+            "No questions found. Check your data or your break point."
+        ) {
+          alert("Nothing to copy! Please parse some data first.");
+          return;
+        }
+
+        navigator.clipboard
+          .writeText(currentJsonText)
+          .then(() => {
+            const btn = document.getElementById("copyBtn");
+            btn.innerText = "Copied!";
+            btn.style.backgroundColor = "#1e7e34"; // Slightly darker green
+
+            setTimeout(() => {
+              btn.innerText = "Copy JSON";
+              btn.style.backgroundColor = "#28a745"; // Reset color
+            }, 2000);
+          })
+          .catch((err) => {
+            alert(
+              "Failed to copy. Your browser might not support this feature.",
+            );
+          });
+      }
+    </script>
+  </body>
+</html>
