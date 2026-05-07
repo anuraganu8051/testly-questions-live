@@ -94,8 +94,6 @@
         padding: 0 2px;
         border-radius: 2px;
       }
-
-      /* New Copy Button Styles */
       .copy-btn {
         background: #28a745;
         color: white;
@@ -139,6 +137,39 @@
             <input type="number" id="startNum" value="1" />
           </div>
         </div>
+
+        <div class="grid-2">
+          <div>
+            <label for="ansBreakPoint">Answer Break Point:</label>
+            <input
+              type="text"
+              id="ansBreakPoint"
+              value="Ans"
+              placeholder="e.g., Ans, Answer:"
+            />
+          </div>
+          <div>
+            <label for="typeBreakPoint">Question Type Break Point:</label>
+            <input
+              type="text"
+              id="typeBreakPoint"
+              value="Question Type :"
+              placeholder="e.g., Question Type :"
+            />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <label for="optionFormat">Option Prefix Format:</label>
+            <input
+              type="text"
+              id="optionFormat"
+              value="A-D"
+              placeholder="e.g., A-D or 1-4"
+            />
+          </div>
+        </div>
       </div>
 
       <label for="rawInput"
@@ -160,7 +191,6 @@
           placeholder="Live search in JSON..."
           oninput="highlightJson()"
         />
-        <!-- Added Copy Button -->
         <button id="copyBtn" class="copy-btn" onclick="copyJson()">
           Copy JSON
         </button>
@@ -178,25 +208,41 @@
       function parseData() {
         const input = document.getElementById("rawInput").value;
         const idPrefix = document.getElementById("idPrefix").value.trim();
-        const breakPoint = document.getElementById("breakPoint").value || "Q.";
         let qCounter = parseInt(document.getElementById("startNum").value) || 1;
+
+        const breakPoint = document.getElementById("breakPoint").value || "Q.";
+        const ansBreakPoint =
+          document.getElementById("ansBreakPoint").value || "Ans";
+        const typeBreakPoint =
+          document.getElementById("typeBreakPoint").value || "Question Type :";
+        const optionFormat =
+          document.getElementById("optionFormat").value || "A-D";
 
         const sectionBlocks = input.split(/Section\s*:/i);
         let results = [];
 
+        // NEW FIX: Safe regex for splitting the entire text into isolated chunks
         const escapedBreakPoint = breakPoint.replace(
           /[.*+?^${}()|[\]\\]/g,
           "\\$&",
         );
-        const patternString =
-          escapedBreakPoint +
-          `\\s*(\\d[\\d\\s]*)?\\s*([\\s\\S]*?)Ans\\s+([\\s\\S]*?)Question Type\\s*:\\s*(\\w+)`;
-        const qPattern = new RegExp(patternString, "g");
+        const qSplitRegex = new RegExp(escapedBreakPoint, "g");
+
+        const escapedAnsBreak = ansBreakPoint.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          "\\$&",
+        );
+        const ansSplitRegex = new RegExp(escapedAnsBreak, "i");
+
+        const escapedTypeBreak = typeBreakPoint.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          "\\$&",
+        );
+        const typeSplitRegex = new RegExp(escapedTypeBreak, "i");
 
         sectionBlocks.forEach((block, index) => {
           let currentSubject = null;
 
-          // Check if there is a section header to extract
           if (index > 0) {
             const firstNewlineIndex = block.indexOf("\n");
             if (firstNewlineIndex !== -1) {
@@ -208,24 +254,55 @@
             }
           }
 
-          let match;
-          while ((match = qPattern.exec(block)) !== null) {
-            const cleanQuestion = match[2].trim();
-            const fullOptionsText = match[3].trim();
-            const qType = match[4].toLowerCase();
+          // Force split the text by your Break Point ("Q.")
+          const chunks = block.split(qSplitRegex);
 
+          // We start at 1 to skip the preamble text before the first "Q."
+          for (let i = 1; i < chunks.length; i++) {
+            let chunk = chunks[i];
+
+            // Safely discard the broken/repeating digits right after "Q."
+            chunk = chunk.replace(/^\s*\d[\d\s]*\s*/, "");
+
+            let cleanQuestion = "";
+            let fullOptionsText = "";
+            let qType = "mcq";
+
+            // Find the Answer Breakpoint
+            const ansParts = chunk.split(ansSplitRegex);
+            if (ansParts.length > 1) {
+              cleanQuestion = ansParts[0].trim();
+              let remainder = ansParts.slice(1).join(ansBreakPoint);
+
+              // Find the Question Type Breakpoint
+              const typeParts = remainder.split(typeSplitRegex);
+              if (typeParts.length > 1) {
+                fullOptionsText = typeParts[0].trim();
+                // Grab just the first word after the breakpoint
+                const typeMatch = typeParts[1].trim().match(/^\w+/);
+                if (typeMatch) qType = typeMatch[0].toLowerCase();
+              } else {
+                fullOptionsText = remainder.trim();
+              }
+            } else {
+              // Failsafe: if 'Ans' isn't found, keep the whole string as the question
+              cleanQuestion = chunk.trim();
+            }
+
+            // Options Extraction
             const options = [];
-            const optMatches = fullOptionsText.match(
-              /[A-D]\.\s+[\s\S]*?(?=[A-D]\.\s+|$)/g,
-            );
+            const optRegexStr = `[${optionFormat}]\\.\\s+[\\s\\S]*?(?=[${optionFormat}]\\.\\s+|$)`;
+            const optRegex = new RegExp(optRegexStr, "g");
+            const optMatches = fullOptionsText.match(optRegex);
+
             if (optMatches) {
+              const stripRegex = new RegExp(`^[${optionFormat}]\\.\\s*`);
               optMatches.forEach((opt) => {
-                // Strips the "A. " part so you just get the text for easy reading
-                options.push(opt.replace(/^[A-D]\.\s*/, "").trim());
+                options.push(opt.replace(stripRegex, "").trim());
               });
             }
 
-            // Build the object dynamically
+            // Build output
             let questionObj = {
               q_number: qCounter,
               q_order: qCounter,
@@ -233,12 +310,10 @@
               question_type: qType,
             };
 
-            // Only add subject_id if it was actually found
             if (currentSubject && currentSubject !== "unassigned") {
               questionObj.subject_id = currentSubject;
             }
 
-            // Add the flat text properties
             questionObj.question = cleanQuestion;
             questionObj.options = options;
 
@@ -276,7 +351,6 @@
         outputEl.innerHTML = safeHtml.replace(regex, "<mark>$1</mark>");
       }
 
-      // New Copy Function
       function copyJson() {
         if (
           !currentJsonText ||
@@ -292,11 +366,11 @@
           .then(() => {
             const btn = document.getElementById("copyBtn");
             btn.innerText = "Copied!";
-            btn.style.backgroundColor = "#1e7e34"; // Slightly darker green
+            btn.style.backgroundColor = "#1e7e34";
 
             setTimeout(() => {
               btn.innerText = "Copy JSON";
-              btn.style.backgroundColor = "#28a745"; // Reset color
+              btn.style.backgroundColor = "#28a745";
             }, 2000);
           })
           .catch((err) => {
