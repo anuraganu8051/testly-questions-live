@@ -1,5 +1,5 @@
 index.html ---> to create row data in english
-translator.js ---> to translate row english data to hindi. (TO RUN => node translator.js)
+translator.js ---> to translate row english data to hindi. (TO RUN => node translator.js or node "Testly data processor v2/Row data to pars data/translator.js")
 
 STEPS:
 
