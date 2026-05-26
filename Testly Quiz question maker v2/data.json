@@ -1,3 +1,524 @@
 [
-   
+     
+  {
+    "test_id": "geo_quiz_00029",
+    "exam_type": ["RRB Group D", "Other"],
+    "status": "old",
+    "subject": "Geography",
+    "hindi_subject": "भूगोल",
+    "test_name": "Practice Set 44",
+    "hindi_test_name": "Practice Set 44",
+    "total_question": 30,
+    "topics": ["Economic Geography: World Mineral Resources - Part 1"],
+    "hindi_topics": ["आर्थिक भूगोल: विश्व खनिज संसाधन - भाग 1"],
+    "question": [
+      {
+        "question_id": "geo_quiz_ques_001351",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is the most abundant metal in the Earth's crust?",
+        "options": ["Aluminum", "Iron", "Copper", "Gold"],
+        "answer": "Aluminum"
+      },
+      {
+        "question_id": "geo_quiz_ques_001352",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which country is the largest producer of coal in the world?",
+        "options": ["China", "United States", "India", "Australia"],
+        "answer": "China"
+      },
+      {
+        "question_id": "geo_quiz_ques_001353",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Bauxite is the primary ore of which metal?",
+        "options": ["Aluminum", "Iron", "Copper", "Lead"],
+        "answer": "Aluminum"
+      },
+      {
+        "question_id": "geo_quiz_ques_001354",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "The ‘Black Gold’ refers to:",
+        "options": ["Petroleum", "Gold", "Coal", "Iron ore"],
+        "answer": "Petroleum"
+      },
+      {
+        "question_id": "geo_quiz_ques_001355",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which country leads in iron ore production globally?",
+        "options": ["Australia", "Brazil", "India", "Russia"],
+        "answer": "Australia"
+      },
+      {
+        "question_id": "geo_quiz_ques_001356",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Copper is mainly used in:",
+        "options": ["Electrical wiring", "Jewelry", "Construction", "Fuel"],
+        "answer": "Electrical wiring"
+      },
+      {
+        "question_id": "geo_quiz_ques_001357",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is the primary source of zinc?",
+        "options": ["Sphalerite", "Hematite", "Galena", "Bauxite"],
+        "answer": "Sphalerite"
+      },
+      {
+        "question_id": "geo_quiz_ques_001358",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is called 'Fool's Gold'?",
+        "options": ["Pyrite", "Gold", "Copper", "Iron"],
+        "answer": "Pyrite"
+      },
+      {
+        "question_id": "geo_quiz_ques_001359",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Diamonds are primarily mined from:",
+        "options": [
+          "Kimberlite pipes",
+          "Sedimentary deposits",
+          "Laterite soils",
+          "Igneous rocks"
+        ],
+        "answer": "Kimberlite pipes"
+      },
+      {
+        "question_id": "geo_quiz_ques_001360",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which country is the largest producer of natural gas?",
+        "options": ["United States", "Russia", "Saudi Arabia", "Iran"],
+        "answer": "United States"
+      },
+      {
+        "question_id": "geo_quiz_ques_001361",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral resource is mainly used in cement manufacturing?",
+        "options": ["Limestone", "Bauxite", "Iron ore", "Coal"],
+        "answer": "Limestone"
+      },
+      {
+        "question_id": "geo_quiz_ques_001362",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Manganese is used primarily in:",
+        "options": [
+          "Steel production",
+          "Jewelry",
+          "Electrical wiring",
+          "Paints"
+        ],
+        "answer": "Steel production"
+      },
+      {
+        "question_id": "geo_quiz_ques_001363",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is a major component of fertilizer?",
+        "options": ["Phosphate rock", "Gold", "Diamond", "Bauxite"],
+        "answer": "Phosphate rock"
+      },
+      {
+        "question_id": "geo_quiz_ques_001364",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Iron ore extraction mainly occurs through:",
+        "options": [
+          "Open cast mining",
+          "Placer mining",
+          "Drilling",
+          "Crushing"
+        ],
+        "answer": "Open cast mining"
+      },
+      {
+        "question_id": "geo_quiz_ques_001365",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is used in making electronic chips and semiconductors?",
+        "options": ["Silicon", "Gold", "Copper", "Iron"],
+        "answer": "Silicon"
+      },
+      {
+        "question_id": "geo_quiz_ques_001366",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which country is the largest producer of gold?",
+        "options": ["China", "South Africa", "Australia", "United States"],
+        "answer": "China"
+      },
+      {
+        "question_id": "geo_quiz_ques_001367",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "The mineral ‘Galena’ is the primary source of which metal?",
+        "options": ["Lead", "Zinc", "Copper", "Iron"],
+        "answer": "Lead"
+      },
+      {
+        "question_id": "geo_quiz_ques_001368",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which energy resource is formed by decomposition of plants over millions of years?",
+        "options": ["Coal", "Natural gas", "Uranium", "Iron ore"],
+        "answer": "Coal"
+      },
+      {
+        "question_id": "geo_quiz_ques_001369",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral resource is also called ‘black diamond’?",
+        "options": ["Coal", "Diamond", "Graphite", "Gold"],
+        "answer": "Coal"
+      },
+      {
+        "question_id": "geo_quiz_ques_001370",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "The process by which minerals are extracted from the Earth is called:",
+        "options": ["Mining", "Drilling", "Smelting", "Refining"],
+        "answer": "Mining"
+      },
+      {
+        "question_id": "geo_quiz_ques_001371",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which country is the largest producer of copper?",
+        "options": ["Chile", "United States", "Russia", "India"],
+        "answer": "Chile"
+      },
+      {
+        "question_id": "geo_quiz_ques_001372",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which metal is primarily extracted from the mineral ‘Hematite’?",
+        "options": ["Iron", "Copper", "Gold", "Aluminum"],
+        "answer": "Iron"
+      },
+      {
+        "question_id": "geo_quiz_ques_001373",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which country is the largest producer of bauxite?",
+        "options": ["Australia", "India", "Brazil", "Russia"],
+        "answer": "Australia"
+      },
+      {
+        "question_id": "geo_quiz_ques_001374",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Placer deposits are associated with which mineral?",
+        "options": ["Gold", "Iron ore", "Coal", "Bauxite"],
+        "answer": "Gold"
+      },
+      {
+        "question_id": "geo_quiz_ques_001375",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is used in the manufacture of steel?",
+        "options": ["Iron ore", "Copper", "Aluminum", "Gold"],
+        "answer": "Iron ore"
+      },
+      {
+        "question_id": "geo_quiz_ques_001376",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "The mineral ‘Galena’ is the primary source for which metal?",
+        "options": ["Lead", "Zinc", "Copper", "Iron"],
+        "answer": "Lead"
+      },
+      {
+        "question_id": "geo_quiz_ques_001377",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is primarily used in the production of fertilizers?",
+        "options": ["Phosphate rock", "Gold", "Coal", "Bauxite"],
+        "answer": "Phosphate rock"
+      },
+      {
+        "question_id": "geo_quiz_ques_001378",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which country is the largest producer of diamonds?",
+        "options": ["Russia", "Botswana", "South Africa", "Canada"],
+        "answer": "Russia"
+      },
+      {
+        "question_id": "geo_quiz_ques_001379",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is called ‘Fool’s Gold’?",
+        "options": ["Pyrite", "Gold", "Copper", "Hematite"],
+        "answer": "Pyrite"
+      },
+      {
+        "question_id": "geo_quiz_ques_001380",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which mineral is used in making aircraft and electrical equipment?",
+        "options": ["Aluminum", "Iron", "Copper", "Gold"],
+        "answer": "Aluminum"
+      }
+    ],
+    "hindi_question": [
+      {
+        "question_id": "geo_quiz_ques_001351",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "पृथ्वी की परत में सबसे प्रचुर धातु कौन सी है?",
+        "options": ["एल्यूमिनियम", "लोहा", "तांबा", "सोना"],
+        "answer": "एल्यूमिनियम"
+      },
+      {
+        "question_id": "geo_quiz_ques_001352",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "विश्व में कोयले का सबसे बड़ा उत्पादक देश कौन सा है?",
+        "options": ["चीन", "संयुक्त राज्य अमेरिका", "भारत", "ऑस्ट्रेलिया"],
+        "answer": "चीन"
+      },
+      {
+        "question_id": "geo_quiz_ques_001353",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "बॉक्साइट किस धातु का प्राथमिक अयस्क है?",
+        "options": ["एल्यूमिनियम", "लोहा", "तांबा", "सीसा"],
+        "answer": "एल्यूमिनियम"
+      },
+      {
+        "question_id": "geo_quiz_ques_001354",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "‘ब्लैक गोल्ड’ किसे संदर्भित करता है?",
+        "options": ["पेट्रोलियम", "सोना", "कोयला", "लौह अयस्क"],
+        "answer": "पेट्रोलियम"
+      },
+      {
+        "question_id": "geo_quiz_ques_001355",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "वैश्विक स्तर पर लौह अयस्क उत्पादन में कौन सा देश अग्रणी है?",
+        "options": ["ऑस्ट्रेलिया", "ब्राजील", "भारत", "रूस"],
+        "answer": "ऑस्ट्रेलिया"
+      },
+      {
+        "question_id": "geo_quiz_ques_001356",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "तांबा मुख्य रूप से किसमें उपयोग किया जाता है?",
+        "options": ["विद्युत तारों", "आभूषण", "निर्माण", "ईंधन"],
+        "answer": "विद्युत तारों"
+      },
+      {
+        "question_id": "geo_quiz_ques_001357",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "जस्ता का प्राथमिक स्रोत कौन सा खनिज है?",
+        "options": ["स्फालेराइट", "हैमटाइट", "गैलेना", "बॉक्साइट"],
+        "answer": "स्फालेराइट"
+      },
+      {
+        "question_id": "geo_quiz_ques_001358",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "कौन सा खनिज ‘मूर्खों का सोना’ कहलाता है?",
+        "options": ["पाइराइट", "सोना", "तांबा", "लोहा"],
+        "answer": "पाइराइट"
+      },
+      {
+        "question_id": "geo_quiz_ques_001359",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "हीरे मुख्य रूप से कहाँ से खनन किए जाते हैं?",
+        "options": [
+          "किम्बरलाइट पाइप्स",
+          "तलछटी निक्षेप",
+          "लैटेराइट मिट्टियाँ",
+          "आग्नेय चट्टानें"
+        ],
+        "answer": "किम्बरलाइट पाइप्स"
+      },
+      {
+        "question_id": "geo_quiz_ques_001360",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "प्राकृतिक गैस का सबसे बड़ा उत्पादक देश कौन सा है?",
+        "options": ["संयुक्त राज्य अमेरिका", "रूस", "सऊदी अरब", "ईरान"],
+        "answer": "संयुक्त राज्य अमेरिका"
+      },
+      {
+        "question_id": "geo_quiz_ques_001361",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "सीमेंट निर्माण में मुख्य रूप से कौन सा खनिज संसाधन उपयोग किया जाता है?",
+        "options": ["चूना पत्थर", "बॉक्साइट", "लौह अयस्क", "कोयला"],
+        "answer": "चूना पत्थर"
+      },
+      {
+        "question_id": "geo_quiz_ques_001362",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "मैंगनीज मुख्य रूप से किसमें उपयोग किया जाता है?",
+        "options": ["इस्पात उत्पादन", "आभूषण", "विद्युत तारों", "पेंट्स"],
+        "answer": "इस्पात उत्पादन"
+      },
+      {
+        "question_id": "geo_quiz_ques_001363",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "उर्वरक का प्रमुख घटक कौन सा खनिज है?",
+        "options": ["फॉस्फेट चट्टान", "सोना", "हीरा", "बॉक्साइट"],
+        "answer": "फॉस्फेट चट्टान"
+      },
+      {
+        "question_id": "geo_quiz_ques_001364",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "लौह अयस्क का निष्कर्षण मुख्य रूप से किसके माध्यम से होता है?",
+        "options": ["खुला गड्ढा खनन", "प्लेसर खनन", "ड्रिलिंग", "कुचलना"],
+        "answer": "खुला गड्ढा खनन"
+      },
+      {
+        "question_id": "geo_quiz_ques_001365",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "इलेक्ट्रॉनिक चिप्स और सेमीकंडक्टर्स बनाने में कौन सा खनिज उपयोग किया जाता है?",
+        "options": ["सिलिकन", "सोना", "तांबा", "लोहा"],
+        "answer": "सिलिकन"
+      },
+      {
+        "question_id": "geo_quiz_ques_001366",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "सोने का सबसे बड़ा उत्पादक देश कौन सा है?",
+        "options": [
+          "चीन",
+          "दक्षिण अफ्रीका",
+          "ऑस्ट्रेलिया",
+          "संयुक्त राज्य अमेरिका"
+        ],
+        "answer": "चीन"
+      },
+      {
+        "question_id": "geo_quiz_ques_001367",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "‘गैलेना’ खनिज किस धातु का प्राथमिक स्रोत है?",
+        "options": ["सीसा", "जस्ता", "तांबा", "लोहा"],
+        "answer": "सीसा"
+      },
+      {
+        "question_id": "geo_quiz_ques_001368",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "पौधों के लाखों वर्षों तक अपघटन से कौन सा ऊर्जा संसाधन बनता है?",
+        "options": ["कोयला", "प्राकृतिक गैस", "यूरेनियम", "लौह अयस्क"],
+        "answer": "कोयला"
+      },
+      {
+        "question_id": "geo_quiz_ques_001369",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "कौन सा खनिज संसाधन ‘काला हीरा’ भी कहलाता है?",
+        "options": ["कोयला", "हीरा", "ग्रेफाइट", "सोना"],
+        "answer": "कोयला"
+      },
+      {
+        "question_id": "geo_quiz_ques_001370",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "पृथ्वी से खनिज निकालने की प्रक्रिया को क्या कहते हैं?",
+        "options": ["खनन", "ड्रिलिंग", "गलन", "परिष्करण"],
+        "answer": "खनन"
+      },
+      {
+        "question_id": "geo_quiz_ques_001371",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "तांबे का सबसे बड़ा उत्पादक देश कौन सा है?",
+        "options": ["चिली", "संयुक्त राज्य अमेरिका", "रूस", "भारत"],
+        "answer": "चिली"
+      },
+      {
+        "question_id": "geo_quiz_ques_001372",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "‘हैमटाइट’ खनिज से मुख्य रूप से कौन सी धातु निकाली जाती है?",
+        "options": ["लोहा", "तांबा", "सोना", "एल्यूमिनियम"],
+        "answer": "लोहा"
+      },
+      {
+        "question_id": "geo_quiz_ques_001373",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "बॉक्साइट का सबसे बड़ा उत्पादक देश कौन सा है?",
+        "options": ["ऑस्ट्रेलिया", "भारत", "ब्राजील", "रूस"],
+        "answer": "ऑस्ट्रेलिया"
+      },
+      {
+        "question_id": "geo_quiz_ques_001374",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "प्लेसर निक्षेप किस खनिज से संबंधित हैं?",
+        "options": ["सोना", "लौह अयस्क", "कोयला", "बॉक्साइट"],
+        "answer": "सोना"
+      },
+      {
+        "question_id": "geo_quiz_ques_001375",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "इस्पात निर्माण में कौन सा खनिज उपयोग किया जाता है?",
+        "options": ["लौह अयस्क", "तांबा", "एल्यूमिनियम", "सोना"],
+        "answer": "लौह अयस्क"
+      },
+      {
+        "question_id": "geo_quiz_ques_001376",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "‘गैलेना’ खनिज किस धातु का प्राथमिक स्रोत है?",
+        "options": ["सीसा", "जस्ता", "तांबा", "लोहा"],
+        "answer": "सीसा"
+      },
+      {
+        "question_id": "geo_quiz_ques_001377",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "उर्वरकों के उत्पादन में मुख्य रूप से कौन सा खनिज उपयोग किया जाता है?",
+        "options": ["फॉस्फेट चट्टान", "सोना", "कोयला", "बॉक्साइट"],
+        "answer": "फॉस्फेट चट्टान"
+      },
+      {
+        "question_id": "geo_quiz_ques_001378",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "हीरों का सबसे बड़ा उत्पादक देश कौन सा है?",
+        "options": ["रूस", "बोत्सवाना", "दक्षिण अफ्रीका", "कनाडा"],
+        "answer": "रूस"
+      },
+      {
+        "question_id": "geo_quiz_ques_001379",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "कौन सा खनिज ‘मूर्खों का सोना’ कहलाता है?",
+        "options": ["पाइराइट", "सोना", "तांबा", "हैमटाइट"],
+        "answer": "पाइराइट"
+      },
+      {
+        "question_id": "geo_quiz_ques_001380",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "विमान और विद्युत उपकरण बनाने में कौन सा खनिज उपयोग किया जाता है?",
+        "options": ["एल्यूमिनियम", "लोहा", "तांबा", "सोना"],
+        "answer": "एल्यूमिनियम"
+      }
+    ]
+  }
 ]
