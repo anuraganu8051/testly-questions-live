@@ -1,4 +1,393 @@
+
 <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exam Data to JSON Parser</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+        background: #f4f4f9;
+      }
+      .container {
+        max-width: 900px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      textarea {
+        width: 100%;
+        height: 200px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 4px;
+        font-family: monospace;
+      }
+      input[type="text"],
+      input[type="number"] {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        border-radius: 4px;
+        margin-bottom: 15px;
+      }
+      label {
+        font-weight: bold;
+        margin-bottom: 5px;
+        display: block;
+      }
+      .main-btn {
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        cursor: pointer;
+        border-radius: 4px;
+        font-size: 16px;
+        width: 100%;
+        margin: 15px 0;
+        font-weight: bold;
+      }
+      .main-btn:hover {
+        background: #0056b3;
+      }
+      pre {
+        background: #272822;
+        color: #f8f8f2;
+        padding: 15px;
+        overflow-x: auto;
+        border-radius: 5px;
+        max-height: 500px;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+      }
+      .config-group {
+        background: #f8f9fa;
+        padding: 15px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #e9ecef;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+      .search-container {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 10px;
+        align-items: center;
+      }
+      .search-container input {
+        margin-bottom: 0;
+        flex-grow: 1;
+      }
+      mark {
+        background-color: #ffeb3b;
+        color: black;
+        padding: 0 2px;
+        border-radius: 2px;
+      }
+      .copy-btn {
+        background: #28a745;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-weight: bold;
+      }
+      .copy-btn:hover {
+        background: #218838;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Raw Exam Data to Review JSON</h2>
+
+      <div class="config-group">
+        <label for="idPrefix">Constant ID Prefix:</label>
+        <input
+          type="text"
+          id="idPrefix"
+          value="rrb_group_d_02_02_2026_shift_2_q"
+          placeholder="e.g., rrb_group_d_02_02_2026_shift_2_q"
+        />
+
+        <div class="grid-2">
+          <div>
+            <label for="breakPoint">Question Break Point:</label>
+            <input
+              type="text"
+              id="breakPoint"
+              value="Q."
+              placeholder="e.g., Q."
+            />
+          </div>
+          <div>
+            <label for="startNum">Starting Question Number:</label>
+            <input type="number" id="startNum" value="1" />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <label for="ansBreakPoint">Answer Break Point:</label>
+            <input
+              type="text"
+              id="ansBreakPoint"
+              value="Ans"
+              placeholder="e.g., Ans, Answer:"
+            />
+          </div>
+          <div>
+            <label for="typeBreakPoint">Question Type Break Point:</label>
+            <input
+              type="text"
+              id="typeBreakPoint"
+              value="Question Type :"
+              placeholder="e.g., Question Type :"
+            />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <label for="optionFormat">Option Prefix Format:</label>
+            <input
+              type="text"
+              id="optionFormat"
+              value="A-D"
+              placeholder="e.g., A-D or 1-4"
+            />
+          </div>
+        </div>
+      </div>
+
+      <label for="rawInput"
+        >Paste Raw Data Here (Include "Section :" headers if possible):</label
+      >
+      <textarea
+        id="rawInput"
+        placeholder="Paste your raw exam text here..."
+      ></textarea>
+
+      <button class="main-btn" onclick="parseData()">
+        Convert to Flat JSON ↓
+      </button>
+
+      <div class="search-container">
+        <input
+          type="text"
+          id="searchJson"
+          placeholder="Live search in JSON..."
+          oninput="highlightJson()"
+        />
+        <button id="copyBtn" class="copy-btn" onclick="copyJson()">
+          Copy JSON
+        </button>
+      </div>
+      <pre id="output">JSON will appear here...</pre>
+    </div>
+
+    <script>
+      let currentJsonText = "";
+
+      function formatSubjectId(sectionName) {
+        return sectionName.trim().toLowerCase().replace(/\s+/g, "_");
+      }
+
+      function parseData() {
+        const input = document.getElementById("rawInput").value;
+        const idPrefix = document.getElementById("idPrefix").value.trim();
+        let qCounter = parseInt(document.getElementById("startNum").value) || 1;
+
+        const breakPoint = document.getElementById("breakPoint").value || "Q.";
+        const ansBreakPoint =
+          document.getElementById("ansBreakPoint").value || "Ans";
+        const typeBreakPoint =
+          document.getElementById("typeBreakPoint").value || "Question Type :";
+        const optionFormat =
+          document.getElementById("optionFormat").value || "A-D";
+
+        // Removed the 'i' flag to make "Section :" case-sensitive
+        const sectionBlocks = input.split(/Section\s*:/);
+        let results = [];
+
+        const escapedBreakPoint = breakPoint.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          "\\$&",
+        );
+        const qSplitRegex = new RegExp(escapedBreakPoint, "g");
+
+        const escapedAnsBreak = ansBreakPoint.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          "\\$&",
+        );
+        // Removed the 'i' flag to make Answer Breakpoint case-sensitive
+        const ansSplitRegex = new RegExp(escapedAnsBreak); 
+
+        const escapedTypeBreak = typeBreakPoint.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          "\\$&",
+        );
+        // Removed the 'i' flag to make Question Type Breakpoint case-sensitive
+        const typeSplitRegex = new RegExp(escapedTypeBreak);
+
+        sectionBlocks.forEach((block, index) => {
+          let currentSubject = null;
+
+          if (index > 0) {
+            const firstNewlineIndex = block.indexOf("\n");
+            if (firstNewlineIndex !== -1) {
+              currentSubject = formatSubjectId(
+                block.substring(0, firstNewlineIndex),
+              );
+            } else {
+              currentSubject = formatSubjectId(block);
+            }
+          }
+
+          // Force split the text by your Break Point ("Q.")
+          const chunks = block.split(qSplitRegex);
+
+          // We start at 1 to skip the preamble text before the first "Q."
+          for (let i = 1; i < chunks.length; i++) {
+            let chunk = chunks[i];
+
+            // Safely discard the broken/repeating digits right after "Q."
+            chunk = chunk.replace(/^\s*\d[\d\s]*\s*/, "");
+
+            let cleanQuestion = "";
+            let fullOptionsText = "";
+            let qType = "mcq";
+
+            // Find the Answer Breakpoint
+            const ansParts = chunk.split(ansSplitRegex);
+            if (ansParts.length > 1) {
+              cleanQuestion = ansParts[0].trim();
+              let remainder = ansParts.slice(1).join(ansBreakPoint);
+
+              // Find the Question Type Breakpoint
+              const typeParts = remainder.split(typeSplitRegex);
+              if (typeParts.length > 1) {
+                fullOptionsText = typeParts[0].trim();
+                // Grab just the first word after the breakpoint
+                const typeMatch = typeParts[1].trim().match(/^\w+/);
+                if (typeMatch) qType = typeMatch[0].toLowerCase();
+              } else {
+                fullOptionsText = remainder.trim();
+              }
+            } else {
+              // Failsafe: if 'Ans' isn't found, keep the whole string as the question
+              cleanQuestion = chunk.trim();
+            }
+
+            // Options Extraction
+            const options = [];
+            const optRegexStr = `[${optionFormat}]\\.\\s+[\\s\\S]*?(?=[${optionFormat}]\\.\\s+|$)`;
+            const optRegex = new RegExp(optRegexStr, "g");
+            const optMatches = fullOptionsText.match(optRegex);
+
+            if (optMatches) {
+              const stripRegex = new RegExp(`^[${optionFormat}]\\.\\s*`);
+              optMatches.forEach((opt) => {
+                options.push(opt.replace(stripRegex, "").trim());
+              });
+            }
+
+            // Build output
+            let questionObj = {
+              q_number: qCounter,
+              q_order: qCounter,
+              id: `${idPrefix}${qCounter}`,
+              question_type: qType,
+            };
+
+            if (currentSubject && currentSubject !== "unassigned") {
+              questionObj.subject_id = currentSubject;
+            }
+
+            questionObj.question = cleanQuestion;
+            questionObj.options = options;
+
+            results.push(questionObj);
+            qCounter++;
+          }
+        });
+
+        if (results.length === 0) {
+          currentJsonText =
+            "No questions found. Check your data or your break point.";
+        } else {
+          currentJsonText = JSON.stringify(results, null, 4);
+        }
+
+        highlightJson();
+      }
+
+      function highlightJson() {
+        const term = document.getElementById("searchJson").value;
+        const outputEl = document.getElementById("output");
+
+        let safeHtml = currentJsonText
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+
+        if (!term) {
+          outputEl.innerHTML = safeHtml;
+          return;
+        }
+
+        const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        // Keeping "gi" here because this is for visual text highlighting/searching
+        const regex = new RegExp(`(${escapedTerm})`, "gi"); 
+        outputEl.innerHTML = safeHtml.replace(regex, "<mark>$1</mark>");
+      }
+
+      function copyJson() {
+        if (
+          !currentJsonText ||
+          currentJsonText ===
+            "No questions found. Check your data or your break point."
+        ) {
+          alert("Nothing to copy! Please parse some data first.");
+          return;
+        }
+
+        navigator.clipboard
+          .writeText(currentJsonText)
+          .then(() => {
+            const btn = document.getElementById("copyBtn");
+            btn.innerText = "Copied!";
+            btn.style.backgroundColor = "#1e7e34";
+
+            setTimeout(() => {
+              btn.innerText = "Copy JSON";
+              btn.style.backgroundColor = "#28a745";
+            }, 2000);
+          })
+          .catch((err) => {
+            alert(
+              "Failed to copy. Your browser might not support this feature.",
+            );
+          });
+      }
+    </script>
+  </body>
+</html>
+<!-- Old code that was deleted: -->
+<!-- <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -381,4 +770,4 @@
       }
     </script>
   </body>
-</html>
+</html> -->

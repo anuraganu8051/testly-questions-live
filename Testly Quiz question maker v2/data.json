@@ -1,523 +1,632 @@
 [
-     
-  {
-    "test_id": "geo_quiz_00029",
+   {
+    "test_id": "geo_quiz_00055",
     "exam_type": ["RRB Group D", "Other"],
     "status": "old",
     "subject": "Geography",
     "hindi_subject": "भूगोल",
-    "test_name": "Practice Set 44",
-    "hindi_test_name": "Practice Set 44",
+    "test_name": "Practice Set 85",
+    "hindi_test_name": "Practice Set 85",
     "total_question": 30,
-    "topics": ["Economic Geography: World Mineral Resources - Part 1"],
-    "hindi_topics": ["आर्थिक भूगोल: विश्व खनिज संसाधन - भाग 1"],
+    "topics": ["Geography of India: Transport System in India"],
+    "hindi_topics": ["भारत का भूगोल: भारत का परिवहन प्रणाली"],
     "question": [
       {
-        "question_id": "geo_quiz_ques_001351",
+        "question_id": "geo_quiz_ques_002671",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral is the most abundant metal in the Earth's crust?",
-        "options": ["Aluminum", "Iron", "Copper", "Gold"],
-        "answer": "Aluminum"
+        "question": "What is the world ranking of Indian Railway network?",
+        "options": ["Third", "First", "Second", "Fourth"],
+        "answer": "Third"
       },
       {
-        "question_id": "geo_quiz_ques_001352",
+        "question_id": "geo_quiz_ques_002672",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which country is the largest producer of coal in the world?",
-        "options": ["China", "United States", "India", "Australia"],
-        "answer": "China"
+        "question": "How many zones do Indian Railways have as of now?",
+        "options": ["17", "18", "19", "20"],
+        "answer": "17"
       },
       {
-        "question_id": "geo_quiz_ques_001353",
+        "question_id": "geo_quiz_ques_002673",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Bauxite is the primary ore of which metal?",
-        "options": ["Aluminum", "Iron", "Copper", "Lead"],
-        "answer": "Aluminum"
-      },
-      {
-        "question_id": "geo_quiz_ques_001354",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "The ‘Black Gold’ refers to:",
-        "options": ["Petroleum", "Gold", "Coal", "Iron ore"],
-        "answer": "Petroleum"
-      },
-      {
-        "question_id": "geo_quiz_ques_001355",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which country leads in iron ore production globally?",
-        "options": ["Australia", "Brazil", "India", "Russia"],
-        "answer": "Australia"
-      },
-      {
-        "question_id": "geo_quiz_ques_001356",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Copper is mainly used in:",
-        "options": ["Electrical wiring", "Jewelry", "Construction", "Fuel"],
-        "answer": "Electrical wiring"
-      },
-      {
-        "question_id": "geo_quiz_ques_001357",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which mineral is the primary source of zinc?",
-        "options": ["Sphalerite", "Hematite", "Galena", "Bauxite"],
-        "answer": "Sphalerite"
-      },
-      {
-        "question_id": "geo_quiz_ques_001358",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which mineral is called 'Fool's Gold'?",
-        "options": ["Pyrite", "Gold", "Copper", "Iron"],
-        "answer": "Pyrite"
-      },
-      {
-        "question_id": "geo_quiz_ques_001359",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Diamonds are primarily mined from:",
+        "question": "Which is the only metro rail in India recognized as a separate railway zone?",
         "options": [
-          "Kimberlite pipes",
-          "Sedimentary deposits",
-          "Laterite soils",
-          "Igneous rocks"
+          "Kolkata Metro",
+          "Delhi Metro",
+          "Mumbai Metro",
+          "Bangalore Metro"
         ],
-        "answer": "Kimberlite pipes"
+        "answer": "Kolkata Metro"
       },
       {
-        "question_id": "geo_quiz_ques_001360",
+        "question_id": "geo_quiz_ques_002674",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which country is the largest producer of natural gas?",
-        "options": ["United States", "Russia", "Saudi Arabia", "Iran"],
-        "answer": "United States"
+        "question": "When was the first railway line in India operated for public transport?",
+        "options": ["1853", "1857", "1860", "1845"],
+        "answer": "1853"
       },
       {
-        "question_id": "geo_quiz_ques_001361",
+        "question_id": "geo_quiz_ques_002675",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral resource is mainly used in cement manufacturing?",
-        "options": ["Limestone", "Bauxite", "Iron ore", "Coal"],
-        "answer": "Limestone"
-      },
-      {
-        "question_id": "geo_quiz_ques_001362",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Manganese is used primarily in:",
+        "question": "Which of the following Indian mountain railways is not a UNESCO World Heritage site?",
         "options": [
-          "Steel production",
-          "Jewelry",
-          "Electrical wiring",
-          "Paints"
+          "North Eastern Railway",
+          "Darjeeling Himalayan Railway",
+          "Nilgiri Mountain Railway",
+          "Kalka-Shimla Railway"
         ],
-        "answer": "Steel production"
+        "answer": "North Eastern Railway"
       },
       {
-        "question_id": "geo_quiz_ques_001363",
+        "question_id": "geo_quiz_ques_002676",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral is a major component of fertilizer?",
-        "options": ["Phosphate rock", "Gold", "Diamond", "Bauxite"],
-        "answer": "Phosphate rock"
-      },
-      {
-        "question_id": "geo_quiz_ques_001364",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Iron ore extraction mainly occurs through:",
+        "question": "Which railway line runs parallel to the Arabian Sea and the Western Ghats?",
         "options": [
-          "Open cast mining",
-          "Placer mining",
-          "Drilling",
-          "Crushing"
+          "Konkan Railway",
+          "South Central Railway",
+          "Southern Railway",
+          "South Eastern Railway"
         ],
-        "answer": "Open cast mining"
+        "answer": "Konkan Railway"
       },
       {
-        "question_id": "geo_quiz_ques_001365",
+        "question_id": "geo_quiz_ques_002677",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral is used in making electronic chips and semiconductors?",
-        "options": ["Silicon", "Gold", "Copper", "Iron"],
-        "answer": "Silicon"
+        "question": "Where is the Railwheel Factory located?",
+        "options": ["Bangalore", "Kapurthala", "Chennai", "Patiala"],
+        "answer": "Bangalore"
       },
       {
-        "question_id": "geo_quiz_ques_001366",
+        "question_id": "geo_quiz_ques_002678",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which country is the largest producer of gold?",
-        "options": ["China", "South Africa", "Australia", "United States"],
-        "answer": "China"
+        "question": "The Integral Coach Factory is located at which place?",
+        "options": ["Perambur (Chennai)", "Kapurthala", "Bangalore", "Mumbai"],
+        "answer": "Perambur (Chennai)"
       },
       {
-        "question_id": "geo_quiz_ques_001367",
+        "question_id": "geo_quiz_ques_002679",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "The mineral ‘Galena’ is the primary source of which metal?",
-        "options": ["Lead", "Zinc", "Copper", "Iron"],
-        "answer": "Lead"
+        "question": "Which port in India is an eco-friendly port located in Tamil Nadu?",
+        "options": [
+          "Ennore Port",
+          "Chennai Port",
+          "Tuticorin Port",
+          "Kochi Port"
+        ],
+        "answer": "Ennore Port"
       },
       {
-        "question_id": "geo_quiz_ques_001368",
+        "question_id": "geo_quiz_ques_002680",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which energy resource is formed by decomposition of plants over millions of years?",
-        "options": ["Coal", "Natural gas", "Uranium", "Iron ore"],
-        "answer": "Coal"
+        "question": "Which is the second largest container port in Tamil Nadu?",
+        "options": [
+          "Chennai Port",
+          "Kolkata Port",
+          "Ennore Port",
+          "New Mangalore Port"
+        ],
+        "answer": "Chennai Port"
       },
       {
-        "question_id": "geo_quiz_ques_001369",
+        "question_id": "geo_quiz_ques_002681",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral resource is also called ‘black diamond’?",
-        "options": ["Coal", "Diamond", "Graphite", "Gold"],
-        "answer": "Coal"
+        "question": "Which city is called the 'Gateway of Karnataka'?",
+        "options": ["Mangalore", "Bangalore", "Mysore", "Hubli"],
+        "answer": "Mangalore"
       },
       {
-        "question_id": "geo_quiz_ques_001370",
+        "question_id": "geo_quiz_ques_002682",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "The process by which minerals are extracted from the Earth is called:",
-        "options": ["Mining", "Drilling", "Smelting", "Refining"],
-        "answer": "Mining"
+        "question": "What is the name of the largest railway station in India by altitude?",
+        "options": [
+          "Ghum railway station",
+          "Shimla railway station",
+          "Darjeeling railway station",
+          "Ooty railway station"
+        ],
+        "answer": "Ghum railway station"
       },
       {
-        "question_id": "geo_quiz_ques_001371",
+        "question_id": "geo_quiz_ques_002683",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which country is the largest producer of copper?",
-        "options": ["Chile", "United States", "Russia", "India"],
-        "answer": "Chile"
+        "question": "Which place houses the Diesel Locomotive Works in India?",
+        "options": ["Varanasi", "Kapurthala", "Perambur", "Bangalore"],
+        "answer": "Varanasi"
       },
       {
-        "question_id": "geo_quiz_ques_001372",
+        "question_id": "geo_quiz_ques_002684",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which metal is primarily extracted from the mineral ‘Hematite’?",
-        "options": ["Iron", "Copper", "Gold", "Aluminum"],
-        "answer": "Iron"
+        "question": "Which river basin does the Northern Railway cover?",
+        "options": [
+          "Ganga Basin",
+          "Godavari Basin",
+          "Krishna Basin",
+          "Narmada Basin"
+        ],
+        "answer": "Ganga Basin"
       },
       {
-        "question_id": "geo_quiz_ques_001373",
+        "question_id": "geo_quiz_ques_002685",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which country is the largest producer of bauxite?",
-        "options": ["Australia", "India", "Brazil", "Russia"],
-        "answer": "Australia"
+        "question": "What is a major feature of Konkan Railway?",
+        "options": [
+          "Runs parallel to the western coast near Arabian Sea",
+          "Runs across the Himalayan region",
+          "Connects the North and South India via East coast",
+          "Runs through the Central Indian plateau"
+        ],
+        "answer": "Runs parallel to the western coast near Arabian Sea"
       },
       {
-        "question_id": "geo_quiz_ques_001374",
+        "question_id": "geo_quiz_ques_002686",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Placer deposits are associated with which mineral?",
-        "options": ["Gold", "Iron ore", "Coal", "Bauxite"],
-        "answer": "Gold"
+        "question": "Which city is home to the Rail Coach Factory in India?",
+        "options": ["Kapurthala", "Perambur", "Bangalore", "Varanasi"],
+        "answer": "Kapurthala"
       },
       {
-        "question_id": "geo_quiz_ques_001375",
+        "question_id": "geo_quiz_ques_002687",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral is used in the manufacture of steel?",
-        "options": ["Iron ore", "Copper", "Aluminum", "Gold"],
-        "answer": "Iron ore"
+        "question": "Which city is the headquarters of South Central Railway zone?",
+        "options": ["Secunderabad", "Hyderabad", "Chennai", "Vijayawada"],
+        "answer": "Secunderabad"
       },
       {
-        "question_id": "geo_quiz_ques_001376",
+        "question_id": "geo_quiz_ques_002688",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "The mineral ‘Galena’ is the primary source for which metal?",
-        "options": ["Lead", "Zinc", "Copper", "Iron"],
-        "answer": "Lead"
+        "question": "Which city has the Rail Wheel Plant located?",
+        "options": ["Bangalore", "Perambur", "Kapurthala", "Mumbai"],
+        "answer": "Bangalore"
       },
       {
-        "question_id": "geo_quiz_ques_001377",
+        "question_id": "geo_quiz_ques_002689",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral is primarily used in the production of fertilizers?",
-        "options": ["Phosphate rock", "Gold", "Coal", "Bauxite"],
-        "answer": "Phosphate rock"
+        "question": "Which port in Gujarat is a major hub connecting the western coast?",
+        "options": ["Kandla Port", "Mundra Port", "Hazira Port", "Okha Port"],
+        "answer": "Kandla Port"
       },
       {
-        "question_id": "geo_quiz_ques_001378",
+        "question_id": "geo_quiz_ques_002690",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which country is the largest producer of diamonds?",
-        "options": ["Russia", "Botswana", "South Africa", "Canada"],
-        "answer": "Russia"
+        "question": "Which port is the major port located in Odisha on the east coast?",
+        "options": [
+          "Paradip Port",
+          "Haldia Port",
+          "Kolkata Port",
+          "Visakhapatnam Port"
+        ],
+        "answer": "Paradip Port"
       },
       {
-        "question_id": "geo_quiz_ques_001379",
+        "question_id": "geo_quiz_ques_002691",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral is called ‘Fool’s Gold’?",
-        "options": ["Pyrite", "Gold", "Copper", "Hematite"],
-        "answer": "Pyrite"
+        "question": "Which Indian city has the largest metro rail network as of 2025?",
+        "options": ["Delhi", "Mumbai", "Kolkata", "Bangalore"],
+        "answer": "Delhi"
       },
       {
-        "question_id": "geo_quiz_ques_001380",
+        "question_id": "geo_quiz_ques_002692",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "Which mineral is used in making aircraft and electrical equipment?",
-        "options": ["Aluminum", "Iron", "Copper", "Gold"],
-        "answer": "Aluminum"
+        "question": "Which of the following is the longest national highway in India?",
+        "options": ["NH-44", "NH-48", "NH-27", "NH-66"],
+        "answer": "NH-44"
+      },
+      {
+        "question_id": "geo_quiz_ques_002693",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which is the busiest airport in India in terms of passenger traffic?",
+        "options": [
+          "Indira Gandhi International Airport, Delhi",
+          "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+          "Kempegowda International Airport, Bangalore",
+          "Chennai International Airport"
+        ],
+        "answer": "Indira Gandhi International Airport, Delhi"
+      },
+      {
+        "question_id": "geo_quiz_ques_002694",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which port is the largest in terms of cargo handling capacity in India?",
+        "options": [
+          "Jawaharlal Nehru Port (Nhava Sheva)",
+          "Mumbai Port",
+          "Kandla Port",
+          "Chennai Port"
+        ],
+        "answer": "Jawaharlal Nehru Port (Nhava Sheva)"
+      },
+      {
+        "question_id": "geo_quiz_ques_002695",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "The Konkan Railway connects which two cities?",
+        "options": [
+          "Mumbai and Mangalore",
+          "Mumbai and Chennai",
+          "Mumbai and Hyderabad",
+          "Mumbai and Kolkata"
+        ],
+        "answer": "Mumbai and Mangalore"
+      },
+      {
+        "question_id": "geo_quiz_ques_002696",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which city has the headquarters of the Eastern Railway zone?",
+        "options": ["Kolkata", "Delhi", "Mumbai", "Chennai"],
+        "answer": "Kolkata"
+      },
+      {
+        "question_id": "geo_quiz_ques_002697",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which river does the Suez Canal link to the Mediterranean Sea?",
+        "options": ["Not applicable to India", "Ganga", "Yamuna", "Narmada"],
+        "answer": "Not applicable to India"
+      },
+      {
+        "question_id": "geo_quiz_ques_002698",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which state has the maximum length of national highways?",
+        "options": ["Maharashtra", "Uttar Pradesh", "Rajasthan", "Tamil Nadu"],
+        "answer": "Maharashtra"
+      },
+      {
+        "question_id": "geo_quiz_ques_002699",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which is the first metro rail project in India?",
+        "options": [
+          "Kolkata Metro",
+          "Delhi Metro",
+          "Mumbai Metro",
+          "Chennai Metro"
+        ],
+        "answer": "Kolkata Metro"
+      },
+      {
+        "question_id": "geo_quiz_ques_002700",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "Which of the following airports is the busiest cargo airport in India?",
+        "options": ["Mumbai", "Delhi", "Bangalore", "Chennai"],
+        "answer": "Mumbai"
       }
     ],
     "hindi_question": [
       {
-        "question_id": "geo_quiz_ques_001351",
+        "question_id": "geo_quiz_ques_002671",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "पृथ्वी की परत में सबसे प्रचुर धातु कौन सी है?",
-        "options": ["एल्यूमिनियम", "लोहा", "तांबा", "सोना"],
-        "answer": "एल्यूमिनियम"
+        "question": "भारतीय रेलवे नेटवर्क का विश्व रैंकिंग क्या है?",
+        "options": ["तीसरा", "पहला", "दूसरा", "चौथा"],
+        "answer": "तीसरा"
       },
       {
-        "question_id": "geo_quiz_ques_001352",
+        "question_id": "geo_quiz_ques_002672",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "विश्व में कोयले का सबसे बड़ा उत्पादक देश कौन सा है?",
-        "options": ["चीन", "संयुक्त राज्य अमेरिका", "भारत", "ऑस्ट्रेलिया"],
-        "answer": "चीन"
+        "question": "वर्तमान में भारतीय रेलवे के कितने जोन हैं?",
+        "options": ["17", "18", "19", "20"],
+        "answer": "17"
       },
       {
-        "question_id": "geo_quiz_ques_001353",
+        "question_id": "geo_quiz_ques_002673",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "बॉक्साइट किस धातु का प्राथमिक अयस्क है?",
-        "options": ["एल्यूमिनियम", "लोहा", "तांबा", "सीसा"],
-        "answer": "एल्यूमिनियम"
-      },
-      {
-        "question_id": "geo_quiz_ques_001354",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "‘ब्लैक गोल्ड’ किसे संदर्भित करता है?",
-        "options": ["पेट्रोलियम", "सोना", "कोयला", "लौह अयस्क"],
-        "answer": "पेट्रोलियम"
-      },
-      {
-        "question_id": "geo_quiz_ques_001355",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "वैश्विक स्तर पर लौह अयस्क उत्पादन में कौन सा देश अग्रणी है?",
-        "options": ["ऑस्ट्रेलिया", "ब्राजील", "भारत", "रूस"],
-        "answer": "ऑस्ट्रेलिया"
-      },
-      {
-        "question_id": "geo_quiz_ques_001356",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "तांबा मुख्य रूप से किसमें उपयोग किया जाता है?",
-        "options": ["विद्युत तारों", "आभूषण", "निर्माण", "ईंधन"],
-        "answer": "विद्युत तारों"
-      },
-      {
-        "question_id": "geo_quiz_ques_001357",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "जस्ता का प्राथमिक स्रोत कौन सा खनिज है?",
-        "options": ["स्फालेराइट", "हैमटाइट", "गैलेना", "बॉक्साइट"],
-        "answer": "स्फालेराइट"
-      },
-      {
-        "question_id": "geo_quiz_ques_001358",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "कौन सा खनिज ‘मूर्खों का सोना’ कहलाता है?",
-        "options": ["पाइराइट", "सोना", "तांबा", "लोहा"],
-        "answer": "पाइराइट"
-      },
-      {
-        "question_id": "geo_quiz_ques_001359",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "हीरे मुख्य रूप से कहाँ से खनन किए जाते हैं?",
+        "question": "भारत में एकमात्र मेट्रो रेल जो एक अलग रेलवे जोन के रूप में मान्यता प्राप्त है, कौन सी है?",
         "options": [
-          "किम्बरलाइट पाइप्स",
-          "तलछटी निक्षेप",
-          "लैटेराइट मिट्टियाँ",
-          "आग्नेय चट्टानें"
+          "कोलकाता मेट्रो",
+          "दिल्ली मेट्रो",
+          "मुंबई मेट्रो",
+          "बेंगलुरु मेट्रो"
         ],
-        "answer": "किम्बरलाइट पाइप्स"
+        "answer": "कोलकाता मेट्रो"
       },
       {
-        "question_id": "geo_quiz_ques_001360",
+        "question_id": "geo_quiz_ques_002674",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "प्राकृतिक गैस का सबसे बड़ा उत्पादक देश कौन सा है?",
-        "options": ["संयुक्त राज्य अमेरिका", "रूस", "सऊदी अरब", "ईरान"],
-        "answer": "संयुक्त राज्य अमेरिका"
+        "question": "भारत में पहली रेलवे लाइन सार्वजनिक परिवहन के लिए कब शुरू की गई थी?",
+        "options": ["1853", "1857", "1860", "1845"],
+        "answer": "1853"
       },
       {
-        "question_id": "geo_quiz_ques_001361",
+        "question_id": "geo_quiz_ques_002675",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "सीमेंट निर्माण में मुख्य रूप से कौन सा खनिज संसाधन उपयोग किया जाता है?",
-        "options": ["चूना पत्थर", "बॉक्साइट", "लौह अयस्क", "कोयला"],
-        "answer": "चूना पत्थर"
-      },
-      {
-        "question_id": "geo_quiz_ques_001362",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "मैंगनीज मुख्य रूप से किसमें उपयोग किया जाता है?",
-        "options": ["इस्पात उत्पादन", "आभूषण", "विद्युत तारों", "पेंट्स"],
-        "answer": "इस्पात उत्पादन"
-      },
-      {
-        "question_id": "geo_quiz_ques_001363",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "उर्वरक का प्रमुख घटक कौन सा खनिज है?",
-        "options": ["फॉस्फेट चट्टान", "सोना", "हीरा", "बॉक्साइट"],
-        "answer": "फॉस्फेट चट्टान"
-      },
-      {
-        "question_id": "geo_quiz_ques_001364",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "लौह अयस्क का निष्कर्षण मुख्य रूप से किसके माध्यम से होता है?",
-        "options": ["खुला गड्ढा खनन", "प्लेसर खनन", "ड्रिलिंग", "कुचलना"],
-        "answer": "खुला गड्ढा खनन"
-      },
-      {
-        "question_id": "geo_quiz_ques_001365",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "इलेक्ट्रॉनिक चिप्स और सेमीकंडक्टर्स बनाने में कौन सा खनिज उपयोग किया जाता है?",
-        "options": ["सिलिकन", "सोना", "तांबा", "लोहा"],
-        "answer": "सिलिकन"
-      },
-      {
-        "question_id": "geo_quiz_ques_001366",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "सोने का सबसे बड़ा उत्पादक देश कौन सा है?",
+        "question": "निम्नलिखित में से कौन सी भारतीय पर्वतीय रेलवे यूनेस्को विश्व धरोहर स्थल नहीं है?",
         "options": [
-          "चीन",
-          "दक्षिण अफ्रीका",
-          "ऑस्ट्रेलिया",
-          "संयुक्त राज्य अमेरिका"
+          "उत्तर पूर्वी रेलवे",
+          "दार्जिलिंग हिमालयन रेलवे",
+          "नीलगिरी पर्वत रेलवे",
+          "कालका-शिमला रेलवे"
         ],
-        "answer": "चीन"
+        "answer": "उत्तर पूर्वी रेलवे"
       },
       {
-        "question_id": "geo_quiz_ques_001367",
+        "question_id": "geo_quiz_ques_002676",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "‘गैलेना’ खनिज किस धातु का प्राथमिक स्रोत है?",
-        "options": ["सीसा", "जस्ता", "तांबा", "लोहा"],
-        "answer": "सीसा"
+        "question": "कौन सी रेलवे लाइन अरब सागर और पश्चिमी घाट के समानांतर चलती है?",
+        "options": [
+          "कोंकण रेलवे",
+          "दक्षिण मध्य रेलवे",
+          "दक्षिणी रेलवे",
+          "दक्षिण पूर्वी रेलवे"
+        ],
+        "answer": "कोंकण रेलवे"
       },
       {
-        "question_id": "geo_quiz_ques_001368",
+        "question_id": "geo_quiz_ques_002677",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "पौधों के लाखों वर्षों तक अपघटन से कौन सा ऊर्जा संसाधन बनता है?",
-        "options": ["कोयला", "प्राकृतिक गैस", "यूरेनियम", "लौह अयस्क"],
-        "answer": "कोयला"
+        "question": "रेलव्हील फैक्ट्री कहाँ स्थित है?",
+        "options": ["बेंगलुरु", "कपूरथला", "चेन्नई", "पटियाला"],
+        "answer": "बेंगलुरु"
       },
       {
-        "question_id": "geo_quiz_ques_001369",
+        "question_id": "geo_quiz_ques_002678",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "कौन सा खनिज संसाधन ‘काला हीरा’ भी कहलाता है?",
-        "options": ["कोयला", "हीरा", "ग्रेफाइट", "सोना"],
-        "answer": "कोयला"
+        "question": "इंटीग्रल कोच फैक्ट्री कहाँ स्थित है?",
+        "options": ["पेरंबूर (चेन्नई)", "कपूरथला", "बेंगलुरु", "मुंबई"],
+        "answer": "पेरंबूर (चेन्नई)"
       },
       {
-        "question_id": "geo_quiz_ques_001370",
+        "question_id": "geo_quiz_ques_002679",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "पृथ्वी से खनिज निकालने की प्रक्रिया को क्या कहते हैं?",
-        "options": ["खनन", "ड्रिलिंग", "गलन", "परिष्करण"],
-        "answer": "खनन"
+        "question": "तमिलनाडु में स्थित पर्यावरण-अनुकूल बंदरगाह कौन सा है?",
+        "options": [
+          "एन्नोर बंदरगाह",
+          "चेन्नई बंदरगाह",
+          "तुतूकुडी बंदरगाह",
+          "कोचि बंदरगाह"
+        ],
+        "answer": "एन्नोर बंदरगाह"
       },
       {
-        "question_id": "geo_quiz_ques_001371",
+        "question_id": "geo_quiz_ques_002680",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "तांबे का सबसे बड़ा उत्पादक देश कौन सा है?",
-        "options": ["चिली", "संयुक्त राज्य अमेरिका", "रूस", "भारत"],
-        "answer": "चिली"
+        "question": "तमिलनाडु में दूसरा सबसे बड़ा कंटेनर बंदरगाह कौन सा है?",
+        "options": [
+          "चेन्नई बंदरगाह",
+          "कोलकाता बंदरगाह",
+          "एन्नोर बंदरगाह",
+          "न्यू मंगलौर बंदरगाह"
+        ],
+        "answer": "चेन्नई बंदरगाह"
       },
       {
-        "question_id": "geo_quiz_ques_001372",
+        "question_id": "geo_quiz_ques_002681",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "‘हैमटाइट’ खनिज से मुख्य रूप से कौन सी धातु निकाली जाती है?",
-        "options": ["लोहा", "तांबा", "सोना", "एल्यूमिनियम"],
-        "answer": "लोहा"
+        "question": "किस शहर को 'कर्नाटक का प्रवेश द्वार' कहा जाता है?",
+        "options": ["मंगलौर", "बेंगलुरु", "मैसूर", "हुबली"],
+        "answer": "मंगलौर"
       },
       {
-        "question_id": "geo_quiz_ques_001373",
+        "question_id": "geo_quiz_ques_002682",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "बॉक्साइट का सबसे बड़ा उत्पादक देश कौन सा है?",
-        "options": ["ऑस्ट्रेलिया", "भारत", "ब्राजील", "रूस"],
-        "answer": "ऑस्ट्रेलिया"
+        "question": "भारत में सबसे ऊँचाई पर स्थित सबसे बड़ा रेलवे स्टेशन कौन सा है?",
+        "options": [
+          "घूम रेलवे स्टेशन",
+          "शिमला रेलवे स्टेशन",
+          "दार्जिलिंग रेलवे स्टेशन",
+          "ऊटी रेलवे स्टेशन"
+        ],
+        "answer": "घूम रेलवे स्टेशन"
       },
       {
-        "question_id": "geo_quiz_ques_001374",
+        "question_id": "geo_quiz_ques_002683",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "प्लेसर निक्षेप किस खनिज से संबंधित हैं?",
-        "options": ["सोना", "लौह अयस्क", "कोयला", "बॉक्साइट"],
-        "answer": "सोना"
+        "question": "भारत में डीजल लोकोमोटिव वर्क्स कहाँ स्थित है?",
+        "options": ["वाराणसी", "कपूरथला", "पेरंबूर", "बेंगलुरु"],
+        "answer": "वाराणसी"
       },
       {
-        "question_id": "geo_quiz_ques_001375",
+        "question_id": "geo_quiz_ques_002684",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "इस्पात निर्माण में कौन सा खनिज उपयोग किया जाता है?",
-        "options": ["लौह अयस्क", "तांबा", "एल्यूमिनियम", "सोना"],
-        "answer": "लौह अयस्क"
+        "question": "उत्तरी रेलवे किस नदी बेसिन को कवर करता है?",
+        "options": [
+          "गंगा बेसिन",
+          "गोदावरी बेसिन",
+          "कृष्णा बेसिन",
+          "नर्मदा बेसिन"
+        ],
+        "answer": "गंगा बेसिन"
       },
       {
-        "question_id": "geo_quiz_ques_001376",
+        "question_id": "geo_quiz_ques_002685",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "‘गैलेना’ खनिज किस धातु का प्राथमिक स्रोत है?",
-        "options": ["सीसा", "जस्ता", "तांबा", "लोहा"],
-        "answer": "सीसा"
+        "question": "कोंकण रेलवे की प्रमुख विशेषता क्या है?",
+        "options": [
+          "पश्चिमी तट के समानांतर अरब सागर के पास चलती है",
+          "हिमालय क्षेत्र के पार चलती है",
+          "पूर्वी तट के माध्यम से उत्तर और दक्षिण भारत को जोड़ती है",
+          "मध्य भारतीय पठार के माध्यम से चलती है"
+        ],
+        "answer": "पश्चिमी तट के समानांतर अरब सागर के पास चलती है"
       },
       {
-        "question_id": "geo_quiz_ques_001377",
+        "question_id": "geo_quiz_ques_002686",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "उर्वरकों के उत्पादन में मुख्य रूप से कौन सा खनिज उपयोग किया जाता है?",
-        "options": ["फॉस्फेट चट्टान", "सोना", "कोयला", "बॉक्साइट"],
-        "answer": "फॉस्फेट चट्टान"
+        "question": "भारत में रेल कोच फैक्ट्री किस शहर में है?",
+        "options": ["कपूरथला", "पेरंबूर", "बेंगलुरु", "वाराणसी"],
+        "answer": "कपूरथला"
       },
       {
-        "question_id": "geo_quiz_ques_001378",
+        "question_id": "geo_quiz_ques_002687",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "हीरों का सबसे बड़ा उत्पादक देश कौन सा है?",
-        "options": ["रूस", "बोत्सवाना", "दक्षिण अफ्रीका", "कनाडा"],
-        "answer": "रूस"
+        "question": "दक्षिण मध्य रेलवे जोन का मुख्यालय किस शहर में है?",
+        "options": ["सिकंदराबाद", "हैदराबाद", "चेन्नई", "विजयवाड़ा"],
+        "answer": "सिकंदराबाद"
       },
       {
-        "question_id": "geo_quiz_ques_001379",
+        "question_id": "geo_quiz_ques_002688",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "कौन सा खनिज ‘मूर्खों का सोना’ कहलाता है?",
-        "options": ["पाइराइट", "सोना", "तांबा", "हैमटाइट"],
-        "answer": "पाइराइट"
+        "question": "रेल व्हील प्लांट किस शहर में स्थित है?",
+        "options": ["बेंगलुरु", "पेरंबूर", "कपूरथला", "मुंबई"],
+        "answer": "बेंगलुरु"
       },
       {
-        "question_id": "geo_quiz_ques_001380",
+        "question_id": "geo_quiz_ques_002689",
         "exam_type": ["RRB Group D", "Other"],
         "subject": "Geography",
-        "question": "विमान और विद्युत उपकरण बनाने में कौन सा खनिज उपयोग किया जाता है?",
-        "options": ["एल्यूमिनियम", "लोहा", "तांबा", "सोना"],
-        "answer": "एल्यूमिनियम"
+        "question": "गुजरात में कौन सा बंदरगाह पश्चिमी तट को जोड़ने वाला प्रमुख केंद्र है?",
+        "options": [
+          "कांडला बंदरगाह",
+          "मुंद्रा बंदरगाह",
+          "हजीरा बंदरगाह",
+          "ओखा बंदरगाह"
+        ],
+        "answer": "कांडला बंदरगाह"
+      },
+      {
+        "question_id": "geo_quiz_ques_002690",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "पूर्वी तट पर ओडिशा में स्थित प्रमुख बंदरगाह कौन सा है?",
+        "options": [
+          "पारादीप बंदरगाह",
+          "हल्दिया बंदरगाह",
+          "कोलकाता बंदरगाह",
+          "विशाखापट्टनम बंदरगाह"
+        ],
+        "answer": "पारादीप बंदरगाह"
+      },
+      {
+        "question_id": "geo_quiz_ques_002691",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "2025 तक भारत में सबसे बड़ा मेट्रो रेल नेटवर्क वाला शहर कौन सा है?",
+        "options": ["दिल्ली", "मुंबई", "कोलकाता", "बेंगलुरु"],
+        "answer": "दिल्ली"
+      },
+      {
+        "question_id": "geo_quiz_ques_002692",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "निम्नलिखित में से कौन सा भारत का सबसे लंबा राष्ट्रीय राजमार्ग है?",
+        "options": ["NH-44", "NH-48", "NH-27", "NH-66"],
+        "answer": "NH-44"
+      },
+      {
+        "question_id": "geo_quiz_ques_002693",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "यात्री यातायात के मामले में भारत का सबसे व्यस्त हवाई अड्डा कौन सा है?",
+        "options": [
+          "इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डा, दिल्ली",
+          "छत्रपति शिवाजी महाराज अंतरराष्ट्रीय हवाई अड्डा, मुंबई",
+          "केम्पेगौड़ा अंतरराष्ट्रीय हवाई अड्डा, बेंगलुरु",
+          "चेन्नई अंतरराष्ट्रीय हवाई अड्डा"
+        ],
+        "answer": "इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डा, दिल्ली"
+      },
+      {
+        "question_id": "geo_quiz_ques_002694",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "भारत में माल संभालने की क्षमता के मामले में सबसे बड़ा बंदरगाह कौन सा है?",
+        "options": [
+          "जवाहरलाल नेहरू बंदरगाह (न्हावा शेवा)",
+          "मुंबई बंदरगाह",
+          "कांडला बंदरगाह",
+          "चेन्नई बंदरगाह"
+        ],
+        "answer": "जवाहरलाल नेहरू बंदरगाह (न्हावा शेवा)"
+      },
+      {
+        "question_id": "geo_quiz_ques_002695",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "कोंकण रेलवे किन दो शहरों को जोड़ता है?",
+        "options": [
+          "मुंबई और मंगलौर",
+          "मुंबई और चेन्नई",
+          "मुंबई और हैदराबाद",
+          "मुंबई और कोलकाता"
+        ],
+        "answer": "मुंबई और मंगलौर"
+      },
+      {
+        "question_id": "geo_quiz_ques_002696",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "पूर्वी रेलवे जोन का मुख्यालय किस शहर में है?",
+        "options": ["कोलकाता", "दिल्ली", "मुंबई", "चेन्नई"],
+        "answer": "कोलकाता"
+      },
+      {
+        "question_id": "geo_quiz_ques_002697",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "सुएज़ नहर किस नदी को भूमध्य सागर से जोड़ती है?",
+        "options": ["भारत पर लागू नहीं", "गंगा", "यमुना", "नर्मदा"],
+        "answer": "भारत पर लागू नहीं"
+      },
+      {
+        "question_id": "geo_quiz_ques_002698",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "किस राज्य में राष्ट्रीय राजमार्गों की सबसे अधिक लंबाई है?",
+        "options": ["महाराष्ट्र", "उत्तर प्रदेश", "राजस्थान", "तमिलनाडु"],
+        "answer": "महाराष्ट्र"
+      },
+      {
+        "question_id": "geo_quiz_ques_002699",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "भारत में पहला मेट्रो रेल प्रोजेक्ट कौन सा है?",
+        "options": [
+          "कोलकाता मेट्रो",
+          "दिल्ली मेट्रो",
+          "मुंबई मेट्रो",
+          "चेन्नई मेट्रो"
+        ],
+        "answer": "कोलकाता मेट्रो"
+      },
+      {
+        "question_id": "geo_quiz_ques_002700",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Geography",
+        "question": "निम्नलिखित में से कौन सा हवाई अड्डा भारत में सबसे व्यस्त मालवाहक हवाई अड्डा है?",
+        "options": ["मुंबई", "दिल्ली", "बेंगलुरु", "चेन्नई"],
+        "answer": "मुंबई"
       }
     ]
   }

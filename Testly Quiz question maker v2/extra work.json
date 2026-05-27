@@ -1,0 +1,1043 @@
+{
+  "test_id": "geo_quiz_00031",
+  "exam_type": [
+    "RRB Group D",
+    "Other"
+  ],
+  "status": "old",
+  "subject": "Geography",
+  "hindi_subject": "भूगोल",
+  "test_name": "Practice Set 48",
+  "hindi_test_name": "Practice Set 48",
+  "total_question": 30,
+  "topics": [
+    "Economic Geography: World Industries"
+  ],
+  "hindi_topics": [
+    "आर्थिक भूगोल: विश्व उद्योग"
+  ],
+  "question": [
+    {
+      "question_id": "geo_quiz_ques_001491",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry is known as the 'Sunrise Industry'?",
+      "options": [
+        "Information Technology",
+        "Textile Industry",
+        "Automobile Industry",
+        "Steel Industry"
+      ],
+      "answer": "Information Technology",
+      "explanation": "Information Technology is known as a 'Sunrise Industry'. This term is used for newly developing industries that are growing rapidly, showing high potential for future growth, innovation, and creating new jobs."
+    },
+    {
+      "question_id": "geo_quiz_ques_001492",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "The textile industry is mainly concentrated in which country?",
+      "options": [
+        "China",
+        "India",
+        "USA",
+        "Germany"
+      ],
+      "answer": "China",
+      "explanation": "The textile industry is mainly concentrated in China. China has a massive labor force, extensive manufacturing infrastructure, and abundant raw materials, making it the global leader in textile production."
+    },
+    {
+      "question_id": "geo_quiz_ques_001493",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which country is the largest producer of steel in the world?",
+      "options": [
+        "China",
+        "Japan",
+        "USA",
+        "India"
+      ],
+      "answer": "China",
+      "explanation": "China is the largest producer of steel in the world. The country's massive industrialization, infrastructure development, and large reserves of iron ore and coal drive this huge production capacity."
+    },
+    {
+      "question_id": "geo_quiz_ques_001494",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Silk production is mainly concentrated in which country?",
+      "options": [
+        "China",
+        "India",
+        "Brazil",
+        "Thailand"
+      ],
+      "answer": "China",
+      "explanation": "Silk production is mainly concentrated in China. Historically the birthplace of silk, China continues to dominate global production due to its favorable climate for mulberry trees and silkworm rearing."
+    },
+    {
+      "question_id": "geo_quiz_ques_001495",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry uses bauxite as its raw material?",
+      "options": [
+        "Aluminum manufacturing",
+        "Textile industry",
+        "Chemical industry",
+        "Petroleum refining"
+      ],
+      "answer": "Aluminum manufacturing",
+      "explanation": "The aluminum manufacturing industry relies on bauxite as its primary raw material. Bauxite is an ore that goes through a complex refining process to extract alumina, which is then smelted into pure aluminum metal."
+    },
+    {
+      "question_id": "geo_quiz_ques_001496",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "The term 'Heavy Industry' refers to industries dealing with:",
+      "options": [
+        "Manufacturing heavy machinery and steel",
+        "Textiles",
+        "Food processing",
+        "Electronics"
+      ],
+      "answer": "Manufacturing heavy machinery and steel",
+      "explanation": "Heavy Industry refers to industries that manufacture heavy machinery and steel. These industries require massive capital investment, large facilities, and produce heavy products used by other manufacturing sectors."
+    },
+    {
+      "question_id": "geo_quiz_ques_001497",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which fuel is primarily used in thermal power plants?",
+      "options": [
+        "Coal",
+        "Natural gas",
+        "Petroleum",
+        "Wood"
+      ],
+      "answer": "Coal",
+      "explanation": "Coal is primarily used as the fuel in thermal power plants. In these plants, coal is burned to heat water into steam, which then spins large turbines to generate electricity for millions of homes."
+    },
+    {
+      "question_id": "geo_quiz_ques_001498",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry is the backbone of the Indian economy?",
+      "options": [
+        "Agriculture",
+        "Information Technology",
+        "Textile Industry",
+        "Steel Industry"
+      ],
+      "answer": "Agriculture",
+      "explanation": "Agriculture is widely considered the backbone of the Indian economy. It provides direct employment to a massive percentage of the population and supplies essential raw materials to various other agro-based industries."
+    },
+    {
+      "question_id": "geo_quiz_ques_001499",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which country is known as the 'Detroit of Europe' for its automobile industry?",
+      "options": [
+        "Germany",
+        "France",
+        "Italy",
+        "United Kingdom"
+      ],
+      "answer": "Germany",
+      "explanation": "Germany is often called the 'Detroit of Europe' because of its powerful automobile industry. Similar to Detroit in the USA, Germany is home to major global car manufacturers and a highly advanced automotive sector."
+    },
+    {
+      "question_id": "geo_quiz_ques_001500",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry is predominant in the Ruhr Valley of Germany?",
+      "options": [
+        "Steel and coal",
+        "Textiles",
+        "Electronics",
+        "Automobiles"
+      ],
+      "answer": "Steel and coal",
+      "explanation": "The steel and coal industries are predominant in the Ruhr Valley of Germany. This region is historically rich in coal deposits, making it a natural and highly efficient hub for steel mills that require massive amounts of energy."
+    },
+    {
+      "question_id": "geo_quiz_ques_001501",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which is the largest oil-producing region in the world?",
+      "options": [
+        "Middle East",
+        "North America",
+        "Russia",
+        "South America"
+      ],
+      "answer": "Middle East",
+      "explanation": "The Middle East is the largest oil-producing region in the world. Countries in this region sit on top of massive underground petroleum reserves, making them global leaders in crude oil extraction and export."
+    },
+    {
+      "question_id": "geo_quiz_ques_001502",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Silk production is also called:",
+      "options": [
+        "Sericulture",
+        "Sericulture",
+        "Sericulture",
+        "Sericulture"
+      ],
+      "answer": "Sericulture",
+      "explanation": "The commercial rearing of silkworms for the production of silk is called Sericulture. This process involves feeding mulberry leaves to silkworms so they can spin the precious silk threads used in making textiles."
+    },
+    {
+      "question_id": "geo_quiz_ques_001503",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "The cotton textile industry is mainly concentrated in which Indian city?",
+      "options": [
+        "Mumbai",
+        "Kolkata",
+        "Bangalore",
+        "Chennai"
+      ],
+      "answer": "Mumbai",
+      "explanation": "The cotton textile industry in India is mainly concentrated in Mumbai. Mumbai's humid coastal climate prevents the cotton threads from breaking easily, and its major port facilities make importing and exporting very convenient."
+    },
+    {
+      "question_id": "geo_quiz_ques_001504",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which country is the leading producer of natural gas in the world?",
+      "options": [
+        "United States",
+        "Russia",
+        "Iran",
+        "Saudi Arabia"
+      ],
+      "answer": "United States",
+      "explanation": "The United States is the leading producer of natural gas in the world. The use of advanced drilling technologies, like hydraulic fracturing (fracking), has allowed the US to extract vast amounts of natural gas from underground shale rock."
+    },
+    {
+      "question_id": "geo_quiz_ques_001505",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "The ‘Silicon Valley’ is famous for which industry?",
+      "options": [
+        "Information Technology",
+        "Automobile",
+        "Steel",
+        "Textile"
+      ],
+      "answer": "Information Technology",
+      "explanation": "The 'Silicon Valley' in California is famous worldwide for the Information Technology industry. It is the global hub for high-tech innovation, software development, and is home to the headquarters of the largest technology corporations."
+    },
+    {
+      "question_id": "geo_quiz_ques_001506",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry is located near the source of iron ore and coal?",
+      "options": [
+        "Steel industry",
+        "Textile industry",
+        "Leather industry",
+        "Paper industry"
+      ],
+      "answer": "Steel industry",
+      "explanation": "The steel industry is typically located near the sources of iron ore and coal. Because both of these raw materials are incredibly heavy and bulky, building the factories close to the mines saves a massive amount of transportation costs."
+    },
+    {
+      "question_id": "geo_quiz_ques_001507",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which city is known as the ‘Manchester of India’?",
+      "options": [
+        "Ahmedabad",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
+      ],
+      "answer": "Ahmedabad",
+      "explanation": "Ahmedabad is popularly known as the 'Manchester of India'. Similar to Manchester in the UK, Ahmedabad developed a booming and highly successful cotton textile industry due to its ideal geographical location and climate."
+    },
+    {
+      "question_id": "geo_quiz_ques_001508",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Where is the automobile industry in the USA primarily located?",
+      "options": [
+        "Detroit",
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "answer": "Detroit",
+      "explanation": "The automobile industry in the USA is primarily located in Detroit. For decades, Detroit has been the historical heart of the American automotive sector, housing the major factories and headquarters of the country's top car manufacturers."
+    },
+    {
+      "question_id": "geo_quiz_ques_001509",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry is called the ‘Cottage Industry’?",
+      "options": [
+        "Handicrafts and small-scale industries",
+        "Steel industry",
+        "Textile mills",
+        "Chemical industry"
+      ],
+      "answer": "Handicrafts and small-scale industries",
+      "explanation": "Handicrafts and small-scale industries are collectively called the 'Cottage Industry'. These are typically small, home-based businesses where goods are manufactured by hand or with simple tools by local artisans and family members."
+    },
+    {
+      "question_id": "geo_quiz_ques_001510",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which is the main raw material used in the paper industry?",
+      "options": [
+        "Wood pulp",
+        "Cotton",
+        "Iron ore",
+        "Coal"
+      ],
+      "answer": "Wood pulp",
+      "explanation": "Wood pulp is the main raw material used in the paper industry. Trees are harvested, chipped, and then chemically or mechanically broken down into a soft, wet pulp which is dried and pressed to make paper sheets."
+    },
+    {
+      "question_id": "geo_quiz_ques_001511",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which country is the leading producer of automobiles in the world?",
+      "options": [
+        "China",
+        "Japan",
+        "Germany",
+        "United States"
+      ],
+      "answer": "China",
+      "explanation": "China is currently the leading producer of automobiles in the world. Their massive domestic market, strong government support, and highly efficient manufacturing infrastructure allow them to produce more vehicles than any other nation."
+    },
+    {
+      "question_id": "geo_quiz_ques_001512",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "The chemical industry is mainly concentrated near sources of:",
+      "options": [
+        "Raw materials and markets",
+        "Water bodies",
+        "Textile mills",
+        "Forests"
+      ],
+      "answer": "Raw materials and markets",
+      "explanation": "The chemical industry is mainly concentrated near sources of raw materials and markets. Chemicals can be hazardous or expensive to transport over long distances, so locating plants near materials or buyers reduces logistical risks and overall costs."
+    },
+    {
+      "question_id": "geo_quiz_ques_001513",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry is known for producing fertilizers and pesticides?",
+      "options": [
+        "Chemical industry",
+        "Textile industry",
+        "Steel industry",
+        "Automobile industry"
+      ],
+      "answer": "Chemical industry",
+      "explanation": "The Chemical industry is known for producing agricultural fertilizers and pesticides. These manufactured chemical products are essential for modern farming, helping to enrich the soil with nutrients and protect crops from harmful insects and diseases."
+    },
+    {
+      "question_id": "geo_quiz_ques_001514",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which country is the leading producer of petroleum refining?",
+      "options": [
+        "United States",
+        "Saudi Arabia",
+        "Russia",
+        "China"
+      ],
+      "answer": "United States",
+      "explanation": "The United States is the leading producer of petroleum refining. While other countries might extract more crude oil, the US has the largest and most highly advanced refinery infrastructure to turn that crude oil into usable consumer fuels like gasoline."
+    },
+    {
+      "question_id": "geo_quiz_ques_001515",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry uses ‘hematite’ as its main raw material?",
+      "options": [
+        "Steel industry",
+        "Textile industry",
+        "Paper industry",
+        "Food processing"
+      ],
+      "answer": "Steel industry",
+      "explanation": "The steel industry uses an iron ore called 'hematite' as its main raw material. Hematite is a rock highly rich in iron content, which is melted down in massive blast furnaces to extract the pure iron needed to manufacture strong steel."
+    },
+    {
+      "question_id": "geo_quiz_ques_001516",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "The automobile industry is often located near:",
+      "options": [
+        "Markets and transport facilities",
+        "Coal mines",
+        "Cotton fields",
+        "Forests"
+      ],
+      "answer": "Markets and transport facilities",
+      "explanation": "The automobile industry is often located near markets and transport facilities. Finished cars are very bulky and expensive to ship, so building factories closer to consumers and major railway lines or port facilities makes distribution much more efficient."
+    },
+    {
+      "question_id": "geo_quiz_ques_001517",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which Indian city is known for its large textile mills?",
+      "options": [
+        "Mumbai",
+        "Chennai",
+        "Kolkata",
+        "Bangalore"
+      ],
+      "answer": "Mumbai",
+      "explanation": "Mumbai is an Indian city historically renowned for its large textile mills. Its deep-water port made it easy to export finished goods, and the local humid climate is perfectly suited for spinning strong cotton yarn without it snapping."
+    },
+    {
+      "question_id": "geo_quiz_ques_001518",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which industry is based on the utilization of palm oil and natural rubber?",
+      "options": [
+        "Rubber and oil industry",
+        "Fishing industry",
+        "Steel industry",
+        "Textile industry"
+      ],
+      "answer": "Rubber and oil industry",
+      "explanation": "The Rubber and oil industry is based on the utilization of palm oil and natural rubber. These are crucial raw materials extracted from specific tropical trees, heavily used to manufacture everyday items ranging from vehicle tires to cooking products."
+    },
+    {
+      "question_id": "geo_quiz_ques_001519",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "Which country is the largest exporter of textiles and garments?",
+      "options": [
+        "China",
+        "India",
+        "Bangladesh",
+        "Turkey"
+      ],
+      "answer": "China",
+      "explanation": "China is the world's largest exporter of textiles and garments. Their unmatched manufacturing scale, low production costs, and highly integrated supply chain make them the absolute global powerhouse for clothing and fabric distribution."
+    },
+    {
+      "question_id": "geo_quiz_ques_001520",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "The term ‘agro-based industry’ refers to industries based on:",
+      "options": [
+        "Agricultural raw materials",
+        "Petroleum extraction",
+        "Mining",
+        "Iron ore processing"
+      ],
+      "answer": "Agricultural raw materials",
+      "explanation": "The term 'agro-based industry' refers to industries that rely primarily on agricultural raw materials. Common examples include sugar mills that need freshly harvested sugarcane, or cotton textile mills that require raw cotton straight from the farms."
+    }
+  ],
+  "hindi_question": [
+    {
+      "question_id": "geo_quiz_ques_001491",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा उद्योग 'सनराइज इंडस्ट्री' के रूप में जाना जाता है?",
+      "options": [
+        "सूचना प्रौद्योगिकी",
+        "वस्त्र उद्योग",
+        "ऑटोमोबाइल उद्योग",
+        "इस्पात उद्योग"
+      ],
+      "answer": "सूचना प्रौद्योगिकी",
+      "explanation": "सूचना प्रौद्योगिकी को 'सनराइज इंडस्ट्री' के रूप में जाना जाता है । यह शब्द उन नए विकसित हो रहे उद्योगों के लिए प्रयोग किया जाता है जो तेजी से बढ़ रहे हैं, जिनमें भविष्य के विकास, नवाचार और नई नौकरियां पैदा करने की उच्च क्षमता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001492",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "वस्त्र उद्योग मुख्य रूप से किस देश में केंद्रित है?",
+      "options": [
+        "चीन",
+        "भारत",
+        "संयुक्त राज्य अमेरिका",
+        "जर्मनी"
+      ],
+      "answer": "चीन",
+      "explanation": "वस्त्र उद्योग मुख्य रूप से चीन में केंद्रित है । चीन के पास एक विशाल श्रम शक्ति, व्यापक विनिर्माण बुनियादी ढांचा और प्रचुर मात्रा में कच्चे माल हैं, जो इसे कपड़ा उत्पादन में वैश्विक नेता बनाते हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001493",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "विश्व में इस्पात का सबसे बड़ा उत्पादक देश कौन सा है?",
+      "options": [
+        "चीन",
+        "जापान",
+        "संयुक्त राज्य अमेरिका",
+        "भारत"
+      ],
+      "answer": "चीन",
+      "explanation": "चीन दुनिया में इस्पात का सबसे बड़ा उत्पादक है । देश का बड़े पैमाने पर औद्योगीकरण, बुनियादी ढांचे का विकास, और लौह अयस्क तथा कोयले का विशाल भंडार इस विशाल उत्पादन क्षमता को चलाते हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001494",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "रेशम उत्पादन मुख्य रूप से किस देश में केंद्रित है?",
+      "options": [
+        "चीन",
+        "भारत",
+        "ब्राजील",
+        "थाईलैंड"
+      ],
+      "answer": "चीन",
+      "explanation": "रेशम उत्पादन मुख्य रूप से चीन में केंद्रित है । ऐतिहासिक रूप से रेशम का जन्मस्थान होने के नाते, चीन शहतूत के पेड़ों और रेशम के कीड़ों के पालन के लिए अपनी अनुकूल जलवायु के कारण वैश्विक उत्पादन पर हावी है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001495",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा उद्योग बॉक्साइट को अपने कच्चे माल के रूप में उपयोग करता है?",
+      "options": [
+        "एल्यूमीनियम विनिर्माण",
+        "वस्त्र उद्योग",
+        "रासायनिक उद्योग",
+        "पेट्रोलियम शोधन"
+      ],
+      "answer": "एल्यूमीनियम विनिर्माण",
+      "explanation": "एल्यूमीनियम विनिर्माण उद्योग अपने प्राथमिक कच्चे माल के रूप में बॉक्साइट पर निर्भर करता है । बॉक्साइट एक अयस्क है जिसे एल्यूमिना निकालने के लिए एक जटिल प्रक्रिया से परिष्कृत किया जाता है, जिसे बाद में शुद्ध एल्यूमीनियम धातु में पिघलाया जाता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001496",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "‘हैवी इंडस्ट्री’ शब्द का तात्पर्य उन उद्योगों से है जो निम्नलिखित से संबंधित हैं:",
+      "options": [
+        "भारी मशीनरी और इस्पात विनिर्माण",
+        "वस्त्र",
+        "खाद्य प्रसंस्करण",
+        "इलेक्ट्रॉनिक्स"
+      ],
+      "answer": "भारी मशीनरी और इस्पात विनिर्माण",
+      "explanation": "भारी उद्योग का तात्पर्य उन उद्योगों से है जो भारी मशीनरी और इस्पात का निर्माण करते हैं । इन उद्योगों में बड़े पैमाने पर पूंजी निवेश और बड़ी सुविधाओं की आवश्यकता होती है, और ये अन्य विनिर्माण क्षेत्रों द्वारा उपयोग किए जाने वाले भारी उत्पाद बनाते हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001497",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "थर्मल पावर प्लांट में मुख्य रूप से कौन सा ईंधन उपयोग किया जाता है?",
+      "options": [
+        "कोयला",
+        "प्राकृतिक गैस",
+        "पेट्रोलियम",
+        "लकड़ी"
+      ],
+      "answer": "कोयला",
+      "explanation": "थर्मल पावर प्लांट में मुख्य रूप से कोयले का उपयोग ईंधन के रूप में किया जाता है । इन संयंत्रों में, पानी को भाप में बदलने के लिए कोयले को जलाया जाता है, जो फिर लाखों घरों के लिए बिजली पैदा करने के लिए बड़े टर्बाइन को घुमाता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001498",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "भारतीय अर्थव्यवस्था की रीढ़ कौन सा उद्योग है?",
+      "options": [
+        "कृषि",
+        "सूचना प्रौद्योगिकी",
+        "वस्त्र उद्योग",
+        "इस्पात उद्योग"
+      ],
+      "answer": "कृषि",
+      "explanation": "कृषि को व्यापक रूप से भारतीय अर्थव्यवस्था की रीढ़ माना जाता है । यह आबादी के एक बड़े प्रतिशत को प्रत्यक्ष रोजगार प्रदान करता है और विभिन्न कृषि आधारित उद्योगों को आवश्यक कच्चे माल की आपूर्ति करता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001499",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा देश अपने ऑटोमोबाइल उद्योग के लिए ‘यूरोप का डेट्रॉइट’ के रूप में जाना जाता है?",
+      "options": [
+        "जर्मनी",
+        "फ्रांस",
+        "इटली",
+        "यूनाइटेड किंगडम"
+      ],
+      "answer": "जर्मनी",
+      "explanation": "जर्मनी को इसके शक्तिशाली ऑटोमोबाइल उद्योग के कारण अक्सर 'यूरोप का डेट्रॉइट' कहा जाता है । अमेरिका में डेट्रॉइट के समान, जर्मनी प्रमुख वैश्विक कार निर्माताओं और एक अत्यधिक उन्नत ऑटोमोटिव क्षेत्र का घर है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001500",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "जर्मनी के रुhr वैली में कौन सा उद्योग प्रमुख है?",
+      "options": [
+        "इस्पात और कोयला",
+        "वस्त्र",
+        "इलेक्ट्रॉनिक्स",
+        "ऑटोमोबाइल"
+      ],
+      "answer": "इस्पात और कोयला",
+      "explanation": "जर्मनी की रुहर घाटी में इस्पात और कोयला उद्योग प्रमुख हैं । यह क्षेत्र ऐतिहासिक रूप से कोयले के भंडार में समृद्ध है, जो इसे इस्पात मिलों के लिए एक प्राकृतिक और अत्यधिक कुशल केंद्र बनाता है जिन्हें भारी मात्रा में ऊर्जा की आवश्यकता होती है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001501",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "विश्व का सबसे बड़ा तेल उत्पादक क्षेत्र कौन सा है?",
+      "options": [
+        "मध्य पूर्व",
+        "उत्तरी अमेरिका",
+        "रूस",
+        "दक्षिण अमेरिका"
+      ],
+      "answer": "मध्य पूर्व",
+      "explanation": "मध्य पूर्व दुनिया का सबसे बड़ा तेल उत्पादक क्षेत्र है । इस क्षेत्र के देश बड़े पैमाने पर भूमिगत पेट्रोलियम भंडार के ऊपर स्थित हैं, जो उन्हें कच्चे तेल के निष्कर्षण और निर्यात में वैश्विक नेता बनाते हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001502",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "रेशम उत्पादन को और क्या कहा जाता है?",
+      "options": [
+        "रेशम उत्पादन",
+        "रेशम उत्पादन",
+        "रेशम उत्पादन",
+        "रेशम उत्पादन"
+      ],
+      "answer": "रेशम उत्पादन",
+      "explanation": "रेशम के उत्पादन के लिए रेशम के कीड़ों के व्यावसायिक पालन को सेरीकल्चर (रेशम उत्पादन) कहा जाता है । इस प्रक्रिया में रेशम के कीड़ों को शहतूत के पत्ते खिलाए जाते हैं ताकि वे वस्त्र बनाने में उपयोग किए जाने वाले कीमती रेशम के धागे बना सकें।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001503",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कपास वस्त्र उद्योग मुख्य रूप से भारत के किस शहर में केंद्रित है?",
+      "options": [
+        "मुंबई",
+        "कोलकाता",
+        "बेंगलुरु",
+        "चेन्नई"
+      ],
+      "answer": "मुंबई",
+      "explanation": "भारत में सूती वस्त्र उद्योग मुख्य रूप से मुंबई में केंद्रित है । मुंबई की नम तटीय जलवायु सूती धागों को आसानी से टूटने से बचाती है, और इसकी प्रमुख बंदरगाह सुविधाएं आयात और निर्यात को बहुत सुविधाजनक बनाती हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001504",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "विश्व में प्राकृतिक गैस का अग्रणी उत्पादक देश कौन सा है?",
+      "options": [
+        "संयुक्त राज्य अमेरिका",
+        "रूस",
+        "ईरान",
+        "सऊदी अरब"
+      ],
+      "answer": "संयुक्त राज्य अमेरिका",
+      "explanation": "संयुक्त राज्य अमेरिका दुनिया में प्राकृतिक गैस का प्रमुख उत्पादक देश है । हाइड्रोलिक फ्रैक्चरिंग (फ्रैकिंग) जैसी उन्नत ड्रिलिंग प्रौद्योगिकियों के उपयोग ने अमेरिका को भूमिगत शेल चट्टान से भारी मात्रा में प्राकृतिक गैस निकालने की अनुमति दी है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001505",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "‘सिलिकॉन वैली’ किस उद्योग के लिए प्रसिद्ध है?",
+      "options": [
+        "सूचना प्रौद्योगिकी",
+        "ऑटोमोबाइल",
+        "इस्पात",
+        "वस्त्र"
+      ],
+      "answer": "सूचना प्रौद्योगिकी",
+      "explanation": "कैलिफोर्निया में 'सिलिकॉन वैली' सूचना प्रौद्योगिकी उद्योग के लिए दुनिया भर में प्रसिद्ध है । यह उच्च तकनीक नवाचार, सॉफ्टवेयर विकास का वैश्विक केंद्र है, और सबसे बड़े प्रौद्योगिकी निगमों के मुख्यालय का घर है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001506",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा उद्योग लौह अयस्क और कोयले के स्रोत के पास स्थित है?",
+      "options": [
+        "इस्पात उद्योग",
+        "वस्त्र उद्योग",
+        "चमड़ा उद्योग",
+        "कागज उद्योग"
+      ],
+      "answer": "इस्पात उद्योग",
+      "explanation": "इस्पात उद्योग आमतौर पर लौह अयस्क और कोयले के स्रोतों के पास स्थित होता है । क्योंकि ये दोनों कच्चे माल अविश्वसनीय रूप से भारी और अधिक मात्रा वाले होते हैं, खदानों के करीब कारखाने बनाने से परिवहन लागत में भारी बचत होती है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001507",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "भारत का कौन सा शहर ‘भारत का मैनचेस्टर’ के रूप में जाना जाता है?",
+      "options": [
+        "अहमदाबाद",
+        "मुंबई",
+        "कोलकाता",
+        "चेन्नई"
+      ],
+      "answer": "अहमदाबाद",
+      "explanation": "अहमदाबाद को लोकप्रिय रूप से 'भारत का मैनचेस्टर' कहा जाता है । यूके में मैनचेस्टर के समान, अहमदाबाद ने अपने आदर्श भौगोलिक स्थान और जलवायु के कारण एक तेजी से बढ़ता और अत्यधिक सफल सूती वस्त्र उद्योग विकसित किया।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001508",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "संयुक्त राज्य अमेरिका में ऑटोमोबाइल उद्योग मुख्य रूप से कहाँ स्थित है?",
+      "options": [
+        "डेट्रॉइट",
+        "न्यूयॉर्क",
+        "लॉस एंजिल्स",
+        "शिकागो"
+      ],
+      "answer": "डेट्रॉइट",
+      "explanation": "संयुक्त राज्य अमेरिका में ऑटोमोबाइल उद्योग मुख्य रूप से डेट्रॉइट में स्थित है । दशकों से, डेट्रॉइट अमेरिकी ऑटोमोटिव क्षेत्र का ऐतिहासिक दिल रहा है, जहां देश के शीर्ष कार निर्माताओं के प्रमुख कारखाने और मुख्यालय हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001509",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा उद्योग ‘कुटीर उद्योग’ कहलाता है?",
+      "options": [
+        "हस्तशिल्प और छोटे पैमाने के उद्योग",
+        "इस्पात उद्योग",
+        "वस्त्र मिलें",
+        "रासायनिक उद्योग"
+      ],
+      "answer": "हस्तशिल्प और छोटे पैमाने के उद्योग",
+      "explanation": "हस्तशिल्प और छोटे पैमाने के उद्योगों को 'कुटीर उद्योग' कहा जाता है । ये आम तौर पर छोटे, घर-आधारित व्यवसाय होते हैं जहां स्थानीय कारीगरों और परिवार के सदस्यों द्वारा हाथ से या सरल उपकरणों से सामान निर्मित किए जाते हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001510",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कागज उद्योग में मुख्य कच्चा माल कौन सा है?",
+      "options": [
+        "लकड़ी का गूदा",
+        "कपास",
+        "लौह अयस्क",
+        "कोयला"
+      ],
+      "answer": "लकड़ी का गूदा",
+      "explanation": "लकड़ी का गूदा कागज उद्योग में उपयोग किया जाने वाला मुख्य कच्चा माल है । पेड़ों की कटाई की जाती है, उनके टुकड़े किए जाते हैं, और फिर रासायनिक या यांत्रिक रूप से उन्हें एक नरम, गीले गूदे में तोड़ दिया जाता है जिसे सुखाकर कागज की शीट बनाई जाती है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001511",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "विश्व में ऑटोमोबाइल का अग्रणी उत्पादक देश कौन सा है?",
+      "options": [
+        "चीन",
+        "जापान",
+        "जर्मनी",
+        "संयुक्त राज्य अमेरिका"
+      ],
+      "answer": "चीन",
+      "explanation": "चीन वर्तमान में दुनिया में ऑटोमोबाइल का प्रमुख उत्पादक देश है । उनका विशाल घरेलू बाजार, मजबूत सरकारी समर्थन और अत्यधिक कुशल विनिर्माण बुनियादी ढांचा उन्हें किसी भी अन्य राष्ट्र की तुलना में अधिक वाहनों का उत्पादन करने की अनुमति देता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001512",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "रासायनिक उद्योग मुख्य रूप से कहाँ केंद्रित है?",
+      "options": [
+        "कच्चे माल और बाजारों के स्रोतों के पास",
+        "जल निकायों के पास",
+        "वस्त्र मिलों के पास",
+        "जंगलों के पास"
+      ],
+      "answer": "कच्चे माल और बाजारों के स्रोतों के पास",
+      "explanation": "रासायनिक उद्योग मुख्य रूप से कच्चे माल और बाजारों के स्रोतों के पास केंद्रित है । रसायनों को लंबी दूरी तक परिवहन करना खतरनाक या महंगा हो सकता है, इसलिए संयंत्रों को सामग्री या खरीदारों के पास स्थापित करने से रसद जोखिम और कुल लागत कम हो जाती है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001513",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा उद्योग उर्वरकों और कीटनाशकों के उत्पादन के लिए जाना जाता है?",
+      "options": [
+        "रासायनिक उद्योग",
+        "वस्त्र उद्योग",
+        "इस्पात उद्योग",
+        "ऑटोमोबाइल उद्योग"
+      ],
+      "answer": "रासायनिक उद्योग",
+      "explanation": "रासायनिक उद्योग उर्वरकों और कीटनाशकों के उत्पादन के लिए जाना जाता है । ये निर्मित रासायनिक उत्पाद आधुनिक खेती के लिए आवश्यक हैं, जो मिट्टी को पोषक तत्वों से समृद्ध करने और फसलों को हानिकारक कीड़ों और बीमारियों से बचाने में मदद करते हैं।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001514",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "पेट्रोलियम शोधन का अग्रणी उत्पादक देश कौन सा है?",
+      "options": [
+        "संयुक्त राज्य अमेरिका",
+        "सऊदी अरब",
+        "रूस",
+        "चीन"
+      ],
+      "answer": "संयुक्त राज्य अमेरिका",
+      "explanation": "संयुक्त राज्य अमेरिका पेट्रोलियम शोधन का अग्रणी उत्पादक है । जबकि अन्य देश अधिक कच्चे तेल निकाल सकते हैं, अमेरिका के पास उस कच्चे तेल को गैसोलीन जैसे उपयोगी उपभोक्ता ईंधन में बदलने के लिए सबसे बड़ा और अत्यधिक उन्नत रिफाइनरी बुनियादी ढांचा है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001515",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा उद्योग ‘हैमाटाइट’ को अपने मुख्य कच्चे माल के रूप में उपयोग करता है?",
+      "options": [
+        "इस्पात उद्योग",
+        "वस्त्र उद्योग",
+        "कागज उद्योग",
+        "खाद्य प्रसंस्करण"
+      ],
+      "answer": "इस्पात उद्योग",
+      "explanation": "इस्पात उद्योग अपने मुख्य कच्चे माल के रूप में 'हैमाटाइट' नामक लौह अयस्क का उपयोग करता है । हेमेटाइट लोहे की मात्रा से भरपूर एक चट्टान है, जिसे मजबूत स्टील बनाने के लिए आवश्यक शुद्ध लोहे को निकालने के लिए बड़े ब्लास्ट फर्नेस में पिघलाया जाता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001516",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "ऑटोमोबाइल उद्योग अक्सर कहाँ स्थित होता है?",
+      "options": [
+        "बाजारों और परिवहन सुविधाओं के पास",
+        "कोयला खदानों के पास",
+        "कपास के खेतों के पास",
+        "जंगलों के पास"
+      ],
+      "answer": "बाजारों और परिवहन सुविधाओं के पास",
+      "explanation": "ऑटोमोबाइल उद्योग अक्सर बाजारों और परिवहन सुविधाओं के पास स्थित होता है । तैयार कारें बहुत भारी होती हैं और उन्हें भेजना महंगा होता है, इसलिए उपभोक्ताओं और प्रमुख रेलवे लाइनों या बंदरगाह सुविधाओं के करीब कारखाने बनाने से वितरण अधिक कुशल हो जाता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001517",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "भारत का कौन सा शहर अपनी बड़ी वस्त्र मिलों के लिए जाना जाता है?",
+      "options": [
+        "मुंबई",
+        "चेन्नई",
+        "कोलकाता",
+        "बेंगलुरु"
+      ],
+      "answer": "मुंबई",
+      "explanation": "मुंबई एक भारतीय शहर है जो ऐतिहासिक रूप से अपनी बड़ी वस्त्र मिलों के लिए जाना जाता है । इसके गहरे पानी के बंदरगाह ने तैयार माल का निर्यात आसान बना दिया, और स्थानीय नम जलवायु बिना टूटे मजबूत सूती धागे की कताई के लिए पूरी तरह से अनुकूल है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001518",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "कौन सा उद्योग ताड़ के तेल और प्राकृतिक रबर के उपयोग पर आधारित है?",
+      "options": [
+        "रबर और तेल उद्योग",
+        "मछली पकड़ने का उद्योग",
+        "इस्पात उद्योग",
+        "वस्त्र उद्योग"
+      ],
+      "answer": "रबर और तेल उद्योग",
+      "explanation": "रबर और तेल उद्योग ताड़ के तेल और प्राकृतिक रबर के उपयोग पर आधारित है । ये विशिष्ट उष्णकटिबंधीय पेड़ों से निकाले गए महत्वपूर्ण कच्चे माल हैं, जिनका उपयोग वाहन के टायरों से लेकर खाना पकाने के उत्पादों तक रोजमर्रा की वस्तुओं के निर्माण के लिए भारी मात्रा में किया जाता है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001519",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "वस्त्र और परिधानों का सबसे बड़ा निर्यातक देश कौन सा है?",
+      "options": [
+        "चीन",
+        "भारत",
+        "बांग्लादेश",
+        "तुर्की"
+      ],
+      "answer": "चीन",
+      "explanation": "चीन वस्त्र और परिधानों का सबसे बड़ा निर्यातक देश है । उनके बेजोड़ विनिर्माण पैमाने, कम उत्पादन लागत और अत्यधिक एकीकृत आपूर्ति श्रृंखला उन्हें कपड़े और परिधान वितरण के लिए पूर्ण वैश्विक पावरहाउस बनाती है।"
+    },
+    {
+      "question_id": "geo_quiz_ques_001520",
+      "exam_type": [
+        "RRB Group D",
+        "Other"
+      ],
+      "subject": "Geography",
+      "question": "‘कृषि आधारित उद्योग’ शब्द का तात्पर्य उन उद्योगों से है जो निम्नलिखित पर आधारित हैं:",
+      "options": [
+        "कृषि कच्चे माल",
+        "पेट्रोलियम निष्कर्षण",
+        "खनन",
+        "लौह अयस्क प्रसंस्करण"
+      ],
+      "answer": "कृषि कच्चे माल",
+      "explanation": "‘कृषि आधारित उद्योग’ शब्द उन उद्योगों को संदर्भित करता है जो मुख्य रूप से कृषि कच्चे माल पर निर्भर करते हैं । सामान्य उदाहरणों में चीनी मिलें शामिल हैं जिन्हें ताजे कटे गन्ने की आवश्यकता होती है, या सूती वस्त्र मिलें जिन्हें सीधे खेतों से कच्चे कपास की आवश्यकता होती है।"
+    }
+  ]
+}
