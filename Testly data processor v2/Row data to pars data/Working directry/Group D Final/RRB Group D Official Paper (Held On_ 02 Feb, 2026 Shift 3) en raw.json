@@ -1,0 +1,2196 @@
+[
+    {
+        "q_number": 1,
+        "q_order": 1,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q1",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following statements suits best for the role of chemical methods of birth control in family planning?",
+        "options": [
+            "They alter the hormone levels to inhibit ovulation and uterus preparation.",
+            "They increase estrogen levels to promote ovulation and make fertilisation less likely.",
+            "They prevent sperm from entering the uterus by thickening the vaginal wall.",
+            "They mechanically block the fallopian tubes and suppress menstruation entirely."
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Human Reproduction",
+            "Reproductive Health",
+            "Birth Control Methods"
+        ],
+        "solution": "In the human reproductive system, chemical methods of birth control like oral contraceptive pills release specific hormones into the bloodstream.\n\nThese chemical hormones alter the body's natural hormone levels to safely inhibit ovulation and change the uterine lining, preventing preparation for a pregnancy.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 2,
+        "q_order": 2,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q2",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "What is the correct formula for calculating pressure, where thrust is the force applied and area is the surface it acts on?",
+        "options": [
+            "Pressure = Area ÷ Thrust",
+            "Pressure = Thrust + Area",
+            "Pressure = Thrust ÷ Area",
+            "Pressure = Thrust × Area"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Gravitation & Pressure",
+            "Thrust and Pressure Formula"
+        ],
+        "solution": "In physics, pressure is defined as the total perpendicular force acting per unit surface area of an object.\n\nThis perpendicular component of force is scientifically termed as thrust. The mathematical formula is derived by dividing this force by the surface area it acts upon.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 3,
+        "q_order": 3,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q3",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "A particle accelerates uniformly at 2 m/s² . Its velocity changes from 5 m/s to 15 m/s. How long does this take?",
+        "options": [
+            "5 s",
+            "7s",
+            "2 s",
+            "10 s"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Mechanics",
+            "Equations of Motion",
+            "Uniform Acceleration"
+        ],
+        "solution": "According to the first equation of motion, the relationship between velocities, acceleration, and time is given by the formula v = u + at.\n\nSubstituting the given initial velocity of 5 m/s, final velocity of 15 m/s, and acceleration of 2 m/s² into the equation gives 15 = 5 + 2t, which simplifies to 2t = 10.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 4,
+        "q_order": 4,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q4",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following properties of 'suspension' is INCORRECT?",
+        "options": [
+            "Particles of suspension do not scatter a beam of light.",
+            "Suspension is a heterogeneous mixture.",
+            "Particles of suspension are visible to the naked eye.",
+            "Particles of suspension can be separated from the mixtures by the process of filtration."
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Matter in Our Surroundings",
+            "Is Matter Around Us Pure",
+            "Suspension Properties"
+        ],
+        "solution": "A suspension is a heterogeneous mixture containing large solute particles that do not completely dissolve but remain suspended throughout the bulk of the medium.\n\nBecause these particles are large enough, they actively scatter a beam of light passing through them, which is known as the Tyndall effect, making the statement about not scattering light false.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 5,
+        "q_order": 5,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q5",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following combination reactions is an example of exothermic reaction?",
+        "options": [
+           
+    "$CH_{4(g)} + 2O_{2} \\rightarrow CO_{2(g)} + 2H_{2}O$",
+     "$2AgCl_{(s)} \\xrightarrow{sunlight} 2Ag_{(s)} + Cl_{2(g)}$",
+     "$CaCO_{3(s)} \\rightarrow CaO_{(s)} + CO_{2(g)}$",
+    "$Pb_{(s)} + CuCl_{2(aq)} \\rightarrow PbCl_{2(aq)} + Cu_{(s)}$"
+  
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Chemical Reactions and Equations",
+            "Combination Reactions",
+            "Exothermic Reactions"
+        ],
+        "solution": "An exothermic chemical reaction is a process that releases energy in the form of heat or light to its immediate surroundings.\n\nThe combustion of methane gas in oxygen is a combination oxidation reaction that produces carbon dioxide, water vapour, and releases significant thermal energy.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 6,
+        "q_order": 6,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q6",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "What happens to the sound when the source vibrates faster?",
+        "options": [
+            "The frequency and pitch become higher.",
+            "The pitch stays the same, but frequency decreases.",
+            "The sound stops producing compressions and rarefactions.",
+            "The frequency and pitch become lower."
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Wave Mechanics",
+            "Sound Waves",
+            "Frequency and Pitch"
+        ],
+        "solution": "In the physics of sound waves, pitch is a subjective auditory perception that depends directly on the frequency of the acoustic wave.\n\nWhen a sound source undergoes rapid vibrations, it creates more compressions and rarefactions per second, which raises the frequency and naturally leads to a higher pitch.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 7,
+        "q_order": 7,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q7",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "At what pH does tooth decay begin to occur in the human mouth?",
+        "options": [
+            "Between 7 and 8",
+            "Above 8",
+            "Below 5.5",
+            "Exactly 6.5"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Acids, Bases and Salts",
+            "pH Scale Properties",
+            "Tooth Decay Prevention"
+        ],
+        "solution": "The enamel coating of human teeth is made of calcium hydroxyapatite, which is one of the hardest substances in the human body.\n\nWhen bacteria decompose sugar particles in the mouth, they generate acidic by-products that lower the oral pH level below a critical threshold of 5.5, initiating enamel demineralization.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 8,
+        "q_order": 8,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q8",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "The absolute refractive index of a material is 4/3. If the speed of light in air is 3 x 108 m/s, then what will be the speed of light in this medium?",
+        "options": [
+            "4 x 108 m/s",
+            "1.33 x 108 m/s",
+            "2.25 x 108 m/s",
+            "3 x 108 m/s"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Physics",
+            "Light Reflection and Refraction",
+            "Absolute Refractive Index",
+            "Speed of Light"
+        ],
+        "solution": "The absolute refractive index of a medium is defined as the ratio of the speed of light in air or vacuum to the speed of light within that specific medium.\n\nUsing the formula n = c / v, we can substitute the refractive index of 4/3 and the speed of light in air as 3 × 108 m/s, which simplifies to v = (3 × 108 × 3) / 4.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 9,
+        "q_order": 9,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q9",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following situations clearly illustrates Newton’s third law, where action and reaction forces act on two different objects and are equal and opposite?",
+        "options": [
+            "A stone resting on the ground.",
+            "A car accelerating due to engine power.",
+            "A sailor pushes the boat backward while jumping forward, and the boat pushes him forward.",
+            "A book kept on a table remains at rest."
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Laws of Motion",
+            "Newton's Third Law",
+            "Action and Reaction"
+        ],
+        "solution": "According to Newton's third law of motion, whenever one object exerts a force on another object, the second object exerts an equal and opposite force back on the first object.\n\nWhen a sailor jumps forward toward the shore, his feet exert a backward action force on the boat, and the boat simultaneously exerts an equal forward reaction force on the sailor.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 10,
+        "q_order": 10,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q10",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Select the option that is true regarding the following two statements labelled Assertion (A) and Reason (R). \n\n**Assertion (A):** \nVegetative propagation helps grow plants that do not produce seeds. \n\n**Reason (R):** \nIt uses flowers to grow new plants.",
+        "options": [
+            "Both A and R are true, but R is not the correct explanation of A",
+            "Both A and R are true, and R is the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Biology",
+            "Plant Reproduction",
+            "Vegetative Propagation",
+            "Assertion and Reason"
+        ],
+        "solution": "Vegetative propagation is an asexual mode of reproduction in plants where new organisms develop from vegetative parts like stems, roots, or leaves instead of seeds.\n\nWhile the assertion is true because it helps propagate seedless plants, the reason is completely false because vegetative propagation bypasses the use of flowers entirely.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 11,
+        "q_order": 11,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q11",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "The amount of solute dissolved in a particular solvent is defined in terms of:",
+        "options": [
+            "concentration",
+            "fluidity",
+            "viscosity",
+            "surface tension"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Solutions and Mixtures",
+            "Concentration of Solutions"
+        ],
+        "solution": "In chemistry, a solution consists of a solute dissolved uniformly inside a larger quantity of a liquid medium known as the solvent.\n\nThe quantitative measure of the total amount of solute that has been dissolved in a specific unit volume of the solvent is defined as the concentration.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 12,
+        "q_order": 12,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q12",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Water harvesting is important because it:",
+        "options": [
+            "Recharges groundwater",
+            "Purifies the water bodies",
+            "Decreases the water supply to downstream areas",
+            "Reduces the mineral density in water bodies"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Environmental Science",
+            "Natural Resource Management",
+            "Water Harvesting",
+            "Groundwater Recharge"
+        ],
+        "solution": "Water harvesting is an eco-friendly practice that involves collecting, filtering, and storing surface runoff from rainwater instead of allowing it to flow away wasted.\n\nThis gathered rainwater gradually seeps down into the earth's crust over time, which efficiently recharges the natural underground aquifers and restores groundwater tables.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 13,
+        "q_order": 13,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q13",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "When CO₂  reacts with calcium hydroxide, it gives calcium carbonate and water. Which property of CO₂  is seen in this reaction?",
+        "options": [
+            "Acidic property",
+            "Basic property",
+            "Oxidising property",
+            "Neutral property"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Chemistry",
+            "Acids, Bases and Salts",
+            "Non-Metal Oxides",
+            "Acidic Properties of Carbon Dioxide"
+        ],
+        "solution": "Calcium hydroxide is a strong basic substance, and when it undergoes a chemical reaction with carbon dioxide gas, it yields calcium carbonate salt along with water molecules.\n\nBecause carbon dioxide reacts directly with a alkaline base to cause a neutralization reaction and produce a salt, it displays a distinct acidic property.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 14,
+        "q_order": 14,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q14",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Why does a galvanised iron article remain protected from rusting even if the zinc coating is scratched?",
+        "options": [
+            "Zinc is more reactive than iron and undergoes preferential oxidation, protecting the iron.",
+            "Iron forms a thin layer of rust that prevents further corrosion.",
+            "Scratches allow oil to seep in and prevent rusting.",
+            "Zinc reacts with iron to form a protective layer of iron oxide."
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Metals and Non-metals",
+            "Corrosion Prevention",
+            "Galvanization"
+        ],
+        "solution": "Galvanization is a process where iron articles are coated with a thin protective layer of metallic zinc to shield them from environmental moisture.\n\nBecause zinc possesses a higher chemical reactivity than iron, it acts as a sacrificial layer and undergoes preferential oxidation even when the top coating gets scratched.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 15,
+        "q_order": 15,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q15",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Prokaryotic cells differ from eukaryotic cells in having which of the following?",
+        "options": [
+            "Membrane-bound organelles",
+            "No membrane-bound nucleus",
+            "A true nucleus",
+            "Ribosomes"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Cell Structure and Functions",
+            "Prokaryotic vs Eukaryotic Cells"
+        ],
+        "solution": "Prokaryotic organisms are primitive, single-celled life forms that possess a simple internal cellular architecture without any complex compartmentalization.\n\nUnlike complex eukaryotic cells, prokaryotes lack a well-defined membrane-bound nuclear envelope, causing their genomic DNA to sit directly inside the cellular cytoplasm.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 16,
+        "q_order": 16,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q16",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following is NOT a property of ionic compounds?",
+        "options": [
+            "They generally have high melting and boiling points.",
+            "They are generally solid at room temperature.",
+            "They can conduct electricity in an aqueous/molten state.",
+            "They are soluble in solvents such as kerosene and petrol."
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Chemical Bonding",
+            "Ionic Compounds Properties",
+            "Solubility"
+        ],
+        "solution": "Ionic compounds are composed of highly polar crystalline structures held together tightly by strong electrostatic forces of attraction.\n\nWhile they dissociate easily inside polar solvents like water, they are entirely insoluble in non-polar organic solvents such as kerosene or petrol.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 17,
+        "q_order": 17,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q17",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "A convex mirror always forms an image that is ________.",
+        "options": [
+            "virtual, erect, and diminished",
+            "virtual, erect, and larger than the object",
+            "real, inverted, and smaller than the object",
+            "real, erect, and same size as the object"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Light Reflection and Refraction",
+            "Spherical Mirrors",
+            "Convex Mirror Image Formation"
+        ],
+        "solution": "A convex mirror is a diverging optical element that reflects incoming parallel light rays outward away from its principal axis.\n\nNo matter where an object is placed in front of its curved reflecting surface, the virtual extensions of light rays always construct a virtual, erect, and highly diminished image.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 18,
+        "q_order": 18,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q18",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "According to Ohm’s law, the potential difference across a conductor is:",
+        "options": [
+            "equal to the resistance",
+            "directly proportional to the current",
+            "independent of the current",
+            "inversely proportional to the current"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Electricity",
+            "Ohm's Law",
+            "Potential Difference & Current"
+        ],
+        "solution": "Ohm's law describes the fundamental relationship governing electric current flowing through an ideal metallic conductor under constant physical parameters.\n\nIt states that the electrical potential difference across the two terminal endpoints of the conductor is directly proportional to the magnitude of current passing through it.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 19,
+        "q_order": 19,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q19",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "The resistance of a wire is 1 Ω. If it is cut into two equal parts, the resistance of each part will be:",
+        "options": [
+            "1 Ω",
+            "4 Ω",
+            "2 Ω",
+            "0.5 Ω"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Electricity",
+            "Factors Affecting Resistance",
+            "Length & Resistance relationship"
+        ],
+        "solution": "The electrical resistance of a uniform metallic conductor is directly proportional to its physical length and inversely proportional to its cross-sectional area.\n\nWhen a wire with an initial resistance of 1 Ω is halved into two equal segments, the length of each portion decreases to L/2, reducing individual resistance to 0.5 Ω.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 20,
+        "q_order": 20,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q20",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "An object has a mass of 11 kg and is placed at a height above the ground. If its potential energy is 440 J and g = 10 m/s² , what is the height?",
+        "options": [
+            "2 m",
+            "48,400 m",
+            "4 m",
+            "8 m"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Work, Power and Energy",
+            "Gravitational Potential Energy",
+            "Height Calculation"
+        ],
+        "solution": "The gravitational potential energy stored in an elevated mass is calculated using the formula PE = mgh, where 'm' is mass, 'g' is gravity, and 'h' is height.\n\nSubstituting the values into the equation gives 440 = 11 × 10 × h, which simplifies to 440 = 110h, and solving for height yields h = 4 meters.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 21,
+        "q_order": 21,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q21",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Plastids have their own __________ and __________, similar to mitochondria.",
+        "options": [
+            "enzymes; vacuoles",
+            "vesicles; proteins",
+            "DNA; ribosomes",
+            "nucleus; chromosomes"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Cell Structure and Functions",
+            "Cell Organelles",
+            "Plastids Properties"
+        ],
+        "solution": "Plastids are specialized organelles found within the cells of plants and algae that execute crucial biochemical actions like photosynthesis.\n\nSimilar to mitochondria, plastids are evolutionary semi-autonomous entities that carry their own unique circular DNA loops along with functional 70S ribosomes.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 22,
+        "q_order": 22,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q22",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which reaction best supports the Law of Conservation of Mass?",
+        "options": [
+            "Heating iron in open air",
+            "Mixing of vinegar and baking soda in a sealed container",
+            "Evaporation of alcohol in open air",
+            "Burning of paper in open air"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Chemistry",
+            "Chemical Reactions and Equations",
+            "Law of Conservation of Mass"
+        ],
+        "solution": "The law of conservation of mass states that the total mass of reactants must perfectly equal the total mass of products inside an isolated chemical system.\n\nMixing vinegar and baking soda inside a completely sealed container traps all generated gaseous carbon dioxide, providing an ideal experimental proof of this conservation law.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 23,
+        "q_order": 23,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q23",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following is a result of the genetic variation introduced by sexual reproduction?",
+        "options": [
+            "Evolution",
+            "Formation of identical twins",
+            "Production of genetically identical offspring",
+            "Decreased chances of survival"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Biology",
+            "Genetics and Evolution",
+            "Sexual Reproduction Variations"
+        ],
+        "solution": "Sexual reproduction involves genetic recombination through the processes of chromosomal crossing over during meiosis and the random combination of parental gametes.\n\nThis continuous generation of novel genetic variations within a population forms the essential foundation for natural selection and long-term evolutionary change.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 24,
+        "q_order": 24,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q24",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which enzyme present in saliva helps break down starch?",
+        "options": [
+            "Lipase",
+            "Amylase",
+            "Pepsin",
+            "Trypsin"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Human Physiology",
+            "Life Processes",
+            "Digestive Enzymes",
+            "Salivary Amylase"
+        ],
+        "solution": "The human digestive process begins inside the oral cavity where food gets mechanically masticated and thoroughly blended with watery fluid secretions from salivary glands.\n\nThis saliva contains a digestive enzyme known as salivary amylase, which actively initiates the breakdown of complex dietary starch molecules into simple maltose sugar.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 25,
+        "q_order": 25,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q25",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Food web consists of different types of _________.",
+        "options": [
+            "food chains",
+            "trophic levels",
+            "foods",
+            "ecosystems"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Environmental Science",
+            "Ecosystems",
+            "Food Web Components",
+            "Food Chains"
+        ],
+        "solution": "In a biological ecosystem, trophic interactions are rarely isolated linear events because most organisms consume a diverse variety of prey species.\n\nWhen multiple individual food chains within a specific ecological habitat interlock and overlap with one another, they construct a complex network known as a food web.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 26,
+        "q_order": 26,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q26",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "What is the LCM of 13, 65, and 91?",
+        "options": [
+            "650",
+            "455",
+            "1825",
+            "5005"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Number System",
+            "LCM & HCF",
+            "Least Common Multiple"
+        ],
+        "solution": "The lowest common multiple of a set of integers is the smallest positive integer that is perfectly divisible by each of the given numbers without a remainder.\n\nFactoring the integers reveals 13 = 13, 65 = 5 × 13, and 91 = 7 × 13, making the lowest common multiple the product of unique prime factors: 5 × 7 × 13 = 455.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 27,
+        "q_order": 27,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q27",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "By how much is 60% of 45 greater than 1/5 of 55?",
+        "options": [
+            "13",
+            "14",
+            "16",
+            "10"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Percentage",
+            "Fractions",
+            "Basic Arithmetic Comparisons"
+        ],
+        "solution": "To determine the quantitative difference between the two percentage values, we evaluate each mathematical expression independently.\n\nCalculating 60% of 45 yields 27, and evaluating 1/5 of 55 results in 11, which gives a final value difference of 27 - 11 = 16.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 28,
+        "q_order": 28,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q28",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "In a town with 75,000 voters, 95% cast their votes, all of which were valid. There were three candidates: A, B, and C. Candidate A received 40% of the valid votes, while candidate B received 12% fewer votes than A. What percentage of the valid votes did candidate C receive?",
+        "options": [
+            "15.2%",
+            "24.8%",
+            "52%",
+            "48%"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Percentage",
+            "Voter Distributions",
+            "Data-Based Percentages"
+        ],
+        "solution": "Let the complete pool of valid votes cast during the election represent a base value of 100%.\n\nCandidate A secures 40% of these votes, and Candidate B gets 12% fewer votes than A, which equals 40% - 4.8% = 35.2%, leaving Candidate C with 100% - (40% + 35.2%) = 24.8%.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 29,
+        "q_order": 29,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q29",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "If P : 17 :: 42 : 6, then find the value of P.",
+        "options": [
+            "119",
+            "118",
+            "122",
+            "116"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Ratio and Proportion",
+            "Direct Proportion Means",
+            "Missing Proportional Value"
+        ],
+        "solution": "A mathematical ratio proportion states that the product of the extreme terms must perfectly equal the product of the middle mean terms.\n\nExpressing P : 17 :: 42 : 6 as a fraction gives P / 17 = 42 / 6, which simplifies directly to P / 17 = 7, and multiplying 17 by 7 yields a value of 119.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 30,
+        "q_order": 30,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q30",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "During the festive season, one large laddoo having radius 32 cm is made as prashad. After pooja, it is decided to make small laddoos from one large laddoo so as to distribute to the devotees. How many laddoos of radius 2 cm can be made?",
+        "options": [
+            "4132",
+            "3896",
+            "3964",
+            "4096"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Mensuration 3D",
+            "Volume of Sphere",
+            "Recasting Shapes"
+        ],
+        "solution": "The geometric volume of a solid sphere is given by the formula V = (4/3)πR³, making the total volume directly proportional to the cube of its radius.\n\nDividing the large sphere's volume by the small sphere's volume simplifies to (R / r)³, and substituting the radii gives (32 / 2)³ = 16³ = 4096.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 31,
+        "q_order": 31,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q31",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A person saves 10% of his income. If his expenditure is ₹360, then his income (in ₹) is:",
+        "options": [
+            "36",
+            "440",
+            "400",
+            "324"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Percentage",
+            "Income, Expenditure and Savings"
+        ],
+        "solution": "If a person manages to save exactly 10% of their total monthly income, it implies that their total financial expenditure amounts to 90% of that income.\n\nGiven that this 90% portion is equal to ₹360, we can calculate the full income by evaluating the expression (360 × 100) / 90, which gives ₹400.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 32,
+        "q_order": 32,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q32",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The value of the expression $\\frac{1.1^{2}-0.9^{2}}{0.011^{2}-0.009^{2}}\\times0.1^{2}$ is ____.",
+        "options": [
+            "0.1",
+            "100",
+            "1",
+            "10"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Simplification",
+            "Algebraic Identities",
+            "Decimals & Powers"
+        ],
+        "solution": "To evaluate the given mathematical expression, we can look at the scaling factor between the numerator and denominator terms.\n\nNotice that 1.1 = 100 × 0.011 and 0.9 = 100 × 0.009. Substituting these into the numerator gives:\n((100 × 0.011)² − (100 × 0.009)²) / (0.011² − 0.009²) × 0.1²\n\nFactoring out 100² (which is 10000) from the numerator simplifies the fraction:\n(10000 × (0.011² − 0.009²)) / (0.011² − 0.009²) × 0.1²\n\nCanceling the common term (0.011² − 0.009²) leaves 10000. Multiplying this by 0.1² (which is 0.01) results in:\n10000 × 0.01 = 100\n\nSince the question does not include the outer radical in its text transcription, the expression evaluates strictly to 100.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 33,
+        "q_order": 33,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q33",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Two trains are running in opposite directions at the same speed. If the length of each train is 444 m and they cross each other in 37 seconds, then what is the speed of each train?",
+        "options": [
+            "8 m/s",
+            "10 m/s",
+            "9 m/s",
+            "12 m/s"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Time Speed and Distance",
+            "Problems on Trains",
+            "Relative Speed"
+        ],
+        "solution": "When two independent objects move directly toward one another, their relative speed of approach is the sum of their individual speeds, which equals 2v.\n\nThe combined distance covered to cross each other is 444 + 444 = 888 m, giving a relative speed of 888 / 37 = 24 m/s, so each individual train speed is 12 m/s.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 34,
+        "q_order": 34,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q34",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Find the effective price percentage of the marked price after three consecutive discounts of 11%, 18% and 20% (rounded off to two decimal places).",
+        "options": [
+            "62.14%",
+            "58.38%",
+            "58.88%",
+            "61.4%"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Discount",
+            "Successive Discounts",
+            "Effective Price Percentage"
+        ],
+        "solution": "To calculate the final effective value after successive discount rates, we apply the percentage reductions one after another on a base price of 100.\n\nReducing 100 by 11% gives 89, lowering 89 by 18% yields 72.98, and applying the final 20% discount on 72.98 brings the effective price down to 58.38%.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 35,
+        "q_order": 35,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q35",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The mode of the observations 22, 21, 22, 20, 33, 34, 22, 29, 29, 31, 23, 23, 28, 32, 22, 26 and 27 is:",
+        "options": [
+            "22",
+            "20",
+            "33",
+            "21"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Statistics",
+            "Ungrouped Data",
+            "Mode"
+        ],
+        "solution": "In statistical data analysis, the mode is defined as the specific observation value that appears with the highest frequency within a dataset.\n\nCounting the frequency of each integer in the given collection shows that the number 22 appears 4 times, outnumbering all other values.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 36,
+        "q_order": 36,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q36",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The average of first 6 odd natural numbers, is:",
+        "options": [
+            "5.5",
+            "7",
+            "6.5",
+            "6"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Average",
+            "Arithmetic Progression Series",
+            "Odd Natural Numbers"
+        ],
+        "solution": "The first six positive odd numbers belonging to the set of natural integers are explicitly identified as 1, 3, 5, 7, 9, and 11.\n\nThe arithmetic mean is computed by dividing their total sum by the total count, which gives (1 + 3 + 5 + 7 + 9 + 11) / 6 = 36 / 6 = 6.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 37,
+        "q_order": 37,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q37",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Find the value of $\\left\\{ \\frac{25 \\times (4)^{-4}}{(5)^{-3} \\times 10 \\times (4)^{-8}} \\right\\} \\div \\left\\{ \\frac{(3)^{-5} \\times (10)^{-5} \\times 1}{(5)^{-7} \\times (6)^{-5}} \\right\\}$",
+        "options": [
+            "$\\frac{73}{4}$",
+    "$\\frac{128}{5}$",
+    "$\\frac{89}{6}$",
+    "$\\frac{149}{9}$"
+        ],
+        "correct_answer": "B",
+        "difficulty": "hard",
+        "tags": [
+            "Simplification",
+            "Indices and Surds",
+            "Exponent Rules"
+        ],
+        "solution": "To evaluate exponential fractions involving negative powers, bases are refactored into prime components and inverted across division bars.\n\nSystematically grouped bases of 2, 3, and 5 simplify the left and right terms, and executing the final division yields a fraction of 128/5.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 38,
+        "q_order": 38,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q38",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A man bought some oranges at the rate of 10 for ₹300 and sold them at the rate of 5 for ₹175. What is his profit percentage (correct to two decimal places)?",
+        "options": [
+            "16.67%",
+            "14.67%",
+            "15.67%",
+            "18.67%"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Profit and Loss",
+            "Unitary Method Costing",
+            "Profit Percentage"
+        ],
+        "solution": "The individual unit cost price is calculated by dividing the total purchase cost by quantity, giving ₹300 / 10 = ₹30 per orange.\n\nThe individual unit selling price is ₹175 / 5 = ₹35, resulting in a unit profit of ₹5, and the profit percentage is (5 / 30) × 100 = 16.67%.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 39,
+        "q_order": 39,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q39",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "In △ABC, BD ⟂ AC at D and ∠DBC = 66°. E is a point on BC such that ∠CAE = 35°. What is the measure of ∠AEB?",
+        "options": [
+            "66°",
+            "47°",
+            "65°",
+            "59°"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Geometry",
+            "Triangles Properties",
+            "Interior & Exterior Angles"
+        ],
+        "solution": "Inside the right-angled triangle BDC, the missing internal angle at vertex C is calculated as 90° - 66° = 24°.\n\nFor triangle AEC, the targeted exterior angle ∠AEB is equal to the sum of its two interior opposite angles, which gives ∠CAE + ∠C = 35° + 24° = 59°.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 40,
+        "q_order": 40,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q40",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "X, Y and Z together can complete a piece of work in 8 days, while X alone can complete it in 24 days and Y alone can complete it in 36 days. Find in how many days Z alone can complete the work?",
+        "options": [
+            "28 days",
+            "12 days",
+            "48 days",
+            "18 days"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Time and Work",
+            "Individual Efficiency Calculations"
+        ],
+        "solution": "The combined work rate of all three individuals working together is the sum of their individual daily work capacities, expressed as 1/X + 1/Y + 1/Z = 1/8.\n\nSubstituting the individual rates of X (1/24) and Y (1/36) into the equation leaves 1/Z = 1/8 - 5/72 = 4/72 = 1/18, meaning Z needs 18 days alone.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 41,
+        "q_order": 41,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q41",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The volume of a sphere is numerically equal to its surface area. Find its radius (in units).",
+        "options": [
+            "5",
+            "3",
+            "4",
+            "6"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Mensuration 3D",
+            "Sphere Volume & Surface Area",
+            "Numerical Equalities"
+        ],
+        "solution": "The problem states that the mathematical expression for a sphere's total volume is perfectly equal to its total surface area expression.\n\nEquating both standard formulas gives (4/3)πR³ = 4πR², and dividing both sides by the common non-zero term 4πR² simplifies directly to R / 3 = 1, or R = 3.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 42,
+        "q_order": 42,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q42",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "If 4 lines of a print, in a column of a book, contain 36 words, how many words will a column of 50 lines contain?",
+        "options": [
+            "450",
+            "446",
+            "460",
+            "454"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Ratio and Proportion",
+            "Direct Variation Word Problems",
+            "Unitary Rule"
+        ],
+        "solution": "A direct linear variation exists between the total number of printed text lines and the total word count contained within a column.\n\nSince 4 lines accommodate 36 words, a single line holds 9 words, and multiplying this unit capacity across 50 lines gives 50 × 9 = 450 words.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 43,
+        "q_order": 43,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q43",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A dealer marks his goods at 25% above the cost price and allows a discount of 28% on the marked price. What is his gain or loss percentage?",
+        "options": [
+            "10% loss",
+            "7% gain",
+            "8% loss",
+            "11% loss"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Profit and Loss",
+            "Mark up Percentage",
+            "Net Gain or Loss Percentage"
+        ],
+        "solution": "Let the initial baseline cost price of the commercial goods be assigned a standard financial value of 100.\n\nMarking the item 25% higher sets the marked price to 125, and applying a 28% discount gives a final selling price of 125 × 0.72 = 90, which means a 10% loss.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 44,
+        "q_order": 44,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q44",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Rahul covers a distance of 225 km in 15 hours. How many hours will he take to cover 40% less distance if he drives 20% faster than his original speed?",
+        "options": [
+            "7.5",
+            "8",
+            "7",
+            "8.5"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Time Speed and Distance",
+            "Changes in Speed and Distance"
+        ],
+        "solution": "The original uniform driving speed is calculated by dividing distance by time, giving 225 km / 15 hours = 15 km/h.\n\nIncreasing this speed by 20% gives 18 km/h, and reducing the target distance by 40% leaves 135 km, resulting in a new travel time of 135 / 18 = 7.5 hours.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 45,
+        "q_order": 45,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q45",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Find the simple interest (in ₹) on ₹4,000 at 6% per annum rate of interest for the period from 22 February 2024 to 23 April 2024.",
+        "options": [
+            "41",
+            "38",
+            "39",
+            "40"
+        ],
+        "correct_answer": "D",
+        "difficulty": "hard",
+        "tags": [
+            "Simple Interest",
+            "Days and Period Calculations",
+            "Leap Year Timelines"
+        ],
+        "solution": "The calendar duration from February 22, 2024, to April 23, 2024, spans exactly 7 days in February, 31 days in March, and 23 days in April, totaling 61 days.\n\nSubstituting these values into the simple interest formula gives SI = (4000 × 6 × 61) / (365 × 100), which evaluates approximately to ₹40.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 46,
+        "q_order": 46,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q46",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A computer printed 1,76,400 lines in a given day. If the printer was in operation for 6 hours during the day, how many lines did it print per minute?",
+        "options": [
+            "420",
+            "450",
+            "460",
+            "490"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Ratio and Proportion",
+            "Time Unit Conversion Rates"
+        ],
+        "solution": "To determine the structural printing rate per minute, the operational timeline must be converted into standard time units.\n\nOperating for 6 hours is equivalent to 360 minutes, and dividing the total output volume of 1,76,400 lines by 360 minutes yields 490 lines per minute.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 47,
+        "q_order": 47,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q47",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A, B and C can do a piece of work in 3, 9 and 18 days, respectively. How long (in days) will they take to do twice the same work, working together?",
+        "options": [
+            "8",
+            "4",
+            "12",
+            "5"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Time and Work",
+            "Combined Efficiencies",
+            "Multiple Work Tasks"
+        ],
+        "solution": "The collective work completed by all three individuals in a single day is found by summing their work rates: 1/3 + 1/9 + 1/18 = 9/18 = 1/2.\n\nSince they complete the baseline task together in 2 days, completing twice the volume of work will require exactly twice the duration, which is 4 days.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 48,
+        "q_order": 48,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q48",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The difference between the present ages of two sisters is 3 years. After 2 years, the elder sister will be twice as old as the younger sister was 2 years ago. Find the sum of their ages after 8 years from now.",
+        "options": [
+            "37 years",
+            "31 years",
+            "39 years",
+            "33 years"
+        ],
+        "correct_answer": "A",
+        "difficulty": "hard",
+        "tags": [
+            "Problems on Ages",
+            "Linear Equation Formulations",
+            "Future Age Summations"
+        ],
+        "solution": "Let the present ages be x and y. We are given x - y = 3, and the future condition states that x + 2 = 2(y - 2).\n\nSubstituting x = y + 3 into the second equation gives y + 5 = 2y - 4, which solves to y = 9 and x = 12, making their ages 17 and 20 after eight years.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 49,
+        "q_order": 49,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q49",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A vertical stick 15 m long casts a shadow 5 m long on the ground. At the same time, a tower casts a shadow of 46.5 m long on the ground. The height of the tower is:",
+        "options": [
+            "139.5 m",
+            "141.5 m",
+            "135.5 m",
+            "137.5 m"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Geometry",
+            "Similar Triangles Proportions",
+            "Shadow Height Word Problems"
+        ],
+        "solution": "Because the sun's rays hit the ground at identical angles simultaneously, the objects and their shadows form mathematically similar triangles.\n\nThe ratio of height to shadow length remains constant: 15 / 5 = Height / 46.5, which simplifies to 3 = Height / 46.5, giving a tower height of 139.5 m.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 50,
+        "q_order": 50,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q50",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The ratio of three numbers is 12 : 21 : 5. If 50 percent of the first number is 78, then what would be 50 percent of the absolute difference of third and second number?",
+        "options": [
+            "102",
+            "104",
+            "105",
+            "103"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Ratio and Proportion",
+            "Percentage of Value Changes",
+            "Absolute Differences"
+        ],
+        "solution": "Let the three numbers be defined as 12x, 21x, and 5x. We are given that 50% of the first number is 6x = 78, which yields x = 13.\n\nThe absolute numerical difference between the third and second numbers is 16x, and 50% of this value is 8x, which evaluates to 8 × 13 = 104.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 51,
+        "q_order": 51,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q51",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. \n\n**Statements:** \nAll bags are shoes. \nAll bags are caps. \nAll bags are laptops. \n\n**Conclusions:** \n(I): All shoes are laptops. \n(II): Some laptops are caps.",
+        "options": [
+            "Only conclusion (II) follows",
+            "Only conclusion (I) follows",
+            "Neither conclusion (I) nor (II) follows",
+            "Both conclusions (I) and (II) follow"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Syllogism",
+            "Venn Diagrams Deductions"
+        ],
+        "solution": "The premises state that the entire category of 'bags' is fully contained within the larger categories of 'shoes', 'caps', and 'laptops'.\n\nBecause every bag is simultaneously a laptop and a cap, a shared intersection between laptops and caps is guaranteed, making conclusion II logically true.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 52,
+        "q_order": 52,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q52",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "All 46 people are standing in a row facing north. Z is 12th from the right end while G is 9th from the left end. How many people are there between Z and G?",
+        "options": [
+            "25",
+            "23",
+            "24",
+            "21"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Order and Ranking",
+            "Linear Rows Position Count"
+        ],
+        "solution": "To calculate the total number of individuals standing between two people, their positions are mapped from a single direction.\n\nSince Z is 12th from the right in a row of 46 people, its position from the left is (46 - 12) + 1 = 35th, leaving 35 - 9 - 1 = 25 people between them.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 53,
+        "q_order": 53,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q53",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "YEVA is related to JPGL in a certain way based on the English alphabetical order. In the same way, QWNS is related to BHYD. To which of the given options is XDUZ related, following the same logic?",
+        "options": [
+            "IOFK",
+            "FOKI",
+            "FIKO",
+            "IOFJ"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphabet Analogy",
+            "Letter Gaps Coding"
+        ],
+        "solution": "Analyzing the alphabetical relationship between the letter clusters reveals a constant forward positional shift of 11 steps.\n\nApplying this identical +11 step progression to each letter of the target cluster XDUZ maps X→I, D→O, U→F, and Z→K, which forms the cluster IOFK.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 54,
+        "q_order": 54,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q54",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Select the pair which follows the same pattern as that followed by the two pairs given below. Both pairs follow the same pattern. \n\nPSQ−MPN \nGJH−DGE",
+        "options": [
+            "TVS−PSQ",
+            "TVS−QTR",
+            "TWU−QTR",
+            "TWU−PTQ"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Analogy",
+            "Letter-Cluster Patterns"
+        ],
+        "solution": "The logical rule connecting the letter pairs is a uniform backward alphabetical shift of 3 positions for each letter.\n\nTesting the options with this rule shows that the cluster pair TWU and QTR fits the pattern perfectly because T(-3)=Q, W(-3)=T, and U(-3)=R.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 55,
+        "q_order": 55,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q55",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Based on the English alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group? \n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "YBG",
+            "ILQ",
+            "CFK",
+            "JMQ"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Classification",
+            "Odd One Out",
+            "Alphabet Position Gaps"
+        ],
+        "solution": "An evaluation of the internal structural gaps within the groups reveals that three clusters follow an identical letter-spacing rule.\n\nClusters YBG, ILQ, and CFK all increase their positions by +3 and then +5 steps, whereas JMQ breaks this rule by following a +3 and +4 step spacing.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 56,
+        "q_order": 56,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q56",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "A, B, C, D, E and F are sitting around a circular table, facing the centre. D sits third to the right of C. A sits second to the left of C. E sits second to the right of F. B sits to the immediate right of E. How many people sit between A and F, when counted from the left of A?",
+        "options": [
+            "Two",
+            "Four",
+            "One",
+            "None"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Seating Arrangement & Puzzles",
+            "Circular Arrangements"
+        ],
+        "solution": ""
+    },
+    {
+        "q_number": 57,
+        "q_order": 57,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q57",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Which of the following letter-clusters will replace the question mark (?) in the given series to make it logically complete? \n\nKDG, MFI, OHK, QJM, ?",
+        "options": [
+            "SKP",
+            "SLP",
+            "SKO",
+            "SLO"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Alphabet Series",
+            "Letter Step Patterns"
+        ],
+        "solution": "To find the missing cluster, we analyze the independent progression of the first, second, and third letters across the series.\n\nEach letter position increases by a constant factor of +2 steps, advancing Q→S, J→L, and M→O, which combines to form the next term, SLO.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 58,
+        "q_order": 58,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q58",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Five people, A, B, C, D and E, are sitting in a row, facing towards the north. Only two people are sitting between A and D. B is sitting at the third position from the extreme left of the row. B is sitting to the immediate right of A. B is sitting to the immediate left of E. Exactly how many people are sitting between E and A?",
+        "options": [
+            "Two",
+            "Three",
+            "None",
+            "One"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Seating Arrangement & Puzzles",
+            "Linear Rows Configurations"
+        ],
+        "solution": "By systematically applying the positional rules, we can reconstruct the exact seating arrangement of the row from left to right.\n\nPlacing B third from the left alongside its neighbors A and E reveals the complete linear layout as C-A-B-E-D, which shows that only B sits between E and A.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 59,
+        "q_order": 59,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q59",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In a certain code language, ‘AUTO’ is coded as ‘2683’ and ‘TOUR’ is coded as ‘8136’. What is the code for ‘R’ in that language?",
+        "options": [
+            "6",
+            "8",
+            "1",
+            "3"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Coding Decoding",
+            "Common Word Digit Grouping"
+        ],
+        "solution": "By comparing the overlapping sets of letters and numbers between the two coded words, we can isolate individual character values.\n\n'AUTO' and 'TOUR' share the letters T, O, and U, which correspond to the digits 2, 6, and 8, leaving the letter R uniquely matched with the digit 1.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 60,
+        "q_order": 60,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q60",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series? 1 5 11 19 ? 41",
+        "options": [
+            "29",
+            "30",
+            "27",
+            "28"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Number Series",
+            "Missing Sequence Values"
+        ],
+        "solution": "The mathematical progression of this number series is governed by an alternating sequence of mathematical differences.\n\nThe steps follow a pattern of subtracting 4 and then adding 8, so adding 10 to 19 yields a target value of 29, which decreases by 12 to reach 41.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 61,
+        "q_order": 61,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q61",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Refer to the given number, symbol series and answer the question that follows. Counting to be done from left to right only. \n\n(Left) 4 8 @ 3 € 8 & 6 * 6 © 6 $ £ & 5 7 $ $ # 8 $ (Right) \n\nHow many such numbers are there, each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
+        "options": [
+            "6",
+            "8",
+            "7",
+            "5"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphanumeric Symbol Series",
+            "Preceded and Followed Sequences"
+        ],
+        "solution": "To solve this problem, we scan the alphanumeric sequence from left to right to locate numbers that are bordered by symbols on both sides.\n\nCarefully identifying these groups reveals exactly 6 instances where a digit is flanked by symbols, satisfying the condition.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 62,
+        "q_order": 62,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q62",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Refer to the given number series and answer the question that follows (all numbers are single-digit numbers only). Counting to be done from left to right only. \n\n(Left) 4 2 1 5 7 9 8 5 3 6 2 1 5 7 3 7 8 4 3 6 9 7 4 5 2 4 1 (Right) \n\nHow many such even digits are there, each of which is immediately preceded by an even digit and also immediately followed by an odd digit?",
+        "options": [
+            "Three",
+            "More than three",
+            "Two",
+            "One"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Series Test",
+            "Condition Criteria Digit Runs"
+        ],
+        "solution": "The task requires scanning the digits to find specific patterns that match the criteria of an even digit, an even digit, and an odd digit.\n\nLocating these clusters highlights the groups 421, 621, 843, and 241, and since there are 4 instances, it falls under 'More than three'.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 63,
+        "q_order": 63,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q63",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Vikas starts from Point Y and drives 81 km towards the south. He then takes a right and drives 77 km. He then takes a right turn and drives 27 km. He takes a right turn, drives 35 km. He then turns right, drives 39 km, turns left and drives 42 km to stop at Point Z. How far (shortest distance) and towards which direction should he drive in order to reach Point Y again? (All turns are 90-degree turns only unless specified.)",
+        "options": [
+            "93 km towards the north",
+            "89 km towards the north",
+            "97 km towards the south",
+            "94 km towards the south"
+        ],
+        "correct_answer": "A",
+        "difficulty": "hard",
+        "tags": [
+            "Distance and Direction",
+            "Multi-Turn Path Mapping",
+            "Shortest Distance Calculations"
+        ],
+        "solution": "By tracking each directional movement as a coordinate shift on a 2D grid, we can map the entire journey from the starting point Y(0,0).\n\nSumming the northward and southward segments places the final destination Z at coordinates (0, -93), requiring a 93 km drive North to return to Y.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 64,
+        "q_order": 64,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q64",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete? \n\nCYB 48 DZC 53 EAD 58 FBE 63 ?",
+        "options": [
+            "GHJ 67",
+            "GBE 67",
+            "GCF 68",
+            "GDE 68"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphanumeric Series",
+            "Mixed Value Step Continuations"
+        ],
+        "solution": "We determine the next term in the series by breaking down the progression of the letters and numbers independently.\n\nThe three letters advance forward by +1 step in the alphabet, while the tracking integer increases by +5, which gives the next term as GCF 68.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 65,
+        "q_order": 65,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q65",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "If ‘A’ stands for ‘÷’, ‘B’ stands for ‘×’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘−’, what will come in place of the question mark (?) in the following equation? \n\n(84 A 12) B 5 C 13 B 2 D 11 B 5 C 28 = ?",
+        "options": [
+            "54",
+            "49",
+            "27",
+            "34"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Mathematical Operations",
+            "BODMAS Sign Replacements"
+        ],
+        "solution": "By replacing the code letters with their designated mathematical operators, the equation can be solved using standard BODMAS rules.\n\nThe expression is rewritten as (84 ÷ 12) × 5 + 13 × 2 - 11 × 5 + 28, which evaluates to 35 + 26 - 55 + 28 = 34.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 66,
+        "q_order": 66,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q66",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. \n\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding to/subtracting from/multiplying with 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) \n\n(5, 14, 25) \n(4, 13, 24)",
+        "options": [
+            "(8, 17, 6)",
+            "(6, 15, 26)",
+            "(10, 31, 42)",
+            "(9, 18, 23)"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Set Analogy",
+            "Triplet Logic Matches"
+        ],
+        "solution": "An analysis of the core sets reveals a shared mathematical rule linking the three integers together.\n\nThe second integer is found by adding 9 to the first, and the third is found by adding 11 to the second, a pattern matched by the set (6, 15, 26).\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 67,
+        "q_order": 67,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q67",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Each of the digits in the number 21786539 is arranged in ascending order from left to right. The position(s) of how many digits will remain unchanged as compared to that in the original number?",
+        "options": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Number Digits Reordering",
+            "Ascending Sequences Positions"
+        ],
+        "solution": "To evaluate this problem, the individual digits of the initial number are rearranged into a strictly ascending sequence.\n\nComparing the original string 21786539 with the sorted string 12356789 shows that only two digits retain their original positions.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 68,
+        "q_order": 68,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q68",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series? 6 8 ? 18 26 36",
+        "options": [
+            "11",
+            "13",
+            "14",
+            "12"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Number Series",
+            "Missing Sequence Values"
+        ],
+        "solution": "The progression of values in this series is determined by examining the differences between consecutive terms.\n\nThe differences between the numbers increase sequentially by even numbers (+2, +4, +6, +8), which means the missing intermediate term is 8 + 4 = 12.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 69,
+        "q_order": 69,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q69",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "All 54 people are standing in a row facing north. Mr. Akte is 8th from the right end while Mr. Memi is 21st from the left end. How many people are there between Mr. Akte and Mr. Memi?",
+        "options": [
+            "25",
+            "26",
+            "24",
+            "23"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Order and Ranking",
+            "Linear Rows Internal Midpoint Calculation"
+        ],
+        "solution": "To calculate the total number of people standing between them, we convert both positional ranks to face the same direction.\n\nSince Mr. Akte is 8th from the right in a row of 54, he is 47th from the left, leaving exactly 47 - 21 - 1 = 25 people between him and Mr. Memi.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 70,
+        "q_order": 70,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q70",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In a certain code language, \n\nP + Q means ‘P is the husband of Q’, \nP # Q means ‘P is the brother of Q’, \nP & Q means ‘P is the mother of Q’ and \nP % Q means ‘P is the sister of Q’. \n\nHow is F related to E if ‘F # N + O & V % E’?",
+        "options": [
+            "Father's sister",
+            "Sister's son",
+            "Father's brother",
+            "Sister's husband"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Coded Blood Relations",
+            "Symbolic Tree Connections"
+        ],
+        "solution": "By decoding the symbols step-by-step, we can map out the family tree and determine the relationship between F and E.\n\nF is the brother of N, who is the husband of O, the mother of V and E, which establishes N as E's father and F as E's father's brother.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 71,
+        "q_order": 71,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q71",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. \n\n**Statements:** \nSome Hydrogens are Oxygens. All Oxygens are Nitrogens. All Nitrogens are Carbons. \n\n**Conclusion I:** All Oxygens are Carbons. \n\n**Conclusion II:** Some Nitrogens are Hydrogens.",
+        "options": [
+            "Only Conclusion II follows",
+            "Neither Conclusion I nor II follows",
+            "Both Conclusions I and II follow",
+            "Only Conclusion I follows"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Syllogism",
+            "Multiple Statement Logics"
+        ],
+        "solution": "Based on the logical rules of syllogisms, the nested relationships between the statements determine which conclusions are valid.\n\nBecause all Oxygens are inside Carbons, Conclusion I is true, and the overlap between Hydrogens and Nitrogens makes Conclusion II true as well.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 72,
+        "q_order": 72,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q72",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Kartik starts from Point A and drives 9 km towards east. He then takes a right turn, drives 5 km, turns right and drives 11 km. He then takes a right turn and drives 12 km. He takes a final right turn, drives 2 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? \n\n(Note: All turns are 90° turns only unless specified.)",
+        "options": [
+            "6 km to the south",
+            "6 km to the north",
+            "7 km to the north",
+            "7 km to the south"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Distance and Direction",
+            "Coordinates Displacement Paths"
+        ],
+        "solution": "By charting Kartik's movements on a standard 2D grid, we can determine his final position relative to his starting point A(0,0).\n\nTracking the segments places him at coordinates (0,7), meaning he is 7 km due North of his start, so he must drive 7 km South to return to A.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 73,
+        "q_order": 73,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q73",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the letter-cluster pair that DOES NOT belong to that group? \n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "SQ−MK",
+            "CA−WU",
+            "MK−GE",
+            "GE−ZA"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Classification",
+            "Odd One Out Pairings",
+            "Alphabet Position Shift Rules"
+        ],
+        "solution": "Analyzing the alphabetical distance between the letters in each pair reveals a consistent pattern of shifting positions.\n\nThree of the options shift backwards by exactly 6 positions for both letters, while GE-ZA breaks this rule, making it the odd pair out.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 74,
+        "q_order": 74,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q74",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "JTUB is related to HRSZ in a certain way based on the English alphabetical order. In the same way, MXNP is related to KVLN. To which of the given options is LRYH related, following the same logic?",
+        "options": [
+            "JPXF",
+            "KQXG",
+            "JPWF",
+            "IOVE"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Letter Analogy",
+            "Alphabet Gaps Mappings"
+        ],
+        "solution": "The logical rule connecting the given cluster pairs is a uniform backward alphabetical shift of 2 positions for each letter.\n\nApplying this identical -2 shift to the letters of the target cluster LRYH transforms them into J, P, W, and F, creating the cluster JPWF.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 75,
+        "q_order": 75,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q75",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In a certain code language, ‘go there now’ is coded as ‘lb gt de’ and ‘go to school’ is coded as ‘kj ft de’. How is ‘go’ coded in the given language? \n\n(All codes are two-letter codes)",
+        "options": [
+            "kj",
+            "de",
+            "gt",
+            "lf"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Coding Decoding",
+            "Sentence Substitution Logic"
+        ],
+        "solution": "By comparing the words and their corresponding codes across both statements, we can isolate the unique code for 'go'.\n\nThe word 'go' is the only common element shared between the two phrases, and 'de' is the only common code, establishing their connection.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 76,
+        "q_order": 76,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q76",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Seven friends, L, M, N, O, Q, R and S, are sitting in a straight line facing north. No one sits to the right of S. S sits immediately to the right of Q. Only three people sit between S and N. R sits third to the left of M. O sits to the immediate right of M. How many people sit between L and Q?",
+        "options": [
+            "One",
+            "Zero",
+            "Two",
+            "Three"
+        ],
+        "correct_answer": "D",
+        "difficulty": "hard",
+        "tags": [
+            "Seating Arrangement & Puzzles",
+            "Linear Row Formations"
+        ],
+        "solution": "By carefully applying each constraint, we can determine the unique linear seating arrangement of the seven friends from left to right.\n\nThe resulting arrangement is R-L-N-M-O-Q-S, which clearly shows that there are exactly three people (N, M, O) sitting between L and Q.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 77,
+        "q_order": 77,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q77",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Refer to the following letter series and answer the question. (Counting to be done from left to right only.) \n\n(Left) D M X A G N R L W O T P Y E F Q K Z J V U H (Right) \n\nHow many such consonants are there, each of which is immediately preceded by a consonant and also immediately followed by a vowel?",
+        "options": [
+            "Two",
+            "One",
+            "More than three",
+            "Three"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Letter Series Test",
+            "Preceded and Followed Conditions"
+        ],
+        "solution": "The task requires scanning the letter series to identify instances that match the pattern of a consonant, a consonant, and a vowel.\n\nIdentifying these combinations highlights the groups MXA, LWO, PYE, and JVU, and since there are 4 instances, the answer is 'More than three'.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 78,
+        "q_order": 78,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q78",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series? \n\n17, 22, 32, 47, 67, ?",
+        "options": [
+            "91",
+            "93",
+            "94",
+            "92"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Number Series",
+            "Step Growth Steps"
+        ],
+        "solution": "To find the next number in the series, we analyze the differences between consecutive terms to uncover the underlying pattern.\n\nThe differences between the terms increase by 5 each time (+5, +10, +15, +20), meaning the next difference is +25, and 67 + 25 = 92.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 79,
+        "q_order": 79,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q79",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "This question is based on the five, three-digit numbers given below. \n\n(Left) 654 842 684 714 385 (Right) \n(Example: 697 – First digit = 6, second digit = 9 and third digit = 7) \n(NOTE: All operations to be done from left to right.) \n\nIf all the numbers are arranged in ascending order, then the position of how many numbers will remain unchanged?",
+        "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Test",
+            "Three-Digit Numbers Sorting",
+            "Unchanged Position Counts"
+        ],
+        "solution": "To solve this problem, the five three-digit numbers are rearranged from left to right in a strictly ascending order.\n\nComparing the sorted list (385, 654, 684, 714, 842) with the original shows that 684 and 714 remain unchanged, giving a total of two numbers.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 80,
+        "q_order": 80,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q80",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "If ‘A’ stands for ‘÷’, ‘B’ stands for ‘×’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘−’, then what will come in place of the question mark (?) in the following equation? \n\n12 C 52 A 13 B 7 D 31 = ?",
+        "options": [
+            "7",
+            "5",
+            "8",
+            "9"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Mathematical Operations",
+            "BODMAS Operations Calculations"
+        ],
+        "solution": "By replacing the code letters with their designated mathematical operators, the equation can be solved using standard BODMAS rules.\n\nThe expression is rewritten as 12 + (52 ÷ 13) × 7 - 31, which simplifies to 12 + 4 × 7 - 31 = 12 + 28 - 31 = 9.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 81,
+        "q_order": 81,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q81",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "What was the theme of the National Disaster Management Authority (NDMA)’s 21st Formation Day, observed on 26 September 2025?",
+        "options": [
+            "Technology for Risk Reduction – For a Safer Nation",
+            "Stopping Impact of Disaster Incidents in the Himalayan Region",
+            "Empowering Communities for Disaster Risk Reduction Through Awareness",
+            "Volunteerism in Disaster Management"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Important Dates and Themes",
+            "National Disaster Management Authority (NDMA)"
+        ],
+        "solution": "The National Disaster Management Authority of India celebrated its 21st annual foundation day on September 26, 2025.\n\nThe official theme chosen for this milestone event was 'Technology for Risk Reduction - For a Safer Nation', focusing on tech-driven safety models.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 82,
+        "q_order": 82,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q82",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Where will India’s first electronic waste (e‑waste) eco‑park be established by the Delhi government as a model for sustainable urban development?",
+        "options": [
+            "Holambi Kalan",
+            "Anand Vihar",
+            "Rohini",
+            "Dwarka"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Environment and Sustainability Initiatives",
+            "First e-waste Eco-park India"
+        ],
+        "solution": "To tackle the rising challenge of electronic waste management, the Delhi government planned a dedicated eco-park for recycling obsolete electronics.\n\nThis pioneering sustainable urban project was officially designated to be established in Holambi Kalan in Delhi.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 83,
+        "q_order": 83,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q83",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Which among the following states was ranked first in the NITI Aayog’s Fiscal Health Index (FHI) 2025 for the financial year 2022-23?",
+        "options": [
+            "Karnataka",
+            "Odisha",
+            "Maharashtra",
+            "Gujarat"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Reports and Indices",
+            "NITI Aayog Fiscal Health Index"
+        ],
+        "solution": "NITI Aayog's comprehensive Fiscal Health Index evaluates Indian states on key financial performance parameters like deficit control and revenue generation.\n\nIn the index report for the financial year 2022-23, Odisha secured the top ranking for its outstanding fiscal performance, driven by controlled deficits, stable revenues, and a strong debt profile.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 84,
+        "q_order": 84,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q84",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "On 11 March 2025, Finance Minister Nirmala Sitharaman announced a corpus of how much for a contingency fund in Manipur during the discussion on the ‘Manipur Appropriation Bill, 2025’ and ‘The Manipur Appropriation (Vote on Account) Bill, 2025’ in the Lok Sabha?",
+        "options": [
+            "₹600 crore",
+            "₹500 crore",
+            "₹400 crore",
+            "₹750 crore"
+        ],
+        "correct_answer": "B",
+        "difficulty": "hard",
+        "tags": [
+            "Current Affairs",
+            "Economy and Budgets Bills",
+            "State Contingency Allocations"
+        ],
+        "solution": "During a parliamentary discussion regarding emergency financial provisions for the state of Manipur, specific monetary reserves were allocated.\n\nUnion Finance Minister Nirmala Sitharaman formally approved a dedicated corpus of ₹500 crore to establish this state contingency fund.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 85,
+        "q_order": 85,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q85",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "In June 2025, which of the following organizations published the Global Economic Prospects (GEP) report, a flagship publication providing analysis of global economic trends, forecasts, and risks?",
+        "options": [
+            "International Monetary Fund",
+            "Asian Development Bank",
+            "World Economic Forum",
+            "World Bank Group"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "General Awareness",
+            "International Organizations Publications",
+            "Global Economic Prospects Report"
+        ],
+        "solution": "The Global Economic Prospects is an influential flagship report that provides a thorough analysis of global economic trends, forecasts, and risks.\n\nThis authoritative macroeconomic brief is compiled and published twice a year by the World Bank Group.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 86,
+        "q_order": 86,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q86",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Which summit involving regional leaders from East and Southeast Asia was held in Kuala Lumpur, Malaysia, on 26–27 May 2025?",
+        "options": [
+            "East Asia Summit",
+            "Indo-Pacific Strategic Forum",
+            "ASEAN-China Summit",
+            "Asia-Pacific Economic Cooperation Summit"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "International Summits and Conferences",
+            "ASEAN Strategic Summits"
+        ],
+        "solution": "In May 2025, regional leaders gathered in Kuala Lumpur, Malaysia, to discuss trade partnerships, economic cooperation, and strategic ties.\n\nThis diplomatic gathering was the ASEAN-China Summit, aimed at strengthening multilateral relationships in the region.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 87,
+        "q_order": 87,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q87",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "According to the World Bank's Poverty and Equity Brief Report 2025, India’s extreme poverty rate fell from 16.2% (in 2011-12) to what percentage in 2022-23?",
+        "options": [
+            "3.2%",
+            "2.3%",
+            "1.8%",
+            "2.8%"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Socio-Economic Reports",
+            "World Bank Poverty Trends India"
+        ],
+        "solution": "The World Bank's Poverty and Equity Brief tracks global poverty statistics by measuring the percentage of the population living below the extreme poverty line.\n\nThe report highlighted India's significant progress, showing that the extreme poverty rate fell from 16.2% down to 2.3% by 2022-23.\n\nTherefore, the correct option is B."
+    },
+    {
+        "q_number": 88,
+        "q_order": 88,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q88",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Which of the following villages in the Uttarkashi district of Uttarakhand was devastated by a flash flood caused by a cloudburst on 5 August 2025?",
+        "options": [
+            "Dharali",
+            "Pangot",
+            "Kanatal",
+            "Bhowali"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Disasters and Relief News",
+            "Uttarakhand Cloudburst Incidents"
+        ],
+        "solution": "In August 2025, a severe cloudburst event triggered catastrophic flash floods and widespread infrastructure damage in the mountainous terrain of Uttarakhand.\n\nThe natural disaster heavily impacted the local rural community of Dharali village in the Uttarkashi district.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 89,
+        "q_order": 89,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q89",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Where were the Special Olympics World Winter Games 2025 held?",
+        "options": [
+            "Iceland",
+            "Canada",
+            "Italy",
+            "China"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "General Awareness",
+            "Sports Events and Venues",
+            "Special Olympics World Winter Games"
+        ],
+        "solution": "The Special Olympics World Winter Games provide an international sports stage for elite athletes with intellectual disabilities to compete in winter sports.\n\nThe 2025 edition of these games was hosted across various winter sports venues in Italy.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 90,
+        "q_order": 90,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q90",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "'Why the Constitution Matters' is a book written by ___________________.",
+        "options": [
+            "D.Y. Chandrachud",
+            "Natwar Singh",
+            "Bibek Debroy",
+            "Arif Khan"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "General Awareness",
+            "Books and Authors",
+            "Indian Judiciary Publications"
+        ],
+        "solution": "The insightful book titled 'Why the Constitution Matters' explores the profound impact of constitutional principles on governance and citizen rights.\n\nThis legal text was authored by the Chief Justice of India, D.Y. Chandrachud.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 91,
+        "q_order": 91,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q91",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "In which track event did Animesh Kujur break his own national record?",
+        "options": [
+            "100 m",
+            "800 m",
+            "200 m",
+            "400 m"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Sports Achievements",
+            "Indian Athletics Records"
+        ],
+        "solution": "At a national athletics meet, the talented sprinter Animesh Kujur delivered an exceptional performance on the track.\n\nHe successfully set a new benchmark in Indian sports by breaking his own national record in the 200 m sprint event.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 92,
+        "q_order": 92,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q92",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Which organisation confirmed strong economic growth in India’s industrial and services sectors in May 2025, despite unemployment challenges?",
+        "options": [
+            "Ministry of Finance",
+            "NITI Aayog",
+            "World Bank",
+            "Reserve Bank of India"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Banking and Economy Reports",
+            "Reserve Bank of India Reviews"
+        ],
+        "solution": "The Reserve Bank of India closely monitors national economic health indicators, including productivity trends across industrial and service sectors.\n\nIn its macroeconomic review, the central bank confirmed robust growth in these sectors despite ongoing challenges in the labor market.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 93,
+        "q_order": 93,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q93",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "The Defence Research and Development Organisation (DRDO) flight-tested the Integrated Air Defence Weapon System (IADWS) in August 2025. Which of the following DRDO laboratories developed the high-power laser-based Directed Energy Weapon (DEW) for the Integrated Air Defence Weapon System (IADWS)?",
+        "options": [
+            "Defence Research and Development Laboratory",
+            "Research Centre Imarat",
+            "Defence Research and Development Establishment",
+            "Centre for High Energy Systems and Sciences"
+        ],
+        "correct_answer": "D",
+        "difficulty": "hard",
+        "tags": [
+            "Current Affairs",
+            "Defence and Space Technology",
+            "DRDO Weapon Research Labs"
+        ],
+        "solution": "The Integrated Air Defence Weapon System incorporates cutting-edge defense technologies, including high-power laser-based systems.\n\nThe specialized high-power laser system used in this project was engineered by the Centre for High Energy Systems and Sciences, a DRDO lab.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 94,
+        "q_order": 94,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q94",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "In September 2025, which female cheetah was released in Gandhi Sagar Wildlife Sanctuary to strengthen breeding efforts?",
+        "options": [
+            "Namib",
+            "Sasha",
+            "Aasha",
+            "Dheera"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Wildlife Conservation Projects",
+            "Project Cheetah Breeding Stations"
+        ],
+        "solution": "As part of India's ongoing wildlife conservation initiative to reintroduce cheetahs, animals are strategically moved to different sanctuaries.\n\nTo support breeding efforts, a female cheetah named Dheera was successfully released into the Gandhi Sagar Wildlife Sanctuary.\n\nTherefore, the correct option is D."
+    },
+    {
+        "q_number": 95,
+        "q_order": 95,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q95",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "What type of weapon is DRDO planning to test under the DURGA-2 project?",
+        "options": [
+            "Laser Weapon",
+            "Biological Agent",
+            "Hypersonic Missile",
+            "Plasma Gun"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Defence Innovations Projects",
+            "Directed Energy Laser Systems"
+        ],
+        "solution": "Project DURGA-2 is a specialized initiative led by the DRDO to develop advanced weapon systems for national defense.\n\nThe primary focus of this project is to develop and test a state-of-the-art directed-energy Laser Weapon system.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 96,
+        "q_order": 96,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q96",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "The Fit India Movement's 'Sundays on Cycle' event, aimed at promoting a healthy lifestyle, was held in February 2025. At which iconic Mumbai landmark did it take place?",
+        "options": [
+            "Gateway of India",
+            "Marine Drive",
+            "Chhatrapati Shivaji Maharaj Terminus",
+            "Bandra-Worli Sea Link"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Government Initiatives Events",
+            "Fit India Movement Venues"
+        ],
+        "solution": "The Fit India Movement organized the 'Sundays on Cycle' public event to promote cycling as a sustainable habit for a healthier lifestyle.\n\nThis community fitness event took place at Mumbai's iconic landmark, the Gateway of India.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 97,
+        "q_order": 97,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q97",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "In October 2025, what was the RBI Monetary Policy Committee' s decision on the policy repo rate and stance?",
+        "options": [
+            "Hiked to 5.75% and turned 'hawkish' stance",
+            "Held at 5.90% with an 'accommodative' stance",
+            "Held at 5.50% and maintained a 'neutral' stance",
+            "Cut to 5.25% and shifted to 'accommodative' stance"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Monetary Policy Updates",
+            "RBI Repo Rates and Stances"
+        ],
+        "solution": "The RBI Monetary Policy Committee reviews key macroeconomic factors like inflation and growth to adjust national interest rates.\n\nIn its review, the committee decided to hold the policy repo rate at 5.50% and maintained a balanced 'neutral' stance.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 98,
+        "q_order": 98,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q98",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "As of July 2025, how many Indian cricketers have been nominated for a Laureus World Sports Award, including Rishabh Pant?",
+        "options": [
+            "Four",
+            "Two",
+            "Three",
+            "One"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Sports Awards Nominations",
+            "Laureus World Sports Awards Cricketers"
+        ],
+        "solution": "The Laureus World Sports Awards celebrate outstanding achievements across global sports, recognizing elite international athletes.\n\nBy July 2025, a select group of four Indian cricketers, including wicketkeeper-batter Rishabh Pant, had received this nomination.\n\nTherefore, the correct option is A."
+    },
+    {
+        "q_number": 99,
+        "q_order": 99,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q99",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "What action did the Securities and Exchange Board of India (SEBI) take on 22 August 2025 regarding social-media financial schemes?",
+        "options": [
+            "Ban all financial content on social media",
+            "Create a retail investor compensation fund",
+            "Issue advisory against FPI-linked schemes",
+            "Grant registration to finance influencers"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Financial Regulatory Policies",
+            "SEBI Advisories and Guidelines"
+        ],
+        "solution": "The Securities and Exchange Board of India regulates financial markets to safeguard retail investors from fraudulent schemes and misleading advice.\n\nTo counter unregulated trading schemes online, the regulator formally issued an advisory against FPI-linked financial schemes.\n\nTherefore, the correct option is C."
+    },
+    {
+        "q_number": 100,
+        "q_order": 100,
+        "id": "rrb_group_d_cbt_1_2026_02_02_shift_3_cen_08_2024_en_q100",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Which milestone did Tata Lockheed Martin Aerostructures (TLMAL), a joint venture of Tata Advanced Systems (TASL) and Lockheed Martin achieve in India’s defence manufacturing in December 2025?",
+        "options": [
+            "Delivery of 200th C-130J tail assembly",
+            "Delivery of 250th C-130J tail assembly",
+            "Delivery of 100th C-130J tail assembly",
+            "Delivery of 300th C-130J tail assembly"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Defence Manufacturing Joint Ventures",
+            "Aerostructure Aircraft Assemblies"
+        ],
+        "solution": "Tata Lockheed Martin Aerostructures Limited is a strategic joint venture between Tata Advanced Systems and Lockheed Martin.\n\nThe venture achieved a major milestone in defense manufacturing by delivering its 250th C-130J empennage tail assembly from India.\n\nTherefore, the correct option is B."
+    }
+
+]

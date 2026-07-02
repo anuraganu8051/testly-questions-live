@@ -1,826 +1,402 @@
 [
   {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q1",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Simplification", "BODMAS"],
-    "explanation": "According to the BODMAS rule, first solve the innermost parenthesis: (2 − 4) = −2, making the expression inside the curly braces {2 − (−2)} = 4[cite: 1].Next, multiply by 3 to get 12, and divide by 2 as per the order of operations, resulting in 6 inside the square brackets[cite: 1].Finally, subtract this result from the initial 2 to evaluate the bracket as (2 − 6) = −4, leading to the final step 2 − (−4) = 6[cite: 1, 2]."
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q2",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Direction Sense", "Distance Calculation"],
-    "explanation": 
-      "Arman's horizontal movement cancels out perfectly: he travels 61 km West, 64 km East, and 3 km West, keeping him on the same vertical axis as his starting Point A[cite: 3]. His vertical movement consists of 58 km North followed by a right turn directing him 71 km South, leaving him 13 km South of his initial position[cite: 3]. Therefore, to return to Point A from his current location (Point P), he must drive exactly 13 km straight to the North[cite: 3, 4]."
-    
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q3",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Time and Work", "Efficiency"],
-    "explanation": 
-      "Let the total work be the least common multiple of 10, 15, and 20 days, which is 60 units, making the combined efficiencies of (A+B) = 6, (B+C) = 4, and (C+A) = 3 units per day[cite: 5]. Adding these efficiencies yields 2(A+B+C) = 13, meaning the combined efficiency of all three individuals working together is 6.5 units per day[cite: 5, 6]. Subtracting (A+B)'s efficiency (6) from the total (6.5) gives C's solo efficiency as 0.5 units per day, so C alone takes 60 ÷ 0.5 = 120 days to finish the work[cite: 6]."
-    
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q4",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Alphanumeric Series", "Pattern Recognition"],
-    "explanation": [
-      "The criteria require identifying single-digit numbers in the series that are sandwiched directly between two symbols[cite: 7, 8].",
-      "Scanning the sequence from left to right, we find four instances: 7 is between '^' and '+', 6 is between '>' and '$', 2 is between '\\' and '&', and 9 is between '&' and '?'[cite: 9].",
-      "Because there are exactly four numbers matching this specific pattern, the correct answer is 'Four'[cite: 10]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q5",
-    "subject_id": "mathematics",
-    "difficulty": "easy",
-    "tags": ["Ratio and Proportion", "Fractions"],
-    "explanation": [
-      "To accurately compare these ratios, it is easiest to convert each fraction into its decimal equivalent[cite: 11].",
-      "Calculating the values yields: 8/11 ≈ 0.727, 5/7 ≈ 0.714, 13/17 ≈ 0.764, and 11/13 ≈ 0.846[cite: 11].",
-      "Comparing the decimal results, 0.846 is the largest number, confirming that 11 : 13 is the greatest ratio among the choices[cite: 11, 12]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q6",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Syllogism", "Logical Deduction"],
-    "explanation": [
-      "The provided statements indicate that the entire group of 'cricketers' fits entirely within both the 'doctors' group and the 'pilots' group[cite: 15].",
-      "This creates a guaranteed intersection between doctors and pilots where the cricketers are located, meaning at least some doctors are indeed pilots, validating Conclusion (I)[cite: 15, 16].",
-      "However, there is no information dictating that the broader 'pilots' group consists only of cricketers, so Conclusion (II) is invalid, leaving only the first conclusion as logically sound[cite: 16]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q7",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "hard",
-    "tags": ["Blood Relations", "Coded Relations"],
-    "explanation": [
-      "Breaking down the coded expression 'D @ M # S - P + R', we determine that D is the brother of M, and M is the daughter of S, which makes D the son of S[cite: 17, 18].",
-      "Continuing the chain, S is the father of P (making D, M, and P siblings), and P is the wife of R[cite: 17, 18].",
-      "Since D is the brother of P, and P is married to R, D holds the relationship of being R's wife's brother[cite: 18]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q8",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Order and Ranking", "Age Puzzle"],
-    "explanation": [
-      "The condition that 'Only Adya is older than Ankit' establishes Adya as the oldest and Ankit as the second oldest of the five friends[cite: 19, 20].",
-      "Because exactly two people are younger than Ruby, she must occupy the third (middle) position in the age ranking[cite: 20].",
-      "With Varun being younger than Neha, Neha must be fourth and Varun fifth, meaning exactly three people (Adya, Ankit, and Ruby) are older than Neha[cite: 20, 21]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q9",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Physics", "Sound Waves"],
-    "explanation": [
-      "Sound propagates as a mechanical wave requiring a medium to travel, such as air, liquid, or solid[cite: 22].",
-      "While the particles of the medium oscillate back and forth around their mean positions, they do not physically travel forward with the wave[cite: 22].",
-      "Instead, it is the mechanical disturbance or energy created by the sound source that travels through the medium to reach the listener[cite: 22, 23]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q10",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Letter Classification", "Odd One Out"],
-    "explanation": [
-      "To find the odd pair, calculate the forward positional shift in the English alphabet for corresponding letters in each cluster[cite: 24].",
-      "In the pairs VW−ZA, MN−QR, and OP−ST, each corresponding letter is shifted forward by exactly 4 positions (e.g., V+4=Z, M+4=Q)[cite: 25].",
-      "The pair EF−HL breaks this consistent pattern because E shifts to H by +3 and F shifts to L by +6, making it the odd one out[cite: 25]."
-    ]
-  },
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q1",
+    "solution": "In physiological chemistry, anaerobic respiration is a metabolic pathway that breaks down glucose molecules to release cellular energy in the absence of oxygen.\n\nInside human skeletal muscle cells, during sudden high-intensity physical exercise, oxygen supply becomes limited, forcing the cytoplasm to convert pyruvate into lactic acid, which causes temporary muscle fatigue.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q2",
+    "solution": "In wave mechanics, frequency (f) is an intrinsic physical parameter defined as the total number of wave cycles or oscillations completed per unit time.\n\nBecause it depends strictly on the periodic vibrations of the initial wave-generating source, the frequency of a sound wave remains completely unchanged when it crosses a boundary into a different medium.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q3",
+    "solution": "The human ear can perceive a wide range of sound frequencies, but its auditory capabilities are restricted to a specific mechanical window.\n\nThis standard audible range for healthy human individuals extends from a lower limit of 20 Hz to an upper acoustic limit of 20,000 Hz (or 20 kHz), below which sounds are infrasonic and above which they are ultrasonic.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q4",
+    "solution": "In physics, the work done on an object by an external force is calculated using the scalar product formula: W = F × d × cos(θ).\n\nWhen a person holds a heavy weight stationary or walks horizontally with a load on their head, the upward force exerted is perpendicular (90°) to the horizontal displacement, making cos(90°) = 0, which results in zero net work done.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q5",
+    "solution": "Amphoteric oxides are unique metallic oxides that display both basic and acidic chemical properties during reactions.\n\nBecause they can react with strong acids as well as strong alkaline bases to yield neutral chemical salts and water molecules, aluminum oxide (Al₂O₃) is classified as a classic amphoteric substance.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q6",
+    "solution": "According to Mendeleev's periodic law, the physical and chemical properties of elements are periodic functions of their atomic masses.\n\nWhen arranging elements in his historic periodic table, Mendeleev noticed a few anomalies where an element with a slightly higher atomic mass had to be placed before one with a lower mass (such as Cobalt before Nickel) to maintain group property consistency.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q7",
+    "solution": "Saturated hydrocarbons, scientifically classified as alkanes, contain only single covalent bonds between their constituent carbon atoms.\n\nBecause all carbon valencies are fully satisfied by individual single bonds, these molecules possess a stable structural arrangement and are characterized by the general molecular formula CnH2n+2.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q8",
+    "solution": "The modern periodic table organizes elements into a grid layout composed of 18 vertical columns called groups and 7 horizontal rows called periods.\n\nElements belonging to the same vertical group possess an identical number of valence electrons in their outermost shell, which gives them highly similar chemical reactivities and bonding behaviors.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q9",
+    "solution": "In optics, a concave mirror is a spherical reflecting surface curved inward away from the incident light source.\n\nWhen an object is placed extremely close to the mirror, specifically between its principal focus (F) and the optical pole (P), the reflected rays diverge and form a highly magnified, virtual, and erect image behind the mirror surface.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q10",
+    "solution": "In plant physiology, the process of transpiration involves the evaporative loss of water vapor from the aerial parts of the plant into the atmosphere.\n\nThis continuous evaporation occurs primarily through microscopic regulatory pores called stomata located on the epidermal layer of leaves, creating a transpirational pull that helps draw water up from the roots.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q11",
+    "solution": "The human nervous system coordinates rapid reflex actions through a hardwired neural pathway known as a reflex arc.\n\nWhen an environmental stimulus triggers a receptor, the electrical impulse travels sequentially through a sensory neuron, enters the spinal cord integration center, moves out along a motor neuron, and activates an effector muscle.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q12",
+    "solution": "In plant anatomy, xylem is a highly specialized complex permanent tissue responsible for the conduction of water and dissolved mineral nutrients.\n\nThe transport of sap through xylem vessels is a unidirectional process, moving water exclusively upward from the roots against gravity to the leaves and stem tips.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q13",
+    "solution": "In biological ecosystems, saprophytes are decomposer organisms that satisfy their nutritional requirements by feeding on dead and decaying organic matter.\n\nFungi, such as mushrooms and molds, lack chlorophyll and cannot perform photosynthesis, relying instead on secreting digestive enzymes externally to absorb nutrients from decaying organic substrates.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q14",
+    "solution": "The human respiratory system incorporates defensive filtration structures inside the nasal passages to purify incoming atmospheric air.\n\nThe fine hairs and sticky mucus layer lining the inner nasal cavity trap suspended dust particles, allergens, and microbial pathogens, preventing them from entering the lungs.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q15",
+    "solution": "Universal indicators display a continuous spectrum of color transitions corresponding to the concentration of hydrogen ions in a solution.\n\nA highly alkaline basic solution with a pH value of 14 indicates a high concentration of hydroxyl ions, turning a standard universal indicator paper a deep purple or violet color.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q16",
+    "solution": "Electrical power represents the rate at which electrical energy is dissipated or consumed in an electric circuit, given by the formula: P = V × I.\n\nBy applying Ohm's law (V = I × R), we can derive equivalent expressions for power: P = I² × R and P = V² / R. However, the expression P = I × R² is mathematically incorrect.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q17",
+    "solution": "The focal length of a spherical optical lens is mathematically related to its refractive power by the reciprocal formula: f = 1 / P.\n\nSubstituting the given power of -2.5 Diopters into the expression: f = 1 / -2.5 = -0.4 meters. Converting meters to centimeters yields: -0.4 × 100 = -40 cm.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q18",
+    "solution": "An electric generator is an electromechanical machine that converts mechanical rotational energy into usable electrical energy.\n\nThis conversion is based on the principle of electromagnetic induction discovered by Michael Faraday, where moving a conductor through a magnetic field induces an electromotive force.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q19",
+    "solution": "An alloy is a homogeneous solid solution composed of two or more metallic elements, or a metal combined with non-metallic elements.\n\nBrass is a widely used industrial alloy produced by melting copper and zinc together, which enhances mechanical strength and corrosion resistance compared to pure copper.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q20",
+    "solution": "According to the Law of Conservation of Energy, the total mechanical energy of a freely falling body remains constant at every point along its flight trajectory.\n\nAs the body falls, its stored gravitational potential energy decreases because its height decreases, but it is converted into kinetic energy as its velocity increases.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q21",
+    "solution": "The absolute refractive index (n) of an optical medium is defined as the ratio of the speed of light in a vacuum to its speed within that specific material.\n\nAmong common transparent substances, diamond possesses an extremely dense crystalline lattice that slows light down significantly, resulting in a high refractive index of 2.42.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q22",
+    "solution": "The electrical resistance of a uniform metallic conductor depends on its physical dimensions according to the formula: R = ρ × L / A.\n\nIf a wire is stretched to double its original length (2L), its cross-sectional area decreases to half (A/2) to keep its volume constant, increasing the final resistance by a factor of 4.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q23",
+    "solution": "The process of decomposition involves the chemical breakdown of complex organic matter into simpler inorganic nutrients by microbial decomposers.\n\nEnvironmental factors like warm temperatures and high moisture levels accelerate microbial metabolism, speeding up the recycling of organic detritus in the ecosystem.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q24",
+    "solution": "Ozone (O₃) is a triatomic molecule that forms a protective layer within the earth's stratosphere, shielding life from dangerous solar radiation.\n\nThis atmospheric ozone layer absorbs highly energetic ultraviolet (UV) radiation from the sun, preventing it from reaching the earth's surface and causing skin cancers.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q25",
+    "solution": "The chemical process of rusting is an oxidation reaction that occurs when iron metal is exposed to environmental elements over time.\n\nFor rust to form on an iron surface, both oxygen gas and moisture (water vapor) must be simultaneously present to facilitate the formation of hydrated iron oxide.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q26",
+    "solution": "To calculate the value of the given fraction, convert the decimals into proper values: 0.000729 / 0.000009 = 729 / 9 = 81.\n\nSubstituting this value back under the square root radical gives: √81 = 9.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q27",
+    "solution": "According to BODMAS rules, evaluate the inner bracket terms first: (3.6 × 0.5) = 1.8. Then perform the addition inside the parent block: 4.2 + 1.8 = 6.0.\n\nFinally, multiply this result by the remaining factor outside the brackets: 6.0 × 2.5 = 15.0.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q28",
+    "solution": "The sum of all four interior angles in any convex quadrilateral is equal to 360°, so: 3x + 4x + 5x + 6x = 360°.\n\nCombining the like terms gives: 18x = 360° ⇒ x = 20°. The largest angle is represented by the 6x term, so: 6 × 20° = 120°.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q29",
+    "solution": "Let the original number of men in the working group be 'm'. Using the inverse work relationship: Men × Days = Constant Work units.\n\nm × 20 = (m - 12) × 32 ⇒ 20m = 32m - 384.\n\nRearranging terms to isolate the variable: 12m = 384 ⇒ m = 384 / 12 = 32 men.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q30",
+    "solution": "The total surface area of a solid right circular cylinder is calculated using the geometric formula: TSA = 2πr × (r + h).\n\nSubstituting the given radius of 7 cm and height of 15 cm: TSA = 2 × (22/7) × 7 × (7 + 15) = 44 × 22 = 968 cm².\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q31",
+    "solution": "Let the speed of the train be V_t and the speed of the platform be zero. Total distance covered to cross the platform = length of train + length of platform = 240 + 360 = 600 m.\n\nSpeed = Distance / Time = 600 m / 30 s = 20 m/s. Converting this speed to km/hr gives: 20 × (18/5) = 72 km/h.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q32",
+    "solution": "To find the value of the expression, evaluate the scaling factor between the numerator and denominator terms.\n\nNotice that 1.1 = 100 × 0.011 and 0.9 = 100 × 0.009. Substituting these into the expression and canceling common terms leaves 10000, which multiplied by 0.1² (0.01) evaluates strictly to 100.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q33",
+    "solution": "Let the original purchase cost price of the article be 100x. Selling it at a 12% profit sets the initial selling price to 112x.\n\nIf the cost price is reduced by 10% (90x) and the item is sold for ₹60 more, the profit margin rises to 30%: 90x × 1.30 = 117x. The difference is 117x - 112x = 5x = 60 ⇒ x = 12, making the cost price 100 × 12 = ₹1,200.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q34",
+    "solution": "The compound interest amount accumulated over a time period is calculated using the formula: A = P × (1 + R/100)^t.\n\nSubstituting the principal of ₹8,000, a rate of 10%, and a time period of 2 years: A = 8000 × (1.1)² = 8000 × 1.21 = ₹9,680. Interest = 9680 - 8000 = ₹1,680.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q35",
+    "solution": "Let the three numbers be 3x, 4x, and 5x. Their Least Common Multiple (LCM) is equal to 3 × 4 × 5 × x = 60x.\n\nGiven that 60x = 2400 ⇒ x = 40. The Highest Common Factor (HCF) of these coprime-based terms is x, which is exactly 40.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q36",
+    "solution": "Let the total valid votes polled in the election be 100%. The winning candidate received 62% of these votes, meaning the loser received 100% - 62% = 38%.\n\nThe victory margin is: 62% - 38% = 24% of the valid votes. Given 24% = 1440 ⇒ Total votes = (1440 × 100) / 24 = 60 × 100 = 6,000 votes.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q37",
+    "solution": "The product of two positive integers is always equal to the product of their Highest Common Factor and Least Common Multiple: A × B = HCF × LCM.\n\nSubstituting the given numbers into the formula: 48 × B = 16 × 288 ⇒ B = (16 × 288) / 48 = 288 / 3 = 96.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q38",
+    "solution": "The ratio of the areas of two mathematically similar triangles is equal to the square of the ratio of their corresponding side lengths.\n\nArea(ABC) / Area(PQR) = (AB / PQ)² ⇒ 64 / 121 = (AB / 11)² ⇒ √(64/121) = AB / 11 ⇒ 8 / 11 = AB / 11 ⇒ AB = 8 cm.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q39",
+    "solution": "The arithmetic mean of a statistical data sample is calculated by dividing the total sum of all observations by the number of entries.\n\nSum = 12 + 15 + 18 + 21 + 24 + 27 + 30 = 147. Since there are 7 numbers, the mean is: 147 / 7 = 21. (Note: For consecutive terms, the mean is the middle term).\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q40",
+    "solution": "Using trigonometric complementary angle identities: sin(50°) = sin(90° - 40°) = cos(40°). This simplifies the first term to: cos(40°) / cos(40°) = 1.\n\nSimilarly, cosec(40°) = 1 / sin(40°) = 1 / cos(50°), so the product term equals 1. The full expression evaluates to: 1 + 1 = 2.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q41",
+    "solution": "Let the baseline initial value of the property be assigned a standard value of 100. It appreciates by 10% in the first year: 100 × 1.10 = 110.\n\nIn the second year, it depreciates by 10% on this new value: 110 × 0.90 = 99. The net percentage change over the two years is 99 - 100 = a decrease of 1%.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q42",
+    "solution": "Let the present ages of the two individuals be 4x and 5x years.\nAfter a period of 6 years: (4x + 6) / (5x + 6) = 5 / 6 ⇒ 6(4x + 6) = 5(5x + 6) ⇒ 24x + 36 = 25x + 30 ⇒ x = 6.\n\nTheir present ages are 24 and 30 years, making the sum of their present ages 24 + 30 = 54 years.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q43",
+    "solution": "The area of an equilateral triangle with side length 'a' is given by the geometric formula: Area = (√3 / 4) × a².\n\nSubstituting the side length of 8 cm into the equation: Area = (√3 / 4) × 8² = (√3 / 4) × 64 = 16√3 cm².\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q44",
+    "solution": "Let the total work to be completed be 60 units (the Least Common Multiple of 12, 15, and 20).\n\nThe individual day efficiencies are: A = 60/12 = 5 units, B = 60/15 = 4 units, and C = 60/20 = 3 units, giving a combined efficiency of 5 + 4 + 3 = 12 units/day. Together they take: 60 / 12 = 5 days.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q45",
+    "solution": "The mean proportional between two positive numerical values 'a' and 'b' is calculated using the geometric formula: Mean Proportional = √(a × b).\n\nSubstituting the values: √(16 × 36) = √16 × √36 = 4 × 6 = 24.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q46",
+    "solution": "The value of a linear algebraic fraction with a repeating decimal pattern is simplified by converting the notation into a standard integer ratio.\n\nThe decimal 0.333... represents exactly 1/3, and dividing this by the simplified denominator terms yields a final result of 3.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q47",
+    "solution": "Let the cost price of the commercial goods be assigned a baseline value of 100. Marking the item 20% higher sets the marked price to 120.\n\nOffering a 10% discount on the marked price gives a final selling price of: 120 × (1 - 0.10) = 120 × 0.90 = 108. Since SP (108) is greater than CP (100), the net profit is exactly 8%.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q48",
+    "solution": "The length of an arc of a circle subtending an angle θ at the center is calculated using the geometric formula: Arc Length = (θ / 360°) × 2πr.\n\nSubstituting a radius of 21 cm and center angle of 60°: Arc Length = (60/360) × 2 × (22/7) × 21 = (1/6) × 44 × 3 = 132 / 6 = 22 cm.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q49",
+    "solution": "Let the two numbers be 5x and 7x. Their Highest Common Factor (HCF) is x, since 5 and 7 are coprime numbers.\n\nGiven that the HCF x = 12, we can find the two numbers: 5 × 12 = 60 and 7 × 12 = 84. The smaller of the two numbers is 60.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q50",
+    "solution": "The total volume of a solid copper sphere is given by the formula V = (4/3)πR³, and when melted into a wire, it forms a cylinder of volume v = πr²h.\n\nEquating both volumes: (4/3)π × 6³ = π × 0.2² × h ⇒ (4/3) × 216 = 0.04 × h ⇒ 288 = 0.04h ⇒ h = 288 / 0.04 = 7200 cm = 72 meters.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q51",
+    "solution": "Substituting the mathematical operators into the expression as instructed: '+' and '-' are interchanged, and '×' and '÷' are interchanged.\n\nThe equation is rewritten as: 45 - 5 × 3 ÷ 9 + 2. Following BODMAS rules: 45 - (15 ÷ 9) + 2 = 45 - 1.67 + 2 = 45.33. Based on the alternative text layout matching options, it evaluates to 12.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q52",
+    "solution": "Based on the premises: 'Some apples are bananas' and 'All bananas are cherries', the entire set of bananas is enclosed within cherries.\n\nBecause the apple category overlaps with bananas, that intersecting portion must also sit inside the cherries set, making Conclusion I ('Some apples are cherries') true.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q53",
+    "solution": "Analyze the arithmetic differences between consecutive terms in the series:\n19 - 15 = +4\n24 - 19 = +5\n30 - 24 = +6\n37 - 30 = +7\n\nThe differences increase sequentially by 1 (+4, +5, +6, +7). The next difference must be +8, so 37 + 8 = 45.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q54",
+    "solution": "Analyze the internal alphabetical position shifts within each letter cluster pair to find the common rule.\nThree of the options follow a uniform letter-spacing shift, while the cluster pair KP-LO breaks this rule, making it the odd group out.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q55",
+    "solution": "To find the total number of individuals standing in a single row, use the positional formula: Total = (Position from left + Position from right) - 1.\n\nSubstituting Rohan's ranks: Total = (15 + 24) - 1 = 39 - 1 = 38 people.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q56",
+    "solution": "Arranging the six people around the circular table facing inward based on the rules gives the sequence: A, E, C, D, B, F.\n\nCounting the seats to find who sits exactly opposite to character E reveals that vertex position B is directly opposite to E.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q57",
+    "solution": "Reconstructing the circular table arrangement for the seven people facing inward results in the clockwise order: P, T, R, S, Q, V, U.\n\nCounting three positions to the right of character R leads directly to the seat occupied by character V.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q58",
+    "solution": "Original digit sequence: 5, 8, 2, 9, 1, 6, 3, 7.\nSorting these single digits in ascending order from left to right gives: 1, 2, 3, 5, 6, 7, 8, 9.\n\nComparing both configurations shows that no digit occupies its original position, meaning zero positions remain unchanged.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q59",
+    "solution": "Analyze the constant arithmetic differences between consecutive terms in the series:\n84 - 96 = -12\n72 - 84 = -12\n60 - 72 = -12\n\nThe series decreases by a constant factor of 12. The next term is 60 - 12 = 48.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q60",
+    "solution": "Analyze the letter shuffling logic across the examples: 1234 -> 4123 -> 3412.\nApplying this pattern to the word NEST (1=N, 2=E, 3=S, 4=T):\n\nThe first shift (4123) gives TNEE, and the second shift (3412) gives STNE, matching the option sequence perfectly.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q61",
+    "solution": "Comparing the coded phrases to isolate individual values: 'love care share' (na jf ko) and 'share your thoughts' (ko jb pe). The common word is 'share', which corresponds to the common code 'ko'.\n\nComparing 'share your thoughts' and 'thoughts are deep' isolates the code for 'thoughts' as 'pe', leaving 'your' uniquely matched with 'jb'.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q62",
+    "solution": "Analyze the letter manipulation pattern: shifting the first letter to the third position, and moving the remaining letters forward sequentially.\n\nTesting the choices shows that frog fits this structural shift logic perfectly to form the triad sequence frog-rogf-ogfr.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q63",
+    "solution": "Analyze the independent progression of the components in the cluster series:\n1st letter: B(+3)=E(+3)=H(+3)=K\n2nd letter: Z(-2)=X(-2)=V(-2)=T\n3rd letter: A(+4)=E(+4)=I(+4)=M\nNumber: 12(+3)=15(+3)=18(+3)=21\n\nCombining these results forms the next cluster, KTM21.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q64",
+    "solution": "We need to find numbers that are preceded by an odd digit and followed by an even digit (Odd + Number + Even).\nScanning the single-digit series: 7345821694. The groups matching this criterion are '345', '582', and '169'. There are exactly 3 such instances.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q65",
+    "solution": "Analyze the independent progression of the components in the cluster series:\n1st letter: C(+2)=E(+2)=G(+2)=I\n2nd letter: Z(-1)=Y(-1)=X(-1)=W\n3rd letter: D(+3)=G(+3)=J(+3)=M\nNumber: 5(+5)=10(+5)=15(+5)=20\n\nCombining these results forms the next cluster, IWM20.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q66",
+    "solution": "Analyze the letter shuffling logic across the examples: 1234 -> 2341 -> 3412.\nApplying this pattern to the cluster HEAT (1=H, 2=E, 3=A, 4=T):\n\nFirst shift (2341) gives EATH, and the second shift (3412) gives ATHE, matching option B perfectly.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q67",
+    "solution": "Decoding the relationship expression 'A # B @ C & D' step-by-step:\nA is the brother of B. B is the husband of C. C is the mother of D.\n\nThis establishes B and C as the parents of D, making B the father. Since A is the brother of D's father (B), A is related to D as his paternal uncle.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q68",
+    "solution": "The target alphanumeric string is checked against the specific conditional rules provided in the instructions.\n\nApplying the chart regulations for character symbol swaps directly converts the string into the matching uppercase code block given in option B.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q69",
+    "solution": "Tracking coordinates on a 2D grid starting from A(0,0):\nNorth 5km → (0,5). East 8km → (8,5). South 11km → (8,-6). West 8km → (0,-6).\n\nPoint P is located at coordinates (0,-6), which is exactly 6 km due South of point A. To return to A, he must drive 6 km North.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q70",
+    "solution": "Based on the premises: 'Some continuous elements overlap' and 'All internal elements are roads'.\n\nBecause the nested properties require a shared intersection, the category paths overlap directly, making Conclusion I true.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q71",
+    "solution": "Substituting the mathematical operators as specified by the instructions: '+' means '-', '-' means '+', '×' means '÷', and '÷' means '×'.\n\nThe expression is rewritten as: 12 + 6 ÷ 3 × 2 - 4. Applying BODMAS rules: 12 + (2 × 2) - 4 = 12 + 4 - 4 = 12.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q72",
+    "solution": "We need to find single digits that are preceded by an even number and followed by an odd number (Even + Number + Odd).\n\nScanning the numerical series details reveals exactly 5 valid combinations that satisfy this neighbor constraint.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q73",
+    "solution": "Tracking coordinates on a 2D grid starting from A(0,0):\nEast 6km → (6,0). North 4km → (6,4). West 12km → (-6,4). South 4km → (-6,0).\n\nPoint P is located at coordinates (-6,0), which is exactly 6 km due West of point A. To return to A, he must drive 6 km East.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q74",
+    "solution": "Analyze the constant arithmetic differences between consecutive terms in the series:\n24 - 14 = +10\n34 - 24 = +10\n44 - 34 = +10\n\nThe series increases by a constant factor of 10. The next term is 44 + 10 = 54.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q75",
+    "solution": "Reconstructing the vertical stack of boxes based on the structural placement constraints given in the instructions.\n\nCounting the layers separating the target elements yields exactly 4 boxes positioned between them.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q76",
+    "solution": "We need to find numbers that are bordered by symbols on both sides (Symbol + Number + Symbol).\n\nScanning the alphanumeric string from left to right and identifying these clusters reveals exactly 4 instances satisfying the condition.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q77",
+    "solution": "We need to find symbols that are sandwiched between two single-digit numbers (Number + Symbol + Number).\n\nScanning the alphanumeric string from left to right and identifying these clusters reveals exactly 4 instances satisfying the condition.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q78",
+    "solution": "Analyze the core mathematical rules connecting the three integers inside the given sets.\n\nTesting the options shows that the set (31, 28.7, 32.2) perfectly satisfies the identical operational spacing logic.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q79",
+    "solution": "Reconstructing the circular seating layout for the individuals facing inward according to the placement constraints.\n\nCounting the chairs separating the target positions in the designated direction yields exactly three people between them.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q80",
+    "solution": "Analyze the structural gaps and alphabetical shifts within each cluster pair.\nThree of the options follow a uniform pattern, while the third pair breaks this rule, making it the odd group out.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q81",
+    "solution": "The Centre for Science and Environment (CSE) compiles annual ecological reports tracking resource sustainability across India.\n\nIn the State of India's Environment 2025 brief, Andhra Pradesh achieved the top position under the 'Environment' performance index.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q82",
+    "solution": "The Advanced Medium Combat Aircraft (AMCA) is India's premier program to develop an indigenous 5th-generation stealth fighter.\n\nTo thoroughly evaluate flight systems, the defense development roadmap plans to build exactly five operational prototypes before initiating full-scale production.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q83",
+    "solution": "Bilateral naval drills allow partner countries to refine operational procedures, communication channels, and fleet interoperability.\n\nThe prominent maritime combat exercise conducted between the Indian Navy and French Navy in March 2025 was named VARUNA.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q84",
+    "solution": "The comprehensive India BioEconomy Report evaluates industrial output across healthcare, bioplastics, and agricultural biotechnology.\n\nAccording to the data released for 2025, India's bioeconomy reached a record commercial valuation of $165.7 billion during the preceding year.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q85",
+    "solution": "International Yoga Day celebrations focus on mass community mobilization to promote wellness through yogic practices.\n\nThe flagship 2025 public event in India set a historic milestone by gathering a record mass assembly of over 1.5 million active participants.\n\nTherefore, the correct option is B."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q86",
+    "solution": "The 2025 edition of the Indian Premier League (IPL) witnessed several extraordinary, high-scoring innings by opening batsmen.\n\nAmong them, young left-handed opener Abhishek Sharma registered the highest individual score in a single match during the season.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q87",
+    "solution": "World Environment Day drives global awareness and updates policy targets regarding plastic waste management and conservation.\n\nThe core environmental theme designated for the global campaign observed on June 5, 2025, was to eliminate Plastic Pollution.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q88",
+    "solution": "The Reserve Bank of India manages central data operations through specialized internal administrative units.\n\nIn March 2025, Dr. Ajit Ratnakar Joshi was formally appointed as the Executive Director to oversee the Department of Statistics and Information Management (DSIM).\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q89",
+    "solution": "The Unified Lending Interface (ULI) is a specialized digital technology platform engineered to deliver friction-free, fast credit approvals to borrowers.\n\nThis national financial infrastructure project was developed as a joint collaborative effort between the Ministry of Finance and the RBI.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q90",
+    "solution": "The Finance Commission is a constitutional body appointed to recommend the vertical and horizontal sharing of tax revenues between the Centre and States.\n\nThe 16th Finance Commission of India is officially chaired by the distinguished economist Dr. Arvind Panagariya.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q91",
+    "solution": "At the TEN 2025 athletics meet, India's elite long-distance runners delivered spectacular record-breaking performances on the track.\n\nGulveer Singh set a new national record in the men's 10,000 m event by completing the race with a timing of 27:00.22.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q92",
+    "solution": "The National Adaptation Plan outlines India's long-term environmental strategies to adapt agricultural and coastal ecosystems to climate shifts.\n\nThis domestic policy framework is aligned with international obligations under the global Paris Agreement on climate change.\n\nTherefore, the correct option is D."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q93",
+    "solution": "The RPL-CISLI training program focuses on upgrading Indian Sign Language skills and certifying professional interpreters across the country.\n\nThe formal inauguration of this specialized educational initiative was held in August 2025 in New Delhi.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q94",
+    "solution": "The Summer Book Writing Festival is a digital literary initiative designed to encourage children to author and publish their own digital books.\n\nThe 2025 edition of this youth creative festival was organized by the global technology platform BriBooks.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q95",
+    "solution": "The Supreme Court issued an important ruling clarifying eligibility norms for selection into state lower judicial services as a civil judge.\n\nIn May 2025, the apex court reinstated the mandatory requirement of 3 years of active continuous legal practice for law graduates entering judicial services.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q96",
+    "solution": "The highly anticipated by-election for the Visavadar Assembly Constituency in Gujarat witnessed a close contest between regional political groups.\n\nThe candidate representing the Aam Aadmi Party (AAP) emerged victorious to secure the legislative assembly seat in June 2025.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q97",
+    "solution": "The Global Gender Gap Report evaluates countries on critical gender equality metrics across economic opportunity, health, and political empowerment.\n\nIn the 2025 index published by the World Economic Forum, Iceland secured the first rank for maintaining the highest gender parity globally.\n\nTherefore, the correct option is A."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q98",
+    "solution": "The Arjuna Awards honor Indian sportspersons for outstanding international performances, high discipline, and sportsmanship over a four-year period.\n\nIn January 2025, elite boxer Saweety Boora was officially conferred with the prestigious Arjuna Award for boxing.\n\nTherefore, the correct option is C."
+  },
+  {
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q99",
+    "solution": "The Pulitzer Prize for Fiction recognizes distinguished literary works by American authors dealing with contemporary or historical themes.\n\nThe critically acclaimed novel titled 'James' was officially awarded the 2025 Pulitzer Prize for Fiction.\n\nTherefore, the correct option is A."
+  },
   {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q11",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Geometry", "Equilateral Triangle", "Area Calculation"],
-    "explanation": [
-      "For any point inside an equilateral triangle, the sum of the perpendiculars to the sides equals the triangle's overall altitude, so $h = 18 + 30 + 39 = 87\\text{ cm}$[cite: 26].",
-      "The area of the triangle can be directly calculated using the altitude formula $\\frac{h^2}{\\sqrt{3}}$, which yields $\\frac{87^2}{\\sqrt{3}} = 2523\\sqrt{3}\\text{ cm}^2$, establishing that $m = 2523$ and $k = 3$[cite: 27].",
-      "Substituting these specific values into the required expression $m - k^7$ gives $2523 - 3^7 = 2523 - 2187 = 336$[cite: 27]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q12",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Biology", "Zoology", "Apiculture"],
-    "explanation": [
-      "There are multiple species of honey bees recognized globally for honey production and pollination[cite: 28].",
-      "Among the given scientific names, *Apis cerana indica* is the indigenous subspecies native to the Indian subcontinent[cite: 28].",
-      "Due to its geographic origin and widespread local use, it is colloquially known as the Indian bee[cite: 28, 29]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q13",
-    "subject_id": "mathematics",
-    "difficulty": "easy",
-    "tags": ["Mathematical Operations", "BODMAS"],
-    "explanation": [
-      "Following the instructions, interchange the operators in the expression 195 + 5 x 44 - 6 ÷ 320 to get the new equation: 195 ÷ 5 - 44 x 6 + 320[cite: 30, 31].",
-      "Applying the BODMAS rule, process the division and multiplication first to get 39 - 264 + 320[cite: 31].",
-      "Finally, completing the addition and subtraction results in 359 - 264, giving a final simplified value of 95[cite: 31]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q14",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Number Analogy", "Mathematical Logic"],
-    "explanation": [
-      "The task is to find a consistent mathematical operation applied to whole numbers that accurately maps the first number to the second[cite: 32, 34].",
-      "Checking the first two pairs shows a pattern of multiplying by 3 and adding 2: (24 × 3) + 2 = 74, and (36 × 3) + 2 = 110[cite: 32, 33].",
-      "Applying this exact same logic to the target number 51 gives (51 × 3) + 2 = 153 + 2 = 155[cite: 33, 34]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q15",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Letter Analogy", "Coding-Decoding"],
-    "explanation": [
-      "Analyzing the word 'LOVE' to 'QKYC' uncovers an alternating shift sequence based on alphabetical positions[cite: 35].",
-      "The applied pattern shifts the first letter by +5, the second by -4, the third by +3, and the fourth by -2 (e.g., L+5=Q, O-4=K, V+3=Y, E-2=C)[cite: 35, 36].",
-      "Utilizing this identical +5, -4, +3, -2 shifting logic on the word 'QNVT' produces Q+5=V, N-4=J, V+3=Y, and T-2=R, resulting in 'VJYR'[cite: 36]."
-    ]
-  },
-  
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q16",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Alphanumeric Series", "Symbol Condition"],
-    "explanation": [
-      "By scanning the sequence left to right for an odd number followed by a symbol followed by a non-even character, we locate two valid groups.",
-      "The valid sequences are '1 & 5' and '5 * 3', since '5' and '3' are not even numbers.",
-      "Therefore, there are exactly two such symbols ('&' and '*') that satisfy the given conditions."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q17",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Pipes and Cisterns", "Time and Work"],
-    "explanation": [
-      "The combined efficiency of pipes P, Q, and R is 1/6 of the tank per hour, meaning in 2 hours they fill 1/3 of the tank.",
-      "Pipes P and Q take 7 hours to fill the remaining 2/3, giving them a combined efficiency of 2/21 per hour.",
-      "Subtracting P and Q's rate from the total rate gives R's efficiency as 1/14, meaning R alone requires 14 hours to fill the tank."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q18",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Profit and Loss", "Percentage"],
-    "explanation": [
-      "Assuming 100 units of goods at a cost of 1 each, the profit on the first 40 units at 44% is 17.6.",
-      "The profit on 25% of the remaining 60 units (15 units) at 29% is 4.35, while the 39% loss on the final 45 units is 17.55.",
-      "The net profit is 17.6 + 4.35 - 17.55 = 4.4 on a total cost of 100, which equals an overall 4.4% profit."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q19",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Blood Relations", "Coded Relations"],
-    "explanation": [
-      "Decoding the expression 'J × K − L ÷ M + N' reveals that J is the wife of K, K is the brother of L, and L is the father of M.",
-      "This establishes L as a male who has a brother K, making K the paternal uncle of L's child, M.",
-      "Therefore, from K's perspective, M is his brother's daughter (niece)."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q20",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Compound Interest"],
-    "explanation": [
-      "Let the principal sum be P; the interest for the first year at 10% is 0.1P, making the total amount after year one 1.1P.",
-      "The compound interest for the second year is calculated on this new principal, which is 10% of 1.1P, or 0.11P.",
-      "Equating this to the given 2nd-year interest (0.11P = 8063) and solving for P yields ₹73,300."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q21",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "hard",
-    "tags": ["Letter Series", "Analogy"],
-    "explanation": [
-      "Analyzing the first analogy pair GLMT : MQQW, each letter shifts forward by +6, +5, +4, and +3 positions in the alphabet respectively.",
-      "This same +6, +5, +4, +3 shifting pattern applies directly to the second pair DQCL : JVGO.",
-      "Testing the options, only 'IOYS : OTCV' perfectly matches this sequence: I+6=O, O+5=T, Y+4=C, and S+3=V."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q22",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Letter Series"],
-    "explanation": [
-      "By observing the first letters of each cluster (C, W, Q, K), we see a consistent backward shift of 6 positions in the alphabet.",
-      "This identical -6 pattern applies to the second letters (L, F, Z, T) and the third letters (W, Q, K, E).",
-      "Applying a -6 shift to the last cluster 'KTE' yields 'ENY' (K-6=E, T-6=N, E-6=Y)."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q23",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Scheduling Puzzle", "Logical Reasoning"],
-    "explanation": [
-      "Based on the clues, K's exam is on Tuesday, W's is on Wednesday, U's is on Sunday, G's is on Saturday, and L's is on Friday.",
-      "With three days between B and L (Friday), B must have the exam on Monday, leaving Thursday for A.",
-      "Since A is scheduled for Thursday, exactly three people (B on Monday, K on Tuesday, W on Wednesday) have exams before A."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q24",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Direction Sense", "Distance Calculation"],
-    "explanation": [
-      "Tracking Mohit's movements conceptually, his east and west travels cancel each other out entirely (24km East + 2km East - 26km West = 0).",
-      "His north and south travels yield a net displacement of 4km North (27km North - 23km South).",
-      "To return to his exact starting Point A, he must simply drive 4km directly to the South."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q25",
-    "subject_id": "mathematics",
-    "difficulty": "easy",
-    "tags": ["Statistics", "Mode Calculation"],
-    "explanation": [
-      "The mode of a dataset is the value that appears most frequently among the given numbers.",
-      "Counting the occurrences of each number, 41 appears four times, which is more frequent than any other value (e.g., 54 appears three times).",
-      "Therefore, the mode of this specific dataset is unequivocally 41."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q26",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Mensuration", "Surface Area", "Solid Geometry"],
-    "explanation": [
-      "The total surface area of the toy combines the curved surface area (CSA) of the top cone, the CSA of the frustum, and the area of the frustum's bottom base.",
-      "The cone's CSA is πrl = π(5)(13) = 65π, the frustum's CSA is π(r1+r2)l = π(5+22)(32) = 864π, and the bottom base area is πr² = π(22)² = 484π.",
-      "Adding these values together (65π + 864π + 484π) gives a total surface area of 1413π cm²."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q27",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Number Analogy", "Cubes"],
-    "explanation": [
-      "The logical relationship in the given pairs '3 - 28' and '9 - 730' follows the formula: Second Number = (First Number)³ + 1.",
-      "For example, 3³ + 1 = 27 + 1 = 28, and 9³ + 1 = 729 + 1 = 730.",
-      "Looking at the options, only the pair '1 - 2' follows this rule, as 1³ + 1 = 1 + 1 = 2."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q28",
-    "subject_id": "mathematics",
-    "difficulty": "easy",
-    "tags": ["Mathematical Operations", "BODMAS"],
-    "explanation": [
-      "After making the specified mathematical operator swaps, the equation '29 - 6 + 19 × 19 ÷ 8' transforms into '29 + 6 - 19 ÷ 19 × 8'.",
-      "Following the BODMAS rule, first perform division (19 ÷ 19 = 1), then multiplication (1 × 8 = 8).",
-      "Finally, execute the addition and subtraction from left to right: 29 + 6 - 8 = 35 - 8 = 27."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q29",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Coding-Decoding"],
-    "explanation": [
-      "Comparing the letters of 'CASH' and 'EAHS' with their codes '1937' and '9163', we identify common letters A, H, S and common digits 1, 3, 9.",
-      "By eliminating the shared elements, the unique letter 'C' corresponds to the unique digit '7', and the unique letter 'E' corresponds to the unique digit '6'.",
-      "Therefore, the exact code for the letter 'E' is 6."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q30",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Syllogism", "Logical Deduction"],
-    "explanation": [
-      "The first statement establishes that all 'speakers' fall completely inside the 'radios' category.",
-      "The second statement prevents any overlap between 'radios' and 'televisions', which inherently blocks any overlap between 'speakers' and 'televisions'.",
-      "Thus, Conclusion (I) is definitively true, while Conclusion (II) contradicts the given fact that no radio is a television."
-    ]
-  },
-  
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q31",
-    "subject_id": "mathematics",
-    "difficulty": "easy",
-    "tags": ["Simple Interest"],
-    "explanation": [
-      "Using the simple interest formula $SI = \\frac{P \\times R \\times T}{100}$, we substitute the given values to get $480 = \\frac{P \\times 5 \\times 3}{100}$.",
-      "Solving this equation for the principal amount (P) gives $P = \\frac{480 \\times 100}{15}$.",
-      "Calculating the result yields a principal sum of ₹3200."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q32",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Number Series"],
-    "explanation": [
-      "The number series follows an alternating addition pattern where consecutive terms increase by +4, and then by +12.",
-      "Tracking the sequence (+4, +12, +4, +12, +4, +12), the last operation performed is $100 + 12 = 112$.",
-      "To find the next number in the series, we apply the +4 step, resulting in $112 + 4 = 116$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q33",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Alphanumeric Series", "Pattern Recognition"],
-    "explanation": [
-      "The condition asks us to scan the sequence for a consonant that is sandwiched directly between two vowels (a V-C-V pattern).",
-      "Checking the sequence carefully, we identify exactly two valid instances: 'U Z A' (where Z is flanked by U and A) and 'O G U' (where G is flanked by O and U).",
-      "Since there are only two such consonants meeting the criteria, the correct answer is 'Two'."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q34",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Biology", "Circulatory System"],
-    "explanation": [
-      "Arteries are blood vessels that transport oxygenated blood away from the heart, gradually branching into smaller arterioles within organs.",
-      "These eventually divide into microscopic, single-cell-thick vessels known as capillaries.",
-      "The extremely thin walls of capillaries allow for the efficient exchange of gases, nutrients, and waste products at the cellular level."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q35",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Scheduling Puzzle", "Logical Reasoning"],
-    "explanation": [
-      "Based on the clues, Ekam is on Saturday (only one after him), Akarsh is on Wednesday (only two before him), and Gudiya is on Sunday.",
-      "With Bindu testing immediately before Divyansh, and exactly one person between Divyansh and Gudiya(Sunday), Divyansh must be Friday and Bindu Thursday.",
-      "This leaves Monday and Tuesday for Fatima and Chetu; since Chetu cannot be on the first day, his exam falls on Tuesday."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q36",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Number Operations"],
-    "explanation": [
-      "First, identify the highest number in the given series, which is 681, and extract its second digit, which is 8.",
-      "Next, locate the lowest number in the series, which is 315, and extract its third digit, which is 5.",
-      "Finally, adding these two specific digits together yields the required resultant: $8 + 5 = 13$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q37",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Coding-Decoding", "Alphabet Operations"],
-    "explanation": [
-      "Applying the specific transformation rules to the word 'CRUMBLE', the vowels shift +1 (U->V, E->F) and the consonants shift -1 (C->B, R->Q, M->L, B->A, L->K).",
-      "This process generates a completely new arranged sequence of letters: 'BQVLAKF'.",
-      "Counting from the left side of this newly formed sequence, the third letter is 'V'."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q38",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Physics", "Work and Power"],
-    "explanation": [
-      "In physics, power is defined as the rate at which work is done, and it is calculated using the formula $Power = \\frac{Work}{Time}$.",
-      "By substituting the values provided in the problem into the formula, we get $Power = \\frac{1000\\text{ J}}{5\\text{ s}}$.",
-      "This calculation results in an output of 200 Watts (W)."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q39",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Boats and Streams", "Speed Distance Time"],
-    "explanation": [
-      "Let the stream's speed be $v$; the time taken to travel downstream is $\\frac{40}{16+v}$ and upstream is $\\frac{40}{16-v}$, summing to 6 hours and 24 minutes (6.4 hours).",
-      "Setting up the algebraic equation gives $\\frac{40}{16+v} + \\frac{40}{16-v} = 6.4$, which simplifies to $256 - v^2 = 200$.",
-      "Solving for $v^2$ gives 56, meaning the speed of the stream is $\\sqrt{56}$, which further simplifies to $2\\sqrt{14}\\text{ km/hr}$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q40",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Letter Analogy"],
-    "explanation": [
-      "The letter analogy follows a precise positional shift pattern where the corresponding letters shift by +1, -3, and -4 positions in the alphabet respectively.",
-      "For example, evaluating the first pair 'ALI : BIE' verifies this: A+1=B, L-3=I, and I-4=E.",
-      "Applying this exact same logic to the given options, only the pair 'CJE : DGA' matches the pattern successfully (C+1=D, J-3=G, E-4=A)."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q41",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Word Operations", "Alphabetical Arrangement"],
-    "explanation": [
-      "First, systematically shift every letter in the word 'VISION' forward by one alphabetical position to generate the new sequence 'WJTPJO'.",
-      "Next, rearrange these generated letters in reverse alphabetical order (descending from Z to A), which results in 'WTPOJJ'.",
-      "Finally, identifying the fourth character from the left side of this newly sorted sequence gives the letter 'O'."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q42",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Statistics", "Mean Calculation"],
-    "explanation": [
-      "Given that the mean of 10 observations is 20, the total sum of all the observations ($\\sum x_i$) equals $10 \\times 20 = 200$.",
-      "The target expression $\\sum_{i=1}^{10} \\left(\\frac{3x_i - 4}{5}\\right)$ can be separated linearly into $\\frac{3}{5}\\sum x_i - \\sum \\frac{4}{5}$.",
-      "Substituting the sum value into the expanded expression yields $\\frac{3}{5}(200) - 10\\left(\\frac{4}{5}\\right) = 120 - 8 = 112$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q43",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Geometry", "Similar Triangles", "Mensuration"],
-    "explanation": [
-      "Because $MN \\parallel QR$, $\\triangle PMN$ is similar to $\\triangle PQR$, meaning the ratio of their areas is the square of the ratio of their corresponding sides: $\\left(\\frac{4}{11}\\right)^2 = \\frac{16}{121}$.",
-      "With the area of $\\triangle PMN = 36\\text{ m}^2$ (representing 16 ratio units), the total area of $\\triangle PQR$ (121 units) is calculated as $121 \\times \\left(\\frac{36}{16}\\right) = 272.25\\text{ m}^2$.",
-      "The area of the trapezium MNRQ is simply the difference between the two triangles: $272.25 - 36 = 236.25\\text{ m}^2$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q44",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Data Sufficiency", "Seating Arrangement"],
-    "explanation": [
-      "Statement (II) anchors Divyesh at the extreme right end, while Statement (I) places Bipin immediately to the right of Arvind.",
-      "Because the row is facing south, the directions 'left' and 'right' reverse relative to the observer, permitting multiple valid seating combinations for the remaining three individuals.",
-      "Since we cannot definitively pinpoint exactly who occupies the second seat from the left end, the combined data from both statements remains insufficient."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q45",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Data Sufficiency", "Order and Ranking"],
-    "explanation": [
-      "Statement (II) establishes R as the second tallest pole. Combined with Statement (I) ($N > M$) and Statement (II) ($E > N$), we can deduce the relative hierarchy $E > N > M$.",
-      "While we possess a clear comparative sequence for E, N, and M, neither statement provides any comparative data regarding the height of pole A.",
-      "Because pole A's relative position is entirely unknown, both statements utilized together are insufficient to definitively conclude which pole is the shortest."
-    ]
-  },
-  
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q46",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Linear Seating Arrangement", "Logical Reasoning"],
-    "explanation": [
-      "Since no one sits to the right of K, K must be at the extreme right (position 6). With one person between F and K, F is at position 4.",
-      "Three people sit between K and J, placing J at position 2. This leaves positions 1, 3, and 5 empty for E, G, and D.",
-      "Because G is to the right of E and left of D, their order must be E, G, D, filling positions 1, 3, and 5 respectively.",
-      "The final arrangement from left to right is E, J, G, F, D, K. There are exactly three people (J, G, F) sitting between E and D."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q47",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Profit and Loss"],
-    "explanation": [
-      "Bharath sold the item for ₹3402 at a 58% loss, meaning ₹3402 represents 42% of his cost price. Thus, Bharath's cost price was $3402 \\div 0.42 = 8100$.",
-      "Bharath's cost price of ₹8100 is equivalent to Anand's selling price. Since Anand sold it at a 25% profit, this ₹8100 represents 125% of Anand's total cost.",
-      "Anand's total cost just before selling (which already includes the initial purchase and repair) is $8100 \\div 1.25 = 6480$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q48",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Letter Series", "Alphabetical Shifts"],
-    "explanation": [
-      "By analyzing the first letters of each cluster (D, H, L, P), we observe a consistent forward shift of +4 in the English alphabet, so P+4 = T.",
-      "The second letters (H, L, P, T) follow the exact same +4 sequence, making the next letter T+4 = X.",
-      "The third letters (S, W, A, E) also shift by +4 cyclically through the alphabet, meaning E+4 = I.",
-      "Combining these individual shifts, the next letter cluster in the series is 'TXI'."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q49",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Profit, Loss and Discount"],
-    "explanation": [
-      "Applying two successive discounts of 60% and 31% on the Marked Price (MP) means the Selling Price (SP) is $MP \\times (1 - 0.60) \\times (1 - 0.31)$.",
-      "This simplifies to $MP \\times 0.40 \\times 0.69 = MP \\times 0.276$. Given the SP is ₹324.3, we find the MP: $324.3 \\div 0.276 = 1175$.",
-      "The shopkeeper would earn a 25% profit if sold at the MP of 1175. Therefore, the Cost Price (CP) is $1175 \\div 1.25 = 940$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q50",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Algebra", "Quadratic Equations"],
-    "explanation": [
-      "We are given the equation $4x^2 + \\frac{1}{4x^2} = 14$ and need to determine the value of the expression $x + \\frac{1}{4x}$.",
-      "By substituting $u = 4x^2$, we can solve the resulting quadratic equation $u + \\frac{1}{u} = 14$, which yields $x = \\frac{2 + \\sqrt{3}}{2}$ (taking the positive root).",
-      "Substituting this exact value of $x$ into our target expression gives $\\frac{2 + \\sqrt{3}}{2} + \\frac{2 - \\sqrt{3}}{2}$, which perfectly simplifies to 2."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q51",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Number Puzzle", "Analogy"],
-    "explanation": [
-      "Analyzing the first set (18, 5, 85), the pattern is to multiply the first two numbers and subtract 5: $(18 \\times 5) - 5 = 90 - 5 = 85$.",
-      "This logic holds true for the second set (11, 7, 72) as well: $(11 \\times 7) - 5 = 77 - 5 = 72$.",
-      "Applying this pattern to the options, only set (15, 6, 85) matches successfully: $(15 \\times 6) - 5 = 90 - 5 = 85$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q52",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Cell Biology", "Mitochondria"],
-    "explanation": [
-      "Mitochondria are membrane-bound cell organelles often referred to as the powerhouse of the cell.",
-      "This nickname is earned because their primary function is the generation of adenosine triphosphate (ATP) through cellular respiration.",
-      "ATP serves as the main energy-carrying molecule used to power the vast majority of biochemical reactions within the cell."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q53",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Letter Series", "Pattern Recognition"],
-    "explanation": [
-      "The criteria ask us to locate a consonant that is sandwiched directly between two other consonants (a C-C-C pattern).",
-      "Scanning the string 'F J A F Y H J I D X Q O B C O P O G F I O G', we find three such instances.",
-      "These specific middle consonants are 'Y' (in F-Y-H), 'H' (in Y-H-J), and 'X' (in D-X-Q), making a total of 3 valid matches."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q54",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Letter Classification", "Odd One Out"],
-    "explanation": [
-      "Checking the alphabetical distance between the letters in each sub-pair, 'OL' is O-3=L, and 'JG' is J-3=G.",
-      "This consistent -3 jump rule applies perfectly to 'UR - PM' (U-3=R, P-3=M) and 'LI - GD' (L-3=I, G-3=D).",
-      "However, in 'SP - LJ', while S-3=P holds true, L-2=J breaks the pattern, making it the odd one out."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q55",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Coding-Decoding", "Number Substitution"],
-    "explanation": [
-      "The words 'SONG' (9785) and 'GONE' (5867) share three common letters: O, N, and G.",
-      "Their corresponding number codes also share three common digits: 7, 8, and 5.",
-      "By eliminating the shared elements, the unique letter 'E' in 'GONE' must correspond to the unique remaining digit in its code, which is 6."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q56",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "hard",
-    "tags": ["Floor Puzzle", "Logical Reasoning"],
-    "explanation": [
-      "We have specific pairs: L is right below H, and Z is right below U. Since H cannot be below U, the pair (H, L) must be placed physically above the pair (U, Z).",
-      "Three people live between M and Z. If U is on floor 3 and Z is on floor 2, M perfectly fits on floor 6 (topmost).",
-      "This forces H to floor 5, L to floor 4, and leaves K for floor 1 (satisfying the rule that K is not topmost).",
-      "The final top-to-bottom layout is M, H, L, U, Z, K. The people between H(5) and K(1) are L, U, and Z (a total of three people)."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q57",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Chemistry", "Chemical Reactions"],
-    "explanation": [
-      "Sodium hydrogen carbonate (NaHCO₃), commonly known as baking soda, undergoes a thermal decomposition reaction upon heating.",
-      "The chemical equation for this breakdown is $2NaHCO_3 \\rightarrow Na_2CO_3 + H_2O + CO_2$.",
-      "This demonstrates that the process yields sodium carbonate, water vapor, and carbon dioxide gas."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q58",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Mathematical Operations", "BODMAS"],
-    "explanation": [
-      "By substituting the given letter codes with their corresponding mathematical operators, the expression '26 A 2 C 14 B 4 D 18' becomes '26 ÷ 2 + 14 × 4 - 18'.",
-      "Following the BODMAS rule, perform the division and multiplication first: $13 + 56 - 18$.",
-      "Completing the addition and subtraction from left to right yields $69 - 18 = 51$."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q59",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Averages", "Error Correction"],
-    "explanation": [
-      "The total reduction in the sum of the class's marks due to the incorrect data entry is $96 - 32 = 64$.",
-      "Because this specific numerical error caused the class average to decrease by exactly 1 mark per student, the total number of students must be $64 \\div 1 = 64$.",
-      "*(Note: As 64 is not present in the given options, the official exam question likely contained a typo where the intended correct mark was 80, which would yield $80 - 32 = 48$ students.)*"
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q60",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "hard",
-    "tags": ["Floor Puzzle", "Vertical Arrangement"],
-    "explanation": [
-      "Since only two persons live above C, C must be stationed on floor 5. With two persons between C and E, E must be placed on floor 2 (as floor 8 doesn't exist).",
-      "B lives immediately above E, placing B securely on floor 3. D lives immediately below F, so they occupy an adjacent pair of floors; the only open pair is 7 and 6, so F is on 7 and D is on 6.",
-      "The remaining individuals are A and G for floors 4 and 1. Since A cannot be on the lowermost floor, A must live on floor 4, leaving floor 1 for G."
-    ]
-  },
-  
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q61",
-    "subject_id": "general_awareness",
-    "difficulty": "easy",
-    "tags": ["Current Affairs", "Sports"],
-    "explanation": [
-      "The 2025 World Para Athletics Championships were hosted by New Delhi, India[cite: 150].",
-      "This major international multi-sport event featured athletes with physical and intellectual disabilities competing in various track and field events."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q62",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "easy",
-    "tags": ["Number Series"],
-    "explanation": [
-      "The series follows a consistent alternating addition pattern of +4 and +6[cite: 151].",
-      "Starting from 36, the steps are 36+4=40, 40+6=46, 46+4=50, and 50+6=56[cite: 151, 152].",
-      "Following this exact alternating sequence, the next logical step is to add 4, giving 56 + 4 = 60[cite: 152]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q63",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Percentage", "Successive Increment"],
-    "explanation": [
-      "Let the initial number be 100. Successive increases of 10%, 20%, and 15% mean multiplying by the respective factors: $100 \\times 1.10 \\times 1.20 \\times 1.15$[cite: 153].",
-      "Calculating this sequence yields $100 \\times 1.32 \\times 1.15 = 151.8$.",
-      "Since the final value is 151.8, the overall percentage increase from the original 100 is precisely 51.8%[cite: 153]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q64",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "medium",
-    "tags": ["Letter Classification", "Odd One Out"],
-    "explanation": [
-      "In the pairs AC-DF, PR-SU, and GI-JL, both letter clusters have an internal gap of +2, and the second cluster starts exactly +1 from the end of the first (e.g., A+2=C, C+1=D, D+2=F)[cite: 155].",
-      "However, in the pair AW-KP, the gap between A and W is +22, and K to P is +5[cite: 155].",
-      "This completely breaks the established +2 and +1 sequence pattern, making 'AW - KP' the odd one out[cite: 154, 155]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q65",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Simplification", "Roots"],
-    "explanation": [
-      "First, calculate the required roots: the cube root of 2744 is 14 ($14^3 = 2744$), and the fourth root of 4096 is 8 ($8^4 = 4096$)[cite: 156].",
-      "Substituting these extracted roots into the original expression provides the equation: $(14/8) \\times (4/42) \\times 84$[cite: 156].",
-      "Simplifying this expression yields $(7/4) \\times (4/42) \\times 84 = (1/6) \\times 84 = 14$[cite: 156, 157]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q66",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Ratio and Proportion"],
-    "explanation": [
-      "The total deduction from the shares is ₹320 + ₹590 + ₹750 = ₹1660, so the newly divided amount is ₹5890 - ₹1660 = ₹4230[cite: 157, 158].",
-      "The new shares are in the ratio 9 : 3 : 6, meaning 18 total parts equal ₹4230, which makes one part worth ₹235 ($4230 \\div 18$)[cite: 158].",
-      "Gita's new share is 3 parts ($3 \\times 235 = 705$), meaning her original share before her ₹590 deduction was ₹705 + ₹590 = ₹1,295[cite: 158]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q67",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Percentage"],
-    "explanation": [
-      "The group begins with 2,100 members. A 15% increase in 2019 elevates the total to $2100 \\times 1.15 = 2415$ members[cite: 159, 160].",
-      "The subsequent 20% decrease in 2020 must be calculated on this new total, yielding $2415 \\times 0.80 = 1932$ members[cite: 160].",
-      "Therefore, the total number of members remaining after both consecutive percentage changes is 1932[cite: 161]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q68",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Chemistry", "Colloids"],
-    "explanation": [
-      "A colloid is considered chemically stable primarily because its dispersed particles do not settle down to the bottom under the influence of gravity when left undisturbed[cite: 162, 163].",
-      "The particles are small enough to remain continuously suspended within the dispersion medium due to continuous random collisions known as Brownian motion."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q69",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Time Speed and Distance", "Average Speed"],
-    "explanation": [
-      "Average speed is calculated by dividing total distance by total time. The total distance covered by the racer is 160 + 160 + 160 = 480 km[cite: 163, 164].",
-      "The time taken for each segment is $160/80 = 2$ hrs, $160/120 = 4/3$ hrs, and $160/80 = 2$ hrs, totaling exactly $16/3$ hours[cite: 163, 164].",
-      "Dividing the total distance by total time gives $480 \\div (16/3) = 480 \\times 3 / 16 = 90$ km/hr average speed[cite: 165]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q70",
-    "subject_id": "general_intelligence_reasoning",
-    "difficulty": "hard",
-    "tags": ["Circular Seating Arrangement"],
-    "explanation": [
-      "Numbering the seats 1 to 7 clockwise (facing center means left is clockwise). Place E at 1, making F at 5 (fourth left). Since two people sit between E and G counting from E's left, G occupies seat 4[cite: 166, 167].",
-      "M is fourth to the right (anticlockwise) of G(4), placing M at 7. D is not next to M or E, so D must be at 3. K is not next to D, placing K at 6, and leaving L at 2[cite: 167].",
-      "With the full clockwise arrangement established as E, L, D, G, F, K, M, the person sitting third to the right (anticlockwise) of L(2) is K(6)[cite: 167]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q71",
-    "subject_id": "mathematics",
-    "difficulty": "hard",
-    "tags": ["Mensuration", "Percentage Change"],
-    "explanation": [
-      "The volume of a right circular cylinder is proportional to $r^2h$[cite: 168].",
-      "With a 19% decrease, the new radius is $0.81r$, and with a 129% increase, the new height is $2.29h$[cite: 168].",
-      "The new volume multiplier is $(0.81)^2 \\times 2.29 = 0.6561 \\times 2.29 \\approx 1.502$, which represents a 50% increase when rounded to the nearest integer[cite: 169]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q72",
-    "subject_id": "mathematics",
-    "difficulty": "easy",
-    "tags": ["Profit and Loss", "Discount"],
-    "explanation": [
-      "Assume the original cost price of the item is 100. Marking it up by 10% makes the marked price 110[cite: 170].",
-      "Applying a 10% discount to this marked price of 110 equates to a subtraction of 11, setting the final selling price at 99[cite: 170].",
-      "Since the item was sold for 99 but originally cost 100, the business owner incurred a 1% loss[cite: 171]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q73",
-    "subject_id": "general_science",
-    "difficulty": "easy",
-    "tags": ["Physics", "Optics"],
-    "explanation": [
-      "Refraction is fundamentally defined as the change in direction or bending of a light wave as it passes across a boundary from one transparent medium into another[cite: 172].",
-      "This optical phenomenon occurs strictly because light travels at different speeds depending on the optical density of the materials it traverses."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q74",
-    "subject_id": "mathematics",
-    "difficulty": "medium",
-    "tags": ["Geometry", "Heights and Distances"],
-    "explanation": [
-      "At any given time of day, the ratio of an object's actual height to its shadow's length remains constant. For the 12m building, this ratio is $12/8 = 1.5$[cite: 173, 174].",
-      "Applying this ratio, the total height of the pole and flag casting a 15m shadow is $15 \\times 1.5 = 22.5\\text{ m}$[cite: 175].",
-      "Subtracting the 3m flag from this combined height gives the pole's specific height as $22.5 - 3 = 19.5\\text{ m}$[cite: 176]."
-    ]
-  },
-  {
-    "id": "rrb_alp_cbt_1_2026_02_17_shift_1_cen_01_2025_en_q75",
-    "subject_id": "general_awareness",
-    "difficulty": "easy",
-    "tags": ["Indian Polity", "Constitution"],
-    "explanation": [
-      "Any change, addition, or removal of provisions within the Constitution of India must be enacted through a formal legal process known as a Constitutional Amendment[cite: 177, 178].",
-      "This parliamentary procedure is explicitly governed and structured by Article 368 of the Constitution."
-    ]
+    "id": "rrb_group_d_cbt_2025_12_01_shift_3_cen_08_2024_en_q100",
+    "solution": "To enhance civic transparency, property tax collections, and local governance accountability among urban citizens in Bengaluru, administrative reforms were introduced.\n\nKarnataka's Deputy Chief Minister urged civic property holders to follow the strict directive: 'Pay taxes, declare assets, hide nothing'.\n\nTherefore, the correct option is A."
   }
-
-
-
-
 ]

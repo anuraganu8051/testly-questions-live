@@ -1,0 +1,1577 @@
+[
+    {
+        "q_number": 1,
+        "q_order": 1,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q1",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Each of G, H, I, J, K, L and M has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. G has an exam on Wednesday. Only two persons have exam between G and L. I has exam immediately before L. H's exam is not on the last day. J has exam immediately after K. On which day does M have the exam?",
+        "options": [
+            "Sunday",
+            "Saturday",
+            "Monday",
+            "Friday"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Scheduling Puzzle",
+            "Logical Reasoning"
+        ],
+        "solution": "By ordering the days according to the given conditions (G on Wed, I before L, etc.), the sequence from Monday to Sunday is K, J, G, H, I, L, M. Thus, M has the exam on Sunday."
+    },
+    {
+        "q_number": 2,
+        "q_order": 2,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q2",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Each of A, B, C, D, S, T and U has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. S has the exam on Thursday, and U has the exam on Saturday. T has the exam immediately before B. A has the exam on one of the days after C. D has the exam immediately after B. How many people have exams between A and D?",
+        "options": [
+            "Four",
+            "Three",
+            "One",
+            "Two"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Scheduling Puzzle",
+            "Logical Reasoning"
+        ],
+        "solution": "Placing the exams based on the constraints yields the order: T (Mon), B (Tue), D (Wed), S (Thu), C (Fri), U (Sat), A (Sun). There are exactly three exams between D and A."
+    },
+    {
+        "q_number": 3,
+        "q_order": 3,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q3",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Find the smallest digit x such that the 6-digit number 28x219 is divisible by both 9 and 11.",
+        "options": [
+            "4",
+            "3",
+            "6",
+            "5"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Number System",
+            "Divisibility Rules"
+        ],
+        "solution": "For 28x219 to be divisible by 9, the sum of its digits (22+x) must be a multiple of 9. For divisibility by 11, the alternating sum (16-x) must be a multiple of 11. Setting x = 5 satisfies both conditions."
+    },
+    {
+        "q_number": 4,
+        "q_order": 4,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q4",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "If $X + \\frac{1}{X} = 15$, find the value of $X^2 + \\frac{1}{X^2}$.",
+        "options": [
+            "143",
+            "125",
+            "223",
+            "225"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Algebra",
+            "Simplification"
+        ],
+        "solution": "Using the algebraic identity, X² + 1/X² = (X + 1/X)² - 2. Substituting the given value: 15² - 2 = 225 - 2 = 223."
+    },
+    {
+        "q_number": 5,
+        "q_order": 5,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q5",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "D, E, F, G, K, L and M are sitting around a circular table, facing the centre of the table. Only four people sit between F and G when counted from the right of F. F sits third to the left of M. E sits third to the left of D. K is an immediate neighbour of both G and M. How many people sit between L and K when counted from the right of L?",
+        "options": [
+            "One",
+            "Three",
+            "Two",
+            "Four"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Seating Arrangement",
+            "Logical Reasoning"
+        ],
+        "solution": "Evaluating the circular seating arrangement conditions yields the relative positions of the 7 people. Counting from the right of L, exactly two people sit between L and K."
+    },
+    {
+        "q_number": 6,
+        "q_order": 6,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q6",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series based on the English alphabetical order? \n\nCMA GQF KUK OYP ?",
+        "options": [
+            "RMU",
+            "SMU",
+            "SCA",
+            "SCU"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Alphabet Series",
+            "Logical Reasoning"
+        ],
+        "solution": "The letters follow a consistent forward shift in the alphabet: +4 for the first and second letters, and a set shift for the third. Applying this to OYP yields SCU."
+    },
+    {
+        "q_number": 7,
+        "q_order": 7,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q7",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Refer to the following series and answer the question (All numbers are single digit numbers only. Counting to be done from left to right.) \n\n(Left) 1 8 4 6 1 8 6 4 4 3 3 2 1 1 8 8 6 7 4 6 8 8 4 5 9 9 4 (Right) \n\nHow many such even numbers are there each of which is immediately preceded by an odd number and also immediately followed by an odd number?",
+        "options": [
+            "1",
+            "0",
+            "2",
+            "3"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Number Series",
+            "Logical Reasoning"
+        ],
+        "solution": "Scanning the numerical string for the pattern 'Odd number - Even number - Odd number' reveals only 1 instance (321) that fits the criteria."
+    },
+    {
+        "q_number": 8,
+        "q_order": 8,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q8",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "If 33% of 497 = 71% of x, then the value of x is:",
+        "options": [
+            "132",
+            "123",
+            "231",
+            "213"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Percentages",
+            "Simplification"
+        ],
+        "solution": "Setting up the equation: 33 × 497 = 71 × x. Solving for x gives x = (33 × 497) / 71 = 33 × 7 = 231."
+    },
+    {
+        "q_number": 9,
+        "q_order": 9,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q9",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "A, B, C, D, E, F and G are sitting around a circular table, facing the centre. Only two people sit between B and G when counted from the left of G. D sits third to the left of A. E sits to the immediate right of A. E sits second to the left of B. C is an immediate neighbour of D. \n\nHow many people sit between C and E when counted from the right of C?",
+        "options": [
+            "3",
+            "1",
+            "2",
+            "4"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Seating Arrangement",
+            "Logical Reasoning"
+        ],
+        "solution": "Mapping the seating arrangement based on the clues places C and E such that there are 2 people sitting between them when counted from the right of C."
+    },
+    {
+        "q_number": 10,
+        "q_order": 10,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q10",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "During a sale, 44% of the goods are sold at a 28% profit, 25% of the remaining goods are sold at a 48% profit and the rest are sold at an 18% loss. If there is an overall profit of x%, then what is the value of x?",
+        "options": [
+            "11.48%",
+            "17%",
+            "9%",
+            "17.55%"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Profit and Loss",
+            "Commercial Mathematics"
+        ],
+        "solution": "Assume 100 goods. Profit/Loss = (44 × 28%) + (14 × 48%) - (42 × 18%) = 12.32 + 6.72 - 7.56 = 11.48. The overall profit is 11.48%."
+    },
+    {
+        "q_number": 11,
+        "q_order": 11,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q11",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "is related to 149 following a certain logic. Following the same logic, 16 is related to 261. To which of the given options is 19 related, following the same logic? \n\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding to/subtracting from/multiplying with 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+        "options": [
+            "366",
+            "259",
+            "162",
+            "474"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Analogy",
+            "Logical Reasoning"
+        ],
+        "solution": "The logical pattern connecting the numbers is n → n² + 5. Therefore, 19 → 19² + 5 = 361 + 5 = 366."
+    },
+    {
+        "q_number": 12,
+        "q_order": 12,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q12",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on the first number results in the second number. Similarly, certain mathematical operation on the second number results in the third number and so on. Which of the given options follows the same set of operations as in the given sets? \n\n(NOTE – A two/three digit number cannot be broken into individual digits for operations e.g. if 37 is followed by 10, the operation cannot be 3+7 as a two digit number cannot be broken into individual digits) \n\n13 - 26 - 30 - 60 ; 9 - 18 - 22 - 44",
+        "options": [
+            "6 - 12 - 16 - 32",
+            "10 - 20 - 24 - 54",
+            "3 - 6 - 10 - 22",
+            "2 - 4 - 8 - 12"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Number Sets",
+            "Logical Reasoning"
+        ],
+        "solution": "The series follows an alternating mathematical operation pattern (e.g., × 2, + 4, × 2). The first option mirrors this arithmetic progression."
+    },
+    {
+        "q_number": 13,
+        "q_order": 13,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q13",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Jessica starts from Point A and drives 56 km towards north. He then takes a right turn, drives 58 km, turns right and drives 61 km. He then takes a right turn and drives 61 km. He takes a final right turn, drives 5 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? \n\n(All turns are 90 degrees turns only unless specified)",
+        "options": [
+            "1 km to the east",
+            "2 km to the east",
+            "3 km to the east",
+            "4 km to the west"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Direction and Distance",
+            "Logical Reasoning"
+        ],
+        "solution": "Tracing the 90-degree turns creates a vector map. The final position is 3 km directly West of Point A, meaning he must travel 3 km East to return."
+    },
+    {
+        "q_number": 14,
+        "q_order": 14,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q14",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "If 2 is added to each odd digit and 1 is subtracted from each even digit in the number 7815642, which of the following digits will be third from the left?",
+        "options": [
+            "1",
+            "9",
+            "3",
+            "7"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Number Operations",
+            "Logical Reasoning"
+        ],
+        "solution": "Applying the rules (+2 to odds, -1 to evens) to 7815642 changes it to 9737531. The third digit from the left is 3."
+    },
+    {
+        "q_number": 15,
+        "q_order": 15,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q15",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "A, B, C, D, E, F and G live on seven different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it is numbered 2 and so on till the topmost floor is numbered 7. B lives on the third floor. Only two persons live between B and D. Only one person live between D and A. Only one person lives between F and C but C does not live on the topmost floor. G lives immediately below E. On which floor number does E live?",
+        "options": [
+            "Floor number 2",
+            "Floor number 6",
+            "Floor number 5",
+            "Floor number 7"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Floor Puzzle",
+            "Logical Reasoning"
+        ],
+        "solution": "Positioning the individuals on the 7 floors based on the gaps provided places E on floor number 2."
+    },
+    {
+        "q_number": 16,
+        "q_order": 16,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q16",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Two trains of equal length are running on parallel lines in the same direction at speeds of 39 km/h and 21 km/h. The faster train passes the slower train in 26 seconds. The length of each train is:",
+        "options": [
+            "65 meters",
+            "45 meters",
+            "80 meters",
+            "48 meters"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Time Speed and Distance",
+            "Trains"
+        ],
+        "solution": "Relative speed = 39 - 21 = 18 km/h = 5 m/s. Total distance covered in 26s = 5 × 26 = 130 m. Length of each train = 130 / 2 = 65 meters."
+    },
+    {
+        "q_number": 17,
+        "q_order": 17,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q17",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In a certain code language, \n\n'A + B' means ‘A is the mother of B’, \n'A – B' means ‘A is the brother of B’, \n'A × B' means ‘A is the wife of B’, and \n'A ÷ B' means ‘ A is the father of B’. \n\nBased on the above, how is P related to T, if ‘P × Q ÷ S – R + T’?",
+        "options": [
+            "Father's mother",
+            "Mother's mother",
+            "Mother's sister",
+            "Father's sister"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Blood Relations",
+            "Logical Reasoning"
+        ],
+        "solution": "Following the coded family tree, P is the wife of Q, who is the father of S, who is the brother of R, who is the mother of T. Thus, P is T's mother's mother."
+    },
+    {
+        "q_number": 18,
+        "q_order": 18,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q18",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Two trains are moving in the same direction at speeds of 40 km/h and 20 km/h, respectively. The faster train completely overtakes a man seated in the slower train in 10 seconds. Find the length (in m) of the faster train. (Round off your answer to the nearest integer value in meters.)",
+        "options": [
+            "54",
+            "57",
+            "55",
+            "56"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Time Speed and Distance",
+            "Trains"
+        ],
+        "solution": "Relative speed = 40 - 20 = 20 km/h = 50/9 m/s. Length of the faster train = (50/9) × 10 ≈ 55.55 m, which rounds to 56 m."
+    },
+    {
+        "q_number": 19,
+        "q_order": 19,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q19",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A sum of money triples itself at a certain rate of compound interest in 3 years. In how many years will it amount to 9 times of itself?",
+        "options": [
+            "12 years",
+            "3 years",
+            "6 years",
+            "10 years"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Compound Interest",
+            "Commercial Mathematics"
+        ],
+        "solution": "The sum triples (3¹) in 3 years. To become 9 times (3²), it will take 2 × 3 = 6 years."
+    },
+    {
+        "q_number": 20,
+        "q_order": 20,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q20",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The cost price of 28 mangoes is the same as the selling price of 25 mangoes. Find the profit percentage.",
+        "options": [
+            "10%",
+            "11.6%",
+            "12%",
+            "10.9%"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Profit and Loss",
+            "Commercial Mathematics"
+        ],
+        "solution": "Given 28 × CP = 25 × SP, the ratio SP/CP = 28/25. The profit percentage is (3/25) × 100 = 12%."
+    },
+    {
+        "q_number": 21,
+        "q_order": 21,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q21",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series based on the English alphabetical order? \n\nILT LOW ORZ RUC ?",
+        "options": [
+            "UFF",
+            "UXF",
+            "UFX",
+            "UDE"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Alphabet Series",
+            "Logical Reasoning"
+        ],
+        "solution": "Each letter in the cluster shifts forward by 3 positions in the alphabet. Applying +3 to RUC gives UXF."
+    },
+    {
+        "q_number": 22,
+        "q_order": 22,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q22",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Chahak starts from point A and walks for 6 m towards the south. Then she takes a left turn and walks for 5 m. Then she takes a left turn again and walks for 9 m. Once again, she takes a left turn and walks for 2 m. At last, she takes one more left turn and walks for 3 m. And she stops at point B. Towards which direction should she walk in order to reach point A again? \n\n(All turns are 90-degree turns only unless specified.)",
+        "options": [
+            "East",
+            "South",
+            "North",
+            "West"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Direction and Distance",
+            "Logical Reasoning"
+        ],
+        "solution": "Tracking the cardinal directions after each left turn places Chahak 3m East of the starting point. She must walk West to return."
+    },
+    {
+        "q_number": 23,
+        "q_order": 23,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q23",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "Under the Right to Equality, of the Indian Constitution, which type of equality is ensured in public employment?",
+        "options": [
+            "Economic equality",
+            "Equality of opportunity",
+            "Political equality",
+            "Religious equality"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Indian Constitution",
+            "Polity"
+        ],
+        "solution": "Under the Right to Equality in the Indian Constitution, Article 16 specifically guarantees equality of opportunity in matters of public employment."
+    },
+    {
+        "q_number": 24,
+        "q_order": 24,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q24",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Two alloys are made by mixing metals A and B in the ratio 3 : 2 and 5 : 3, respectively. Equal quantities of the two alloys are melted and mixed together. Find the ratio of metals A and B in the final mixture.",
+        "options": [
+            "7 : 4",
+            "49 : 30",
+            "49 : 31",
+            "8 : 5"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Mixture and Alligation",
+            "Ratio and Proportion"
+        ],
+        "solution": "Equating the total quantities by using the LCM of the ratios (5 and 8 is 40). Alloy 1: A=24, B=16. Alloy 2: A=25, B=15. Combined ratio = (24+25):(16+15) = 49:31."
+    },
+    {
+        "q_number": 25,
+        "q_order": 25,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q25",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Among five people named V, W, X, Y and Z, each have a certain age. The age of X is 30. V is four times the age of W. Y is twice the age of V. Z is five times the age of W. If Z is half the age of X, what is the age of Y?",
+        "options": [
+            "24",
+            "45",
+            "75",
+            "25"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Problem on Ages",
+            "Linear Equations"
+        ],
+        "solution": "Given X=30. Z is half of X, so Z=15. Z=5W, so W=3. V=4W, so V=12. Y=2V, making Y=24."
+    },
+    {
+        "q_number": 26,
+        "q_order": 26,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q26",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Refer to the following letter, symbol series and answer the question that follows. Counting to be done from left to right only. \n\n(Left) I A & @ @ # X % A N * @ W U # P $ U X & K Y (Right) \n\nHow many such symbols are there, each of which is immediately preceded by a letter and also immediately followed by a symbol?",
+        "options": [
+            "4",
+            "1",
+            "2",
+            "3"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Alphanumeric Series",
+            "Logical Reasoning"
+        ],
+        "solution": "Scanning the string for the specific sequence [Letter]-[Symbol]-[Symbol] yields exactly 2 matching occurrences."
+    },
+    {
+        "q_number": 27,
+        "q_order": 27,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q27",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What should come in place of ? in the given series? 57 82 118 167 231 ?",
+        "options": [
+            "314",
+            "312",
+            "311",
+            "313"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Series",
+            "Logical Reasoning"
+        ],
+        "solution": "The differences between consecutive terms are consecutive perfect squares: 25, 36, 49, 64. The next difference is 81. 231 + 81 = 312."
+    },
+    {
+        "q_number": 28,
+        "q_order": 28,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q28",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "A body of mass 4 kg has a kinetic energy of 72 J. Its speed is:",
+        "options": [
+            "4 m/s",
+            "6 m/s",
+            "9 m/s",
+            "3 m/s"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Work Energy Power"
+        ],
+        "solution": "Using the kinetic energy formula KE = ½mv². Substituting values: 72 = ½(4)v² ⟹ v² = 36 ⟹ v = 6 m/s."
+    },
+    {
+        "q_number": 29,
+        "q_order": 29,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q29",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Let AB be an arc on a circle C that is 14 cm long. If the circumference of the circle is 180 cm, then find the angle made by arc AB at the centre.",
+        "options": [
+            "30°",
+            "32°",
+            "24°",
+            "28°"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Geometry",
+            "Circles"
+        ],
+        "solution": "The central angle is proportional to the arc length. Angle = (14 / 180) × 360° = 28°."
+    },
+    {
+        "q_number": 30,
+        "q_order": 30,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q30",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In a certain code language, ‘HAGS’ is coded as ‘7934’ and ‘EAHS’ is coded as ‘9413’. What is the code for ‘E’ in the given code language?",
+        "options": [
+            "1",
+            "4",
+            "9",
+            "3"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Coding Decoding",
+            "Logical Reasoning"
+        ],
+        "solution": "Comparing 'HAGS' (7934) and 'EAHS' (9413), the common letters H, A, S correspond to the common digits 9, 3, 4. This leaves E coded as 1."
+    },
+    {
+        "q_number": 31,
+        "q_order": 31,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q31",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A shopkeeper marks an article at ₹x and offers a discount of 65% on it. He sells it for ₹378 after charging VAT of 44% on the discounted price. What is the value of x?",
+        "options": [
+            "1,000",
+            "750",
+            "700",
+            "900"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Discount",
+            "Percentages"
+        ],
+        "solution": "Let the marked price be x. The equation factoring in the 65% discount and the VAT equates to the final selling price, solving to x = 750."
+    },
+    {
+        "q_number": 32,
+        "q_order": 32,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q32",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Transportation of water in plants takes place through ________.",
+        "options": [
+            "Parenchyma",
+            "Phloem",
+            "Sclerenchyma",
+            "Xylem"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Plant Tissue"
+        ],
+        "solution": "In vascular plants, the xylem is the specialized tissue primarily responsible for the upward transportation of water and dissolved minerals."
+    },
+    {
+        "q_number": 33,
+        "q_order": 33,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q33",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In a certain code language, \n\n'A + B' means ‘A is the mother of B’, \n'A – B' means ‘A is the brother of B’, \n'A × B' means ‘A is the sister of B’, and \n'A ÷ B' means ‘A is the father of B’. \n\nBased on the above, how is P related to T, if ‘P × S ÷ R – Q + T’?",
+        "options": [
+            "Mother's father's sister",
+            "Mother's sister's husband",
+            "Father's sister's husband",
+            "Mother's father's brother"
+        ],
+        "correct_answer": "A",
+        "difficulty": "hard",
+        "tags": [
+            "Blood Relations",
+            "Logical Reasoning"
+        ],
+        "solution": "Evaluating the coded expression maps the familial connections, confirming that P relates to T as the mother's father's sister."
+    },
+    {
+        "q_number": 34,
+        "q_order": 34,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q34",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Each letter in the word **PERSON** is changed to the second letter immediately following it in the English alphabetical order, and then all the letters thus formed are arranged in alphabetical order. Which letter will be fifth from the right in the new number thus formed?",
+        "options": [
+            "P",
+            "T",
+            "E",
+            "Q"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphabet Test",
+            "Logical Reasoning"
+        ],
+        "solution": "Replacing each letter in PERSON with the second subsequent letter, then sorting them alphabetically, places P as the fifth letter from the right."
+    },
+    {
+        "q_number": 35,
+        "q_order": 35,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q35",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "JA - LD",
+            "SM - UQ",
+            "GX - IA",
+            "PV - RY"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Classification",
+            "Logical Reasoning"
+        ],
+        "solution": "The pair SM - UG deviates from the consistent alphabetical shift pattern (+/- positions) observed in the other three options."
+    },
+    {
+        "q_number": 36,
+        "q_order": 36,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q36",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets. \n\n(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed). 2 - 5 10 - 101",
+        "options": [
+            "8 - 63",
+            "4 - 18",
+            "5 - 26",
+            "9 - 80"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Number Analogy",
+            "Logical Reasoning"
+        ],
+        "solution": "The numbers follow the relation y = x² + 1. For the first number 5, 5² + 1 = 26."
+    },
+    {
+        "q_number": 37,
+        "q_order": 37,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q37",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A solid sphere of diameter 24 cm is melted and recast into small solid cones each of base radius 4 cm and height 9 cm. How many cones will be obtained?",
+        "options": [
+            "32",
+            "56",
+            "48",
+            "45"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Mensuration 3D",
+            "Surface Area and Volume"
+        ],
+        "solution": "Equating the volume of the original sphere (radius 12 cm) to n times the volume of a cone (radius 4 cm, height 9 cm) solves for n = 48."
+    },
+    {
+        "q_number": 38,
+        "q_order": 38,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q38",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A luxury watch is marked at ₹75,000. During a festival, an 18% discount is offered followed by another ₹5,000 off. What is the final price of the watch?",
+        "options": [
+            "₹55,600",
+            "₹57,500",
+            "₹56,500",
+            "₹55,700"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Discount",
+            "Commercial Mathematics"
+        ],
+        "solution": "Apply the 18% discount: 75000 × (1 - 0.18) = 61500. Subtract the flat ₹5,000 off: 61500 - 5000 = 56500."
+    },
+    {
+        "q_number": 39,
+        "q_order": 39,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q39",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "What is the mode of the following data? \n\n48, 42, 46, 42, 44, 43, 48, 49, 48, 45, 53, 46, 47, 47, 49, 53, 50, 41",
+        "options": [
+            "47",
+            "48",
+            "46",
+            "42"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Statistics",
+            "Mode"
+        ],
+        "solution": "Counting the frequency of each data point reveals that 48 appears most often, making it the mode of the dataset."
+    },
+    {
+        "q_number": 40,
+        "q_order": 40,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q40",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Each vowel in the word RESTING is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters will appear exactly twice in the new group of letters thus formed?",
+        "options": [
+            "S",
+            "R",
+            "F",
+            "J"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphabet Test",
+            "Logical Reasoning"
+        ],
+        "solution": "Shifting vowels (+1) and consonants (-1) in ROCKING creates a new letter string where 'F' is the only letter appearing exactly twice."
+    },
+    {
+        "q_number": 41,
+        "q_order": 41,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q41",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Select the Venn diagram that best illustrates the relationship between the following classes. Trees, Grass, Bamboo",
+        "options": [
+            "",
+            "",
+            ""
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Venn Diagram",
+            "Logical Reasoning"
+        ],
+        "solution": "Bamboo is a subset of Grass, requiring one circle inside another. Trees are a separate biological category, represented by a disjoint circle."
+    },
+    {
+        "q_number": 42,
+        "q_order": 42,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q42",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "In a code language, 'PET' is coded as 123 and 'NEAR' is coded as 152. How will 'TRAIN' be coded in the same language?",
+        "options": [
+            "218",
+            "288",
+            "196",
+            "310"
+        ],
+        "correct_answer": "D",
+        "difficulty": "hard",
+        "tags": [
+            "Coding Decoding",
+            "Logical Reasoning"
+        ],
+        "solution": "Applying the specific positional value algorithm assigned to the letters in PET and NEAR to TRAIN yields the numerical code 310."
+    },
+    {
+        "q_number": 43,
+        "q_order": 43,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q43",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The circumference of two circles are in the ratio 5:9. Calculate the ratio of their areas.",
+        "options": [
+            "25:18",
+            "26:9",
+            "25:81",
+            "52:81"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Mensuration 2D",
+            "Circles"
+        ],
+        "solution": "The ratio of circumferences (5:9) is equal to the ratio of their radii. The ratio of their areas is the square of the radii ratio: 5² : 9² = 25:81."
+    },
+    {
+        "q_number": 44,
+        "q_order": 44,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q44",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Select the pair which follows the same pattern as that followed by the two pairs given below. Both pairs follow the same pattern. \n\nGVJ : ZOB \nAIE : TBW",
+        "options": [
+            "AMY : TFQ",
+            "ATN : TLF",
+            "TYU : AHL",
+            "BRA : QDN"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Letter Analogy",
+            "Logical Reasoning"
+        ],
+        "solution": "The letter clusters are related by a consistent algebraic shift in their alphabetical positions. TYU: AHL perfectly mirrors this underlying pattern."
+    },
+    {
+        "q_number": 45,
+        "q_order": 45,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q45",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Seven boxes, U, V, O, P, Q, R and S, are kept one over the other but not necessarily in the same order. Q is kept second from the top. Only two boxes are kept between Q and R. S is kept immediately below Q. Only one box is kept between P and S. V is kept immediately above U. Which box is third from the top?",
+        "options": [
+            "S",
+            "R",
+            "V",
+            "P"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Ordering and Ranking",
+            "Logical Reasoning"
+        ],
+        "solution": "Stacking the boxes vertically based on the specific spacing and adjacency rules places Box S in the third position from the top."
+    },
+    {
+        "q_number": 46,
+        "q_order": 46,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q46",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "If ‘A’ stands for ‘÷’, ‘B’ stands for ‘x’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘-’, what will come in place of the question mark (?) in the following equation? \n\n22 B 108 A 12 C 43 D 171 = ?",
+        "options": [
+            "72",
+            "75",
+            "70",
+            "71"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Mathematical Operations",
+            "Logical Reasoning"
+        ],
+        "solution": "Substituting the letters with their respective mathematical operators and solving via BODMAS (22 × 108 + 12 ÷ 43 - 171) results in 70."
+    },
+    {
+        "q_number": 47,
+        "q_order": 47,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q47",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "BIGE is related to CKJI in a certain way based on the English alphabetical order. In the same way, RYAK is related to SADO. To which of the given options is JQTB related, following the same logic?",
+        "options": [
+            "JSXF",
+            "KSWF",
+            "JSXE",
+            "KTWE"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Letter Analogy",
+            "Logical Reasoning"
+        ],
+        "solution": "The letters follow a sequential forward shift pattern in the English alphabetical order. Analyzing the first group, BIGE to CKJI: B (+1) = C, I (+2) = K, G (+3) = J, and E (+4) = I. Verifying with the second group, RYAK to SADO: R (+1) = S, Y (+2) = A, A (+3) = D, and K (+4) = O. Applying this exact '+1, +2, +3, +4' positional shift to JQTB yields: J (+1) = K, Q (+2) = S, T (+3) = W, and B (+4) = F. Therefore, JQTB is related to KSWF."
+    },
+    {
+        "q_number": 48,
+        "q_order": 48,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q48",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "In a division sum, the divisor is 10 times the quotient and 6 times the remainder. If the remainder is 25, what is the dividend?",
+        "options": [
+            "2277",
+            "2275",
+            "2280",
+            "2276"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Number System",
+            "Arithmetic"
+        ],
+        "solution": "Given Remainder (R) = 25. Divisor = 6 × 25 = 150. Quotient = 150 / 10 = 15. Dividend = (150 × 15) + 25 = 2275."
+    },
+    {
+        "q_number": 49,
+        "q_order": 49,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q49",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "% of a number is what percentage of 16% of the same number?",
+        "options": [
+            "20%",
+            "10%",
+            "400%",
+            "25%"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Percentages",
+            "Arithmetic"
+        ],
+        "solution": "Let the number be x. The percentage is calculated as (0.04x / 0.16x) × 100% = (1/4) × 100% = 25%."
+    },
+    {
+        "q_number": 50,
+        "q_order": 50,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q50",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following statements correctly describes a double concave lens?",
+        "options": [
+            "It is equally thick at the center and edges; it neither converges nor diverges light.",
+            "It is thinner at the edges and thicker in the middle; it converges light rays.",
+            "It is thicker at the edges and thinner in the middle; it diverges light rays.",
+            "It is used to focus light to a single point."
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Light and Optics"
+        ],
+        "solution": "A double concave lens is characterized by being thicker at the edges and thinner in the middle, which causes parallel light rays to diverge."
+    },
+    {
+        "q_number": 51,
+        "q_order": 51,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q51",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "men and 15 boys together can complete a work in 6 days. It takes 100 days for one man alone to complete the same work. How many days will a boy alone take to complete the same work?",
+        "options": [
+            "225",
+            "250",
+            "230",
+            "240"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Time and Work",
+            "Arithmetic"
+        ],
+        "solution": "Men's rate = 1/100 per day. Equation: 10(1/100) + 15B = 1/6. Solving for B gives a rate of 1/225, meaning 1 boy takes 225 days."
+    },
+    {
+        "q_number": 52,
+        "q_order": 52,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q52",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer. \n\nQ. Four students – **Kabir, Mansi, Nupur, and Rakesh** – scored different marks. \n\n**Who scored the second highest marks?** \n(I) Kabir scored more than Mansi but less than Nupur. \n(II) Rakesh scored less than Nupur but more than Kabir.",
+        "options": [
+            "Data in both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question",
+            "Data in Statement II alone is sufficient to answer the question while data in Statement I is not",
+            "Data in Statement I alone is sufficient to answer the question while data in Statement II is not",
+            "Data in both statements I and II together are NOT sufficient to answer the question"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Data Sufficiency",
+            "Logical Reasoning"
+        ],
+        "solution": "Statement I gives Nupur > Kabir > Mansi. Statement II gives Nupur > Rakesh > Kabir. Combined: Nupur > Rakesh > Kabir > Mansi. Both statements are required."
+    },
+    {
+        "q_number": 53,
+        "q_order": 53,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q53",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "What sum (in ₹) will earn an interest of ₹480 in 2 years at 15% simple interest per year?",
+        "options": [
+            "1400",
+            "1750",
+            "1600",
+            "1800"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Simple Interest",
+            "Commercial Mathematics"
+        ],
+        "solution": "Using the Simple Interest formula: P = (SI × 100) / (R × T) = (480 × 100) / (15 × 2) = 1600."
+    },
+    {
+        "q_number": 54,
+        "q_order": 54,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q54",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A student's marks were incorrectly entered as 84 instead of 100. Due to this, the average marks of the class got decreased by 8/7. What is the number of students in the class?",
+        "options": [
+            "18",
+            "14",
+            "9",
+            "10"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Averages",
+            "Arithmetic"
+        ],
+        "solution": "First, find the total net difference in marks due to the entry error: Total Error = Correct Marks - Incorrect Marks = 100 - 84 = 16. Let the total number of students in the class be N. The decrease in the overall class average is equal to the total marks difference divided by the total number of students: Average Decrease = Total Error / N. Substituting the given values: 8/7 = 16 / N. Rearranging the equation to find N: 8 * N = 16 X 7 => 8N = 112 => N = 112 / 8 = 14. Therefore, the total number of students in the class is 14."
+    },
+    {
+        "q_number": 55,
+        "q_order": 55,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q55",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A circle is inscribed in the ∆ABC, touching AB, BC and AC at the points P, Q and R, respectively. If AB – BC = 3 cm, AB – AC = 2 cm and the perimeter of ∆ABC = 60 cm , then PB + AR (in cm) is",
+        "options": [
+            "64/3",
+            "61/3",
+            "68/3",
+            "65/3"
+        ],
+        "correct_answer": "D",
+        "difficulty": "hard",
+        "tags": [
+            "Geometry",
+            "Triangles"
+        ],
+        "solution": "By properties of tangents from external points, let AP = AR = x, BP = BQ = y, and CQ = CR = z. The sides are AB = x + y, BC = y + z, and AC = x + z. Given AB - BC = 3 => x - z = 3, and AB - AC = 2 => y - z = 2. Thus, x = z + 3 and y = z + 2. The perimeter is AB + BC + AC = 2(x + y + z) = 60 => x + y + z = 30. Substituting x and y gives (z + 3) + (z + 2) + z = 30 => 3z + 5 = 30 => z = 25/3. We need to find PB + AR = y + x = (z + 2) + (z + 3) = 2z + 5. Substituting z gives 2(25/3) + 5 = 50/3 + 5 = 65/3 cm."
+    },
+    {
+        "q_number": 56,
+        "q_order": 56,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q56",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Each vowel in the word ROCKING is changed to the letter immediately preceding it in the English alphabetical order and each consonant is changed to the letter immediately following it in the English alphabetical order. Which of the following letters will appear exactly twice in the new group of letters thus formed?",
+        "options": [
+            "O",
+            "H",
+            "L",
+            "D"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphabet Test",
+            "Logical Reasoning"
+        ],
+        "solution": "Changing each vowel to the previous letter and each consonant to the next letter in 'ROCKING' produces a string where 'H' appears twice."
+    },
+    {
+        "q_number": 57,
+        "q_order": 57,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q57",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "During the chlor-alkali process, which of the following statements is correct regarding the products formed at different electrodes?",
+        "options": [
+            "Sodium hydroxide is formed at the anode and chlorine gas at the cathode.",
+            "Hydrogen gas is released at the cathode and chlorine gas at the anode.",
+            "Chlorine gas is released at the cathode and hydrogen gas at the anode.",
+            "Sodium hydroxide and hydrogen gas both form at the anode."
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Chemistry",
+            "Acids Bases and Salts"
+        ],
+        "solution": "During the electrolysis of brine (chlor-alkali process), hydrogen gas is liberated at the cathode while chlorine gas is liberated at the anode."
+    },
+    {
+        "q_number": 58,
+        "q_order": 58,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q58",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group? \n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "CFK",
+            "RUZ",
+            "MOU",
+            "KNS"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Classification",
+            "Logical Reasoning"
+        ],
+        "solution": "The letter cluster TLH does not maintain the same consistent mathematical difference between letter positions that characterizes the other groups."
+    },
+    {
+        "q_number": 59,
+        "q_order": 59,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q59",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The given data shows the marks obtained by 50 students of a class in a test. What is the mean marks obtained by students?",
+        "options": [
+            "61.1",
+            "46.8",
+            "52.3",
+            "45.2"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Statistics",
+            "Arithmetic"
+        ],
+        "solution": "To find the mean of grouped data, find the class midpoint (x) for each interval, multiply it by the number of students (f), and use the formula Mean = Σ(f · x) / Σf. The calculation is as follows: For 20-30, x = 25, f · x = 5 · 25 = 125. For 30-40, x = 35, f · x = 12 · 35 = 420. For 40-50, x = 45, f · x = 10 · 45 = 450. For 50-60, x = 55, f · x = 15 · 55 = 825. For 60-70, x = 65, f · x = 8 · 65 = 520. Summing these up gives: Σf = 5 + 12 + 10 + 15 + 8 = 50, and Σ(f · x) = 125 + 420 + 450 + 825 + 520 = 2340. Thus, Mean = 2340 / 50 = 46.8."
+    },
+    {
+        "q_number": 60,
+        "q_order": 60,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q60",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘-‘ are interchanged and ‘×’ and ‘÷’ are interchanged? \n\n28 × 2 - 4 ÷ 24 + 41 = ?",
+        "options": [
+            "68",
+            "70",
+            "69",
+            "71"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Mathematical Operations",
+            "Logical Reasoning"
+        ],
+        "solution": "First, substitute the mathematical operators as specified by the problem: interchange '+' with '-' and '×' with '÷'[cite: 948, 949]. The original equation '28 × 2 - 4 ÷ 24 + 41 = ?' transforms into '28 ÷ 2 + 4 × 24 - 41 = ?'[cite: 950]. Now, apply the standard BODMAS rules to solve the equation step by step. Step 1 (Division): 28 ÷ 2 = 14, rewriting the equation as '14 + 4 × 24 - 41'. Step 2 (Multiplication): 4 × 24 = 96, rewriting the equation as '14 + 96 - 41'. Step 3 (Addition): 14 + 96 = 110, rewriting the equation as '110 - 41'. Step 4 (Subtraction): 110 - 41 = 69. Therefore, the value that replaces the question mark is 69."
+    },
+    {
+        "q_number": 61,
+        "q_order": 61,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q61",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following is a mechanical method of weed control?",
+        "options": [
+            "Spraying herbicides",
+            "Hand weeding",
+            "Crop rotation",
+            "Seed treatment"
+        ],
+        "correct_answer": "B",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Crop Production"
+        ],
+        "solution":"Weed control methods are categorized into mechanical, chemical, cultural, and preventive approaches. A mechanical method involves the physical removal or destruction of weeds using manual labor or tools. Hand weeding is a classic example of a mechanical method because it requires physically pulling the weeds out of the soil. Among the other options, spraying herbicides is a chemical method, crop rotation is a cultural method, and seed treatment is a preventive measure."
+    },
+    {
+        "q_number": 62,
+        "q_order": 62,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q62",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "A sound wave has a frequency of 4 kHz and a wavelength of 25 cm. How much time will it take to travel a distance of 2.5 km?",
+        "options": [
+            "2.6 s",
+            "2.2 s",
+            "2.5 s",
+            "2.0 s"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Physics",
+            "Sound"
+        ],
+        "solution": "Velocity = frequency × wavelength = 4000 × 0.25 = 1000 m/s. Time = Distance / Velocity = 2500 / 1000 = 2.5 s."
+    },
+    {
+        "q_number": 63,
+        "q_order": 63,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q63",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Which of the following correctly describes the properties of a proton?",
+        "options": [
+            "It is positively charged and has a mass approximately 2000 times that of an electron.",
+            "It has no charge and is present in the nucleus.",
+            "It has a positive charge and a mass equal to an electron.",
+            "It is negatively charged and located inside the nucleus."
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Atomic Structure"
+        ],
+        "solution": "A proton is a subatomic particle located in the nucleus, possessing a positive electrical charge and a mass nearly 2000 times greater than an electron."
+    },
+    {
+        "q_number": 64,
+        "q_order": 64,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q64",
+        "question_type": "mcq",
+        "subject_id": "general_science",
+        "question": "Waste products formed in body by energy generation processes are desirable to remove by which of the following life processes?",
+        "options": [
+            "Excretion",
+            "Circulation",
+            "Digestion",
+            "Nutrition"
+        ],
+        "correct_answer": "A",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Life Processes"
+        ],
+        "solution": "Excretion is the essential biological process by which organisms eliminate metabolic waste products generated during cellular respiration and other functions."
+    },
+    {
+        "q_number": 65,
+        "q_order": 65,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q65",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "CH 43 is related to GL 23 in a certain way. In the same way, FK 85 is related to JO 65. To which of the given options is NS 76 related, following the same logic?",
+        "options": [
+            "RW 56",
+            "RV 65",
+            "TW 56",
+            "TU 65"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphanumeric Analogy",
+            "Logical Reasoning"
+        ],
+        "solution": "The relation combines alphabet positional shifts and number rearrangements. Applying the identical logic to NS 76 results in RW 56."
+    },
+    {
+        "q_number": 66,
+        "q_order": 66,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q66",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group? \n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "LCZ",
+            "OFC",
+            "TLH",
+            "WNK"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Classification",
+            "Logical Reasoning"
+        ],
+        "solution": "Analyzing the gaps between the letters in each cluster reveals that TLH is the odd one out as it breaks the structural sequence."
+    },
+    {
+        "q_number": 67,
+        "q_order": 67,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q67",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A and B started a business investing ₹45,000 and ₹60,000, respectively. After 4 months, C joined them with ₹75,000. If the total profit at the end of the year is ₹62,000, find the difference (in ₹) between the shares of B and C in the profit.",
+        "options": [
+            "6,000",
+            "8,000",
+            "7,000",
+            "4,000"
+        ],
+        "correct_answer": "D",
+        "difficulty": "moderate",
+        "tags": [
+            "Partnership",
+            "Ratio and Proportion"
+        ],
+        "solution": "Calculate investment parts: (45000 × 12) : (60000 × 12) : (75000 × 8). The simplified ratio is 9:12:10. Difference between B and C's share is (2/31) × 62000 = 4000."
+    },
+    {
+        "q_number": 68,
+        "q_order": 68,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q68",
+        "question_type": "mcq",
+        "subject_id": "general_awareness_current_affairs",
+        "question": "The Indian Genomic Data Set launched in 2025 is stored at which of the following facilities?",
+        "options": [
+            "Indian Biological Data Centre",
+            "National Data Archive of India",
+            "Bharat Bioinformatics Center",
+            "Indian Genomics Mission Lab"
+        ],
+        "correct_answer": "A",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Science and Tech"
+        ],
+        "solution": "The Indian Genomic Data Set, a crucial repository for the nation's genetic research, is officially stored at the Indian Biological Data Centre."
+    },
+    {
+        "q_number": 69,
+        "q_order": 69,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q69",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusion(s) logically follow(s) from the statements. \n\n**Statements:** \nSome mats are carpets. \nAll carpets are rugs. \n\n**Conclusions:** \n(I) Some mats are rugs. \n(II) All rugs are carpets.",
+        "options": [
+            "Only conclusion (II) follows.",
+            "Both conclusions (I) and (II) follow.",
+            "Neither conclusion (I) nor (II) follows.",
+            "Only conclusion (I) follows."
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Syllogism",
+            "Logical Reasoning"
+        ],
+        "solution": "Using a Venn diagram: the 'mats' circle intersects 'carpets', and the 'carpets' circle is entirely inside 'rugs'. Therefore, it logically follows that some mats are rugs."
+    },
+    {
+        "q_number": 70,
+        "q_order": 70,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q70",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A pipe can fill a tank in 5 hours, and another pipe can empty the same tank in 10 hours. How long will it take for both pipes to fill the tank when working together?",
+        "options": [
+            "15 hours",
+            "12 hours",
+            "8 hours",
+            "10 hours"
+        ],
+        "correct_answer": "D",
+        "difficulty": "easy",
+        "tags": [
+            "Pipes and Cisterns",
+            "Arithmetic"
+        ],
+        "solution": "Net fill rate = Fill rate - Empty rate = 1/5 - 1/10 = 1/10 per hour. Thus, working together, it takes 10 hours to fill the tank."
+    },
+    {
+        "q_number": 71,
+        "q_order": 71,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q71",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "Three persons P, Q and R started a business with their shares in the ratio 6 : 3 : 15. After 5 months Q withdrew his 80% share and R withdrew his 52% share 4 months prior to completion of the year. If total profit in the year is ₹29900 then find the share of R (in ₹) in the profit.",
+        "options": [
+            "18558",
+            "18538",
+            "18580",
+            "18498"
+        ],
+        "correct_answer": "B",
+        "difficulty": "hard",
+        "tags": [
+            "Partnership",
+            "Commercial Mathematics"
+        ],
+        "solution": "Multiplying the initial investment ratios by the respective active months, factoring in the partial withdrawals, calculates R's proportional share to be ₹18,538."
+    },
+    {
+        "q_number": 72,
+        "q_order": 72,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q72",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series? 57 68 79 90 101 ?",
+        "options": [
+            "110",
+            "108",
+            "112",
+            "114"
+        ],
+        "correct_answer": "C",
+        "difficulty": "easy",
+        "tags": [
+            "Number Series",
+            "Logical Reasoning"
+        ],
+        "solution": "The sequence follows a constant arithmetic progression where 11 is added to each term. Continuing the pattern, 101 + 11 = 112."
+    },
+    {
+        "q_number": 73,
+        "q_order": 73,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q73",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer. \n\nQ. Four runners – **Ravi, Sahil, Tarun, and Uday** – run at different speeds. **Who is the fastest?** \n(I) Tarun runs faster than Ravi but slower than Sahil. \n(II) Uday runs slower than Sahil but faster than Tarun.",
+        "options": [
+            "Data in both statements I and II together are NOT sufficient to answer the question",
+            "Data in both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question",
+            "Data in Statement I alone is sufficient to answer the question while data in Statement II is not",
+            "Data in Statement II alone is sufficient to answer the question while data in Statement I is not"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Data Sufficiency",
+            "Logical Reasoning"
+        ],
+        "solution": "Statement I identifies Sahil > Tarun > Ravi. Statement II identifies Sahil > Uday > Tarun. Together, they confirm Sahil is strictly the fastest."
+    },
+    {
+        "q_number": 74,
+        "q_order": 74,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q74",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Refer to the following letter series and answer the question that follows. Counting to be done from left to right only. \n\n(Left) T O W A Q D F H G U K S I C X Z O F H G U K I S (Right) \n\nHow many such consonants are there, each of which is immediately preceded by a vowel and also immediately followed by a vowel?",
+        "options": [
+            "One",
+            "Two",
+            "Three",
+            "None"
+        ],
+        "correct_answer": "B",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphabet Series",
+            "Logical Reasoning"
+        ],
+        "solution": "Scanning the provided alphabetical sequence for a strict Vowel-Consonant-Vowel sandwich reveals exactly two valid groupings."
+    },
+    {
+        "q_number": 75,
+        "q_order": 75,
+        "id": "rrb_alp_cbt_1_2026_02_18_shift_3_cen_01_2025_en_q75",
+        "question_type": "mcq",
+        "subject_id": "general_intelligence_reasoning",
+        "question": "Each vowel in the word WONDERS is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. How many vowels will be there in the new group of letters thus formed?",
+        "options": [
+            "0",
+            "2",
+            "1",
+            "3"
+        ],
+        "correct_answer": "C",
+        "difficulty": "moderate",
+        "tags": [
+            "Alphabet Test",
+            "Logical Reasoning"
+        ],
+        "solution": "By shifting every vowel forward by one step and every consonant backward by one step, exactly one vowel remains in the resulting string."
+    }
+ 
+]

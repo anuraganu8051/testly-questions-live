@@ -1,0 +1,1050 @@
+[
+    {
+        "q_number": 1,
+        "q_order": 1,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q1",
+        "question_type": "mcq",
+        "correct_answer": "B",
+        "question": "Refer to the following letter, symbol series and answer the question that follows. Counting to be done from left to right only. \n\n(Left) # P & T £ @ G $ G V M & X M @ # & L L @ K Y (Right) \n\nHow many such letter are there, each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ]
+    },
+    {
+        "q_number": 2,
+        "q_order": 2,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q2",
+        "question_type": "mcq",
+        "correct_answer": "D",
+        "question": "If $a^2 + b^2 + c^2 + 189 = 6(a + 4b + 2c)$, then $\\sqrt{ab + bc + ca}$ is equal to:",
+        "options": [
+            "$2\\sqrt{11}$",
+    "$2\\sqrt{14}$",
+    "$3\\sqrt{11}$",
+    "$3\\sqrt{14}$"
+        ]
+    },
+    {
+        "q_number": 3,
+        "q_order": 3,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q3",
+        "question_type": "mcq",
+        "correct_answer": "D",
+        "question": "What should come in place of the question mark (?) in the given series? \n\n25 29 34 40 47 55 ?",
+        "options": [
+            "68",
+            "62",
+            "66",
+            "64"
+        ]
+    },
+    {
+        "q_number": 4,
+        "q_order": 4,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q4",
+        "question_type": "mcq",
+        "correct_answer": "B",
+        "question": "Each letter in the word BANNER is changed to the letter immediately preceding it in the English alphabetical order, and then all the letters thus formed are arranged in reverse alphabetical order. Which letter will be third letter from the right in the new number thus formed?",
+        "options": [
+            "C",
+            "M",
+            "B",
+            "L"
+        ]
+    },
+    {
+        "q_number": 5,
+        "q_order": 5,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q5",
+        "question_type": "mcq",
+        "correct_answer": "D",
+        "question": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. \n\n(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) \n\n(8,168,7) \n(9,243,9)",
+        "options": [
+            "(16,324,8)",
+            "(15,330,8)",
+            "(13,325,9)",
+            "(12,252,7)"
+        ]
+    },
+    {
+        "q_number": 6,
+        "q_order": 6,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q6",
+        "question_type": "mcq",
+        "correct_answer": "D",
+        "question": "In 2025, which Indian state unveiled plans to establish the country’s first Quantum Computing Village?",
+        "options": [
+            "Tamil Nadu",
+            "Haryana",
+            "Kerala",
+            "Andhra Pradesh"
+        ]
+    },
+    {
+        "q_number": 7,
+        "q_order": 7,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q7",
+        "question_type": "mcq",
+        "correct_answer": "B",
+        "question": "In a certain code language, ‘book is published ’ is coded as ‘cw ku qr’ and ‘book was interesting’ is coded as ‘ot qr zx’. How is ‘book’ coded in the given language?",
+        "options": [
+            "ot",
+            "qr",
+            "ku",
+            "cw"
+        ]
+    },
+    {
+        "q_number": 8,
+        "q_order": 8,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q8",
+        "question_type": "mcq",
+        "correct_answer": "C",
+        "question": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘-‘ are interchanged and ‘×’ and ‘÷’ are interchanged? \n\n5 × 39 ÷ 39 + 39 - 5 = ?",
+        "options": [
+            "-27",
+            "-31",
+            "-29",
+            "-30"
+        ]
+    },
+    {
+        "q_number": 9,
+        "q_order": 9,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q9",
+        "question_type": "mcq",
+        "correct_answer": "B",
+        "question": "A shopkeeper sells an item for ₹430.5 after giving two successive discounts of 70% and 75% on its marked price. Had he not given any discount, he would have earned a profit of 40%. What is the cost price (in ₹) of the item?",
+        "options": [
+            "4,121",
+            "4,100",
+            "4,081",
+            "4,145"
+        ]
+    },
+    {
+        "q_number": 10,
+        "q_order": 10,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q10",
+        "question_type": "mcq",
+        "correct_answer": "B",
+        "question": "Five students, P, Q, R, S, and T, have different heights. P is taller than Q but shorter than R. S is not the shortest. Only one student is shorter than T. Who among them is the shortest?",
+        "options": [
+            "R",
+            "Q",
+            "P",
+            "S"
+        ]
+    },
+    {
+        "q_number": 11,
+        "q_order": 11,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q11",
+        "question_type": "mcq",
+        "correct_answer": "B",
+        "question": "A solid metal sphere is melted and smaller spheres of equal radii are formed. 5% of the volume of the sphere is lost during the process. The smaller sphere has a radius that is one-tenth of the large sphere. If 14 liters of paint was needed to paint the larger sphere, how many liters is needed to paint all the smaller spheres?",
+        "options": [
+            "102 liters",
+            "133 liters",
+            "154 liters",
+            "44 liters"
+        ]
+    },
+    {
+        "q_number": 12,
+        "q_order": 12,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q12",
+        "question_type": "mcq",
+        "correct_answer": "B",
+        "question": "In a code language, 'SAND' is coded as WDRG and 'BIRD' is coded as FLVG. How will 'FOUR' be coded in the same language?",
+        "options": [
+            "JSXV",
+            "JRYU",
+            "ISXV",
+            "IRYW"
+        ]
+    },
+    {
+        "q_number": 13,
+        "q_order": 13,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q13",
+        "question_type": "mcq",
+        "correct_answer": "D",
+        "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. \n\n**Statements:** \nNo rugs are lamps. \nNo doors are rugs. \n\n**Conclusions:** \n(I) No doors are lamps. \n(II) Some lamps are doors.",
+        "options": [
+            "Only conclusion (II) follows.",
+            "Only conclusion (I) follows.",
+            "Both conclusions (I) and (II) follow.",
+            "Neither conclusion (I) nor (II) follows."
+        ]
+    },
+    {
+        "q_number": 14,
+        "q_order": 14,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q14",
+        "question_type": "mcq",
+        "correct_answer": "C",
+        "question": "Which of the following processes is responsible for the transportation of soluble products formed by photosynthesis in different parts of plant?",
+        "options": [
+            "Termination",
+            "Transpiration",
+            "Translocation",
+            "Assimilation"
+        ]
+    },
+    {
+        "q_number": 15,
+        "q_order": 15,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q15",
+        "question_type": "mcq",
+        "correct_answer": "C",
+        "question": "If $m:f = 16:3$, then what is the value of $\\frac{3m-16f}{3m+16f}$?",
+        "options": [
+            "$\\frac{253}{249}$",
+    "$\\frac{233}{249}$",
+    "$0$",
+    "$\\frac{253}{247}$"
+        ]
+    },
+    {
+        "q_number": 16,
+        "q_order": 16,
+        "id": " rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q16",
+        "question_type": "mcq",
+        "correct_answer": "A",
+        "question": "Seven boxes, M, N, O, P, Q, R and S, are kept one over the other but not necessarily in the same order. P is kept third from the bottom. Only one box is kept between P and M but M is not kept in the lowermost position. Only three boxes are kept between M and R. O is kept immediately below Q. Only one box is kept between O and N. Which box is second from the top?",
+        "options": ["O","N","Q","R"]
+    },
+   
+    {
+        "q_number": 17,
+        "q_order": 17,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q17",
+         "question_type": "mcq",
+"correct_answer": "D",
+        "question": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group? \n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "OID",
+            "GAV",
+            "JDY",
+            "CVR"
+        ]
+    },
+    {
+        "q_number": 18,
+        "q_order": 18,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q18",
+         "question_type": "mcq",
+"correct_answer": "C",
+        "question": "The cost of 7 kg of sugar of quality A is ₹245, and the cost of 5 kg of sugar of quality B is ₹300. In what ratio should quality A sugar and quality B sugar be mixed so that the cost of 1 kg of the mixture is ₹50?",
+        "options": [
+            "4 : 3",
+            "3 : 2",
+            "2 : 3",
+            "3 : 4"
+        ]
+    },
+    {
+        "q_number": 19,
+        "q_order": 19,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q19",
+         "question_type": "mcq",
+"correct_answer": "B",
+        "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer. \n\nQ. Four people – **Amit, Bhavesh, Chandan, and Dhiraj** – are of different ages. \n\n**Who is the oldest?** \n(I) Bhavesh is older than Amit but younger than Dhiraj. \n(II) Chandan is younger than Dhiraj but older than Amit",
+        "options": [ "Data in Statement II alone is sufficient to answer the question while data in Statement I is not",
+            "Data in both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question",
+            "Data in Statement I alone is sufficient to answer the question while data in Statement II is not",
+            "Data in both statements I and II together are NOT sufficient to answer the question"]
+    },
+   
+    {
+        "q_number": 20,
+        "q_order": 20,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q20",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "Bharat, Jyoti, and Vishal invest ₹70,000, ₹32,000, and ₹46,000, respectively, to start a business. At the end of the year, the total profit earned is ₹52,540. 60% of the total profit earned is given to charity and the rest is divided among them in the ratio of their profit. What will be the share of Vishal (in ₹)?",
+        "options": [
+            "6,520",
+            "6,532",
+            "6,453",
+            "6,380"
+        ]
+    },
+    {
+        "q_number": 21,
+        "q_order": 21,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q21",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "During a sale 50% of the goods are sold at 40% profit, 30% of the remaining goods are sold at 46% profit and the still remaining goods are sold at a loss of 24%. If there is an overall profit of x%, then what is the value of x?",
+        "options": [
+            "18.5",
+            "20",
+            "19",
+            "17.5"
+        ]
+    },
+    {
+        "q_number": 22,
+        "q_order": 22,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q22",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "The price of an article was ₹1600, It increased by 10% in the first year and by 20% in the second year. What is the price (in ₹) of the article after two years?",
+        "options": [
+            "1840",
+            "2144",
+            "2112",
+            "2000"
+        ]
+    },
+    {
+        "q_number": 23,
+        "q_order": 23,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q23",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "A, B, D, U, P and K live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it is numbered 2 and so on till the topmost floor is numbered 6. U lives on an odd-numbered floor but not on the lowermost floor. Only one person lives between U and P. D does not live on the lowermost floor. K lives immediately above D. B lives immediately above U. A lives immediately below U. Who lives on Floor 2?",
+        "options": [
+            "A",
+            "P",
+            "B",
+            "U"
+        ]
+    },
+    {
+        "q_number": 24,
+        "q_order": 24,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q24",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "Each vowel in the word JOURNAL is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. How many vowels are there in the new group of letters thus formed?",
+        "options": [
+            "3",
+            "2",
+            "0",
+            "1"
+        ]
+    },
+    {
+        "q_number": 25,
+        "q_order": 25,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q25",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "For an echo to be heard clearly, the reflecting surface should be at least how far from the listener? (Take speed of sound ≈ 340 m/s)",
+        "options": [
+            "100 m",
+            "17 m",
+            "50 m",
+            "34 m"
+        ]
+    },
+    {
+        "q_number": 26,
+        "q_order": 26,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q26",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "The cilia in the upper respiratory tract primarily help in:",
+        "options": [
+            "Pumping blood to lungs",
+            "Absorbing oxygen",
+            "Gas exchange",
+            "Removing harmful particles from inhaled air"
+        ]
+    },
+    {
+        "q_number": 27,
+        "q_order": 27,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q27",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "It is given that △ABC ∼ △EDF such that AB = 5 cm, AC = 7.5 cm, DF = 15 cm and ED = 12.5 cm. The sum of the remaining sides of the triangles is:",
+        "options": [
+            "24.75 cm",
+            "22.25 cm",
+            "20.25 cm",
+            "23.25 cm"
+        ]
+    },
+    {
+        "q_number": 28,
+        "q_order": 28,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q28",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "Seven people, A, B, C, D, E, F and G, are sitting in a row, facing north. No one sits to the right of E. Only three people sit between E and D. Only two people sit between D and A. F sits third to the left of B. G sits to the immediate right of B. How many people sit between B and E?",
+        "options": [
+            "2",
+            "4",
+            "3",
+            "1"
+        ]
+    },
+    {
+        "q_number": 29,
+        "q_order": 29,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q29",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "Each letter in the word SHOCKED is changed to the letter immediately preceding it in the English alphabetical order and then all the letters thus obtained are arranged in the English alphabetical order. Which of the following letters will be second from the right in the new group of letters thus formed?",
+        "options": [
+            "G",
+            "D",
+            "J",
+            "N"
+        ]
+    },
+    {
+        "q_number": 30,
+        "q_order": 30,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q30",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "Why do we feel cool after applying water on our skin in summer?",
+        "options": [
+            "Evaporation of water absorbs heat from the skin surface",
+            "Water increases body temperature by absorbing sunlight",
+            "Condensation of water releases energy on the skin surface",
+            "Water reduces sweat formation and retains body heat"
+        ]
+    },
+    {
+        "q_number": 31,
+        "q_order": 31,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q31",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "Three pipes of diameters 2 cm, 3 cm and 4 cm are running together to fill a cistern. The smallest pipe alone can fill the cistern in 232 minutes. The amount of water flowing in each pipe is proportional to the square of its diameter. The time (in minutes) taken by all pipes running together to completely fill the cistern is:",
+        "options": [
+            "40",
+            "42",
+            "36",
+            "32"
+        ]
+    },
+    {
+        "q_number": 32,
+        "q_order": 32,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q32",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "In a division sum, the divisor is 2 times the quotient and 4 times the remainder. If the remainder is 22, what is the dividend?",
+        "options": [
+            "3889",
+            "3892",
+            "3894",
+            "3899"
+        ]
+    },
+    {
+        "q_number": 33,
+        "q_order": 33,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q33",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "PL 2 is related to LO 15 in a certain way. In the same way, NJ 5 is related to JM 18. To which of the given options is NP 3 related, following the same logic?",
+        "options": [
+            "IT 14",
+            "IS 16",
+            "JS 16",
+            "JT 14"
+        ]
+    },
+    {
+        "q_number": 34,
+        "q_order": 34,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q34",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "Paritosh starts from Point A and drives 22 km towards South. He then takes a right turn, drives 12 km, turns right and drives 26 km. He then takes a right turn and drives 23 km. He takes a final right turn, drives 4 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only, unless specified.)",
+        "options": [
+            "11 km to the east",
+            "10 km to the east",
+            "11 km to the west",
+            "10 km to the west"
+        ]
+    },
+    {
+        "q_number": 35,
+        "q_order": 35,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q35",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "Oaths and affirmations for various constitutional posts are provided in which Schedule of the Indian Constitution?",
+        "options": [
+            "Eleventh Schedule",
+            "Third Schedule",
+            "Ninth Schedule",
+            "First Schedule"
+        ]
+    },
+    {
+        "q_number": 36,
+        "q_order": 36,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q36",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "Each of Gauri, Hina, Isha, Jack, Kunti, Lali and Mahima has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. Gauri has an exam on Monday. Only three persons have exams between Gauri and Kunti. Hina has exam immediately after Jack and Hina has exam immediately before Isha. Lali does not have an exam on the last day. On which day does Lali have the exam?",
+        "options": [
+            "Saturday",
+            "Sunday",
+            "Wednesday",
+            "Tuesday"
+        ]
+    },
+    {
+        "q_number": 37,
+        "q_order": 37,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q37",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "If the energy of an electron in the second orbit of hydrogen is −3.4 eV, what is the energy in the fourth orbit?",
+        "options": [
+            "−6.8 eV",
+            "−1.7 eV",
+            "−0.85 eV",
+            "−13.6 eV"
+        ]
+    },
+    {
+        "q_number": 38,
+        "q_order": 38,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q38",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "NQMI is related to TWSO in a certain way based on the English alphabetical order. In the same way, DHKF is related to JNQL. To which of the following is LOPS related, following the same logic?",
+        "options": [
+            "RVUY",
+            "QUUX",
+            "QVVX",
+            "RUVY"
+        ]
+    },
+    {
+        "q_number": 39,
+        "q_order": 39,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q39",
+        "question_type": "mcq",
+ "correct_answer": "",
+        "question": "In the given figure, find the value of x.",
+        "options": [
+          "145°",
+  "209°",
+  "151°",
+  "105°"
+        ]
+    },
+    {
+        "q_number": 40,
+        "q_order": 40,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q40",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "Atul distributed ₹24700 between his two grandsons 12-year-old Baban and 13-year-old Rakesh such that they get equal money when they turn 23 years old. Till then the money is in a bank getting compound interest at 8% per annum, compounded annually. How much (in ₹) Atul deposited in the name of Rakesh?",
+        "options": [
+            "11875",
+            "11625",
+            "13175",
+            "12825"
+        ]
+    },
+    {
+        "q_number": 41,
+        "q_order": 41,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q41",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "What should come in place of ? in the given series? \n\n91 97 106 118 133 ?",
+        "options": [
+            "150",
+            "153",
+            "152",
+            "151"
+        ]
+    },
+    {
+        "q_number": 42,
+        "q_order": 42,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q42",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "A cistern can be filled by a tap in 5 hours and emptied by an outlet pipe in 9 hours. How long will it take to fill the cistern if both the tap and the pipe are opened together?",
+        "options": [
+            "12 hours 15 minutes",
+            "12 hours 25 minutes",
+            "11 hours 25 minutes",
+            "11 hours 15 minutes"
+        ]
+    },
+    {
+        "q_number": 43,
+        "q_order": 43,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q43",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "The distance between the pole and the principal focus of a spherical mirror is called:",
+        "options": [
+            "Radius of curvature",
+            "Focal length",
+            "Magnification",
+            "Aperture"
+        ]
+    },
+    {
+        "q_number": 44,
+        "q_order": 44,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q44",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? \n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "JI-LK",
+            "BA-DC",
+            "XW-ZY",
+            "GH-PQ"
+        ]
+    },
+    {
+        "q_number": 45,
+        "q_order": 45,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q45",
+        "question_type": "mcq",
+ "correct_answer": "",
+        "question": "Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s). \n\n**Statements:** \nSome buttons are mangoes. \nSome pigs are mangoes. \n\n**Conclusions:** \n(I) Some buttons are pigs. \n(II) All mangoes are buttons.",
+        "options": [
+            "Both conclusions (I) and (II) follow.",
+            "Only conclusion (I) follows.",
+            "Only conclusion (II) follows.",
+            "Neither conclusion (I) nor (II) follows."
+        ]
+    },
+    {
+        "q_number": 46,
+        "q_order": 46,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q46",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "A car travels 120 km at 60 km/h, then 200 km at 80 km/h, but during the second segment, it experiences a total stoppage time of 20 minutes due to traffic. After that, it covers the final 150 km at 100 km/h. What is the average speed (in km/h, rounded off to one decimal place) of the car for the entire journey including stoppage times?",
+        "options": [
+            "75.3",
+            "72.4",
+            "74.2",
+            "73.5"
+        ]
+    },
+    {
+        "q_number": 47,
+        "q_order": 47,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q47",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.\n\nQ. Four bags – **Atlas, Bolt, Cargo, and Drift** – have different weights. **Which bag is heavier: Bolt or Cargo?** \n(I) Atlas is heavier than Bolt but lighter than Drift. \n(II) Cargo is lighter than Drift but heavier than Atlas.",
+        "options": ["Data in Statement II alone is sufficient to answer the question while data in Statement I is not",
+            "Data in both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question",
+            "Data in both statements I and II together are NOT sufficient to answer the question",
+            "Data in Statement I alone is sufficient to answer the question while data in Statement II is not"
+        ]
+    },
+    
+    {
+        "q_number": 48,
+        "q_order": 48,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q48",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "Each of A, B, C, D, E, F and G play a game on a different day of a week starting from Monday and ending on Sunday of the same week. B plays the game on Wednesday. Only three persons play between B and F. Only one person plays between C and F. A plays immediately before D. G does not play immediately after B. On which day does A play the game?",
+        "options": [
+            "Friday",
+            "Sunday",
+            "Monday",
+            "Tuesday"
+        ]
+    },
+    {
+        "q_number": 49,
+        "q_order": 49,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q49",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "What should come in place of the question mark (?) in the given series based on the English alphabetical order? \n\nMCZ RHE WMJ BRO ?",
+        "options": [
+            "GWT",
+            "GER",
+            "GTW",
+            "GRD"
+        ]
+    },
+    {
+        "q_number": 50,
+        "q_order": 50,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q50",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "Refer to the following letter, symbol series and answer the question that follows. Counting to be done from left to right only. \n\n(Left) K Ω T & R $ S @ B * L % N # P £ D Ω G $ M (Right) \n\nHow many such letters are there, each of which is immediately preceded by a symbol and also immediately followed by another symbol?",
+        "options": [
+            "More than three",
+            "Two",
+            "One",
+            "Three"
+        ]
+    },
+    {
+        "q_number": 51,
+        "q_order": 51,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q51",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "What will come in place of the question mark (?) in the following equation, if '+' and '÷' are interchanged and '-' and 'x' are interchanged? \n\n312 + 6 x 8 - 21 ÷ 169 = ?",
+        "options": [
+            "51",
+            "59",
+            "55",
+            "53"
+        ]
+    },
+    {
+        "q_number": 52,
+        "q_order": 52,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q52",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "A product's price after successive discounts of 20% and 10% is ₹7,200. What was the original price of the product before any discounts were applied?",
+        "options": [
+            "₹12,000",
+            "₹10,000",
+            "₹11,000",
+            "₹9,000"
+        ]
+    },
+    {
+        "q_number": 53,
+        "q_order": 53,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q53",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "This question is based on the five, three-digit numbers given below. \n\n(Left) 567 254 395 486 671 (Right) \n\n(Example- 697 – First digit = 6, second digit = 9 and third digit = 7) \nWhat will be the resultant if the third digit of the highest number is added to the third digit of the lowest number?",
+        "options": [
+            "4",
+            "3",
+            "2",
+            "5"
+        ]
+    },
+    {
+        "q_number": 54,
+        "q_order": 54,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q54",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "Megaphones, loudhailers, horns and musical instruments like trumpets and shehnais are designed to:",
+        "options": [
+            "Absorb sound waves",
+            "Spread sound equally in all directions",
+            "Send sound in a specific direction",
+            "Reduce the loudness of sound"
+        ]
+    },
+    {
+        "q_number": 55,
+        "q_order": 55,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q55",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "The mean of a data is four times of its mode. If the median of the data is 63, find its mean.",
+        "options": [
+            "72",
+            "84",
+            "63",
+            "93"
+        ]
+    },
+    {
+        "q_number": 56,
+        "q_order": 56,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q56",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "4% of a number is what percentage of 20% of the same number?",
+        "options": [
+            "20%",
+            "500%",
+            "8.33%",
+            "16.67%"
+        ]
+    },
+    {
+        "q_number": 57,
+        "q_order": 57,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q57",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "In the following number-pairs, the second number is obtained by applying certain mathematical operation(s) to the first number. Which numbers should replace X and Y, so that the pattern followed by the two numbers on the left side of :: is the same as that on the right side of ::? \n\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding to/subtracting from/multiplying with 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) \n\nX : 98 : : 196 : Y",
+        "options": [
+            "X = 47, Y = 101",
+            "X = 98, Y = 96",
+            "X = 104, Y = 185",
+            "X = 116, Y = 178"
+        ]
+    },
+    {
+        "q_number": 58,
+        "q_order": 58,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q58",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "Select the pair which follows the same pattern as that followed by the two set of pairs given below. Both pairs follow the same pattern. \n\nNLGT : SPJV \nDQCL : IUFN",
+        "options": [
+            "RMEF : WRHH",
+            "JPZS : OTCU",
+            "KNMS : PRPV",
+            "WXYZ : BBBC"
+        ]
+    },
+    {
+        "q_number": 59,
+        "q_order": 59,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q59",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "The length of a side of a square is equal to the diameter of a circle. If the area of the square is equal to 196 cm², then find the area of the circle (in cm²). (Use π = 22/7)",
+        "options": [
+            "148",
+            "145",
+            "616",
+            "154"
+        ]
+    },
+    {
+        "q_number": 60,
+        "q_order": 60,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q60",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "What should come in place of the question mark (?) in the given series based on the English alphabetical order? \n\nZHW UCR PXM KSH ?",
+        "options": [
+            "FDR",
+            "FCD",
+            "FCN",
+            "FNC"
+        ]
+    },
+    {
+        "q_number": 61,
+        "q_order": 61,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q61",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "What sum (in ₹) will earn an interest of ₹480 in 2 years at 12% simple interest per year?",
+        "options": [
+            "2150",
+            "2200",
+            "2000",
+            "1800"
+        ]
+    },
+    {
+        "q_number": 62,
+        "q_order": 62,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q62",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "If the cost price of 12 identical books is ₹960 and the cost price of 8 identical pens is ₹320, find the total cost price (in ₹) of 15 books and 10 pens of the same kind.",
+        "options": [
+            "1800",
+            "1200",
+            "1600",
+            "1500"
+        ]
+    },
+    {
+        "q_number": 63,
+        "q_order": 63,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q63",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "On the basis of function, the plasma membrane is ________ in nature.",
+        "options": [
+            "semi-permeable",
+            "selectively permeable",
+            "fully permeable",
+            "fully non-permeable"
+        ]
+    },
+    {
+        "q_number": 64,
+        "q_order": 64,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q64",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets. \n\n(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) \n\n112 - 100 \n34 - 22",
+        "options": [
+            "43 - 23",
+            "23 - 12",
+            "15 - 3",
+            "55 - 42"
+        ]
+    },
+    {
+        "q_number": 65,
+        "q_order": 65,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q65",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "A person drove at 59 kmph for 3.5 hours, then increased his speed by 9 kmph, and reached the destination in another hour. Find the average speed (in kmph) of the person during the entire journey.",
+        "options": [
+            "61",
+            "59",
+            "57",
+            "66"
+        ]
+    },
+    {
+        "q_number": 66,
+        "q_order": 66,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q66",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? \n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+            "FD - GE",
+            "PN - QO",
+            "RP - BJ",
+            "MK - NL"
+        ]
+    },
+    {
+        "q_number": 67,
+        "q_order": 67,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q67",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "Refer to the following letter series and answer the question that follows. Counting to be done from left to right only. \n\n(Left) F U V G Q R T N E S C T E U S R R S Q Q Y (Right) \n\nHow many such vowels are there, each of which is immediately preceded by a consonant and also immediately followed by a consonant?",
+        "options": [
+            "None",
+            "One",
+            "Two",
+            "More than three"
+        ]
+    },
+    {
+        "q_number": 68,
+        "q_order": 68,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q68",
+        "question_type": "mcq",
+ "correct_answer": "C",
+        "question": "If ‘P’ stands for ‘×’ , ‘Q’ stands for ‘÷’, ‘R’ stands for ‘−’ and ‘S’ stands for ‘+’, then what will come in place of the question mark (?) in the following equation? \n\n70 Q 2 R 5 P 3 S 18 = ?",
+        "options": [
+            "54",
+            "21",
+            "38",
+            "48"
+        ]
+    },
+    {
+        "q_number": 69,
+        "q_order": 69,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q69",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "In a certain code language, \n\n'A # B' means ‘A is the daughter of B’, \n'A @ B' means ‘A is the brother of B’, \n'A + B' means ‘A is the wife of B’ and \n'A - B' means ‘A is the father of B’. \n\nBased on the above, how is D related to R if ‘D # M - S + P @ R’?",
+        "options": [
+            "Brother's daughter",
+            "Brother's wife's sister",
+            "Brother's wife's mother",
+            "Brother's wife"
+        ]
+    },
+    {
+        "q_number": 70,
+        "q_order": 70,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q70",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "In a certain code language, \n\n'A # B' means ‘A is the daughter of B’, \n'A % B' means ‘A is the father of B’, \n'A − B' means ‘A is the son of B’, \n'A @ B' means ‘A is the sister of B’. \n\nHow is S related to U if ‘S @ M − H # Y % U’?",
+        "options": [
+            "Daughter",
+            "Brother's daughter",
+            "Sister",
+            "Sister's daughter"
+        ]
+    },
+    {
+        "q_number": 71,
+        "q_order": 71,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q71",
+        "question_type": "mcq",
+ "correct_answer": "B",
+        "question": "A student's marks were incorrectly entered as 44 instead of 92. Due to this, the average marks of the class got decreased by 4/3. What is the number of students in the class?",
+        "options": [
+            "43",
+            "36",
+            "41",
+            "32"
+        ]
+    },
+    {
+        "q_number": 72,
+        "q_order": 72,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q72",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "What is the mode of the following data? \n\n77, 85, 87, 75, 78, 62, 68, 61, 90, 63, 61, 71, 69, 77, 75, 82, 75, 69, 74, 75, 70, 81, 65, 66, 61",
+        "options": [
+            "75",
+            "77",
+            "69",
+            "61"
+        ]
+    },
+    {
+        "q_number": 73,
+        "q_order": 73,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q73",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "Vinay starts to walk from point A towards the south for 7 m. Then he takes a left turn and walks for 8 m. Then he takes a left turn and walks for 4 m. Then he takes a left turn and walks for 2 m. Then he takes a right turn and walks for 3 m. At last, he takes left turn and walks for 2 m and stops at point B. Towards which direction should he walk in order to reach point A again? \n\n(All turns are 90-degree turns only unless specified.)",
+        "options": [
+            "West",
+            "East",
+            "South",
+            "North"
+        ]
+    },
+    {
+        "q_number": 74,
+        "q_order": 74,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q74",
+        "question_type": "mcq",
+ "correct_answer": "A",
+        "question": "D, E, F, G, I, J and K are sitting around a circular table, facing the centre of the table. E sits to the immediate left of I. F sits to the immediate left of D. D sits second to the left of K. G sits third to the left of I. \n\nWho sits third to the right of J?",
+        "options": [
+            "G",
+            "F",
+            "D",
+            "K"
+        ]
+    },
+    {
+        "q_number": 75,
+        "q_order": 75,
+        "id": "rrb_alp_cbt_1_2026_02_17_shift_2_cen_01_2025_en_q75",
+        "question_type": "mcq",
+ "correct_answer": "D",
+        "question": "Anand purchased an item and spent ₹63 on its repair. He then sold it to Bharath at a profit of 25%. Later, Bharath sold the item for ₹8415, incurring a loss of 15%. What was Anand’s cost (in ₹) of the item just before selling it to Bharath?",
+        "options": [
+            "7918",
+            "7917",
+            "7919",
+            "7920"
+        ]
+    }
+
+
+
+]

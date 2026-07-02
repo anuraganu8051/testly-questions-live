@@ -1,632 +1,506 @@
 [
-   {
-    "test_id": "geo_quiz_00055",
+      {
+    "test_id": "math_quiz_00005",
     "exam_type": ["RRB Group D", "Other"],
-    "status": "old",
-    "subject": "Geography",
-    "hindi_subject": "भूगोल",
-    "test_name": "Practice Set 85",
-    "hindi_test_name": "Practice Set 85",
+    "subject": "Math",
+    "hindi_subject": "गणित",
+    "test_name": "Practice Set 5",
+    "hindi_test_name": "Practice Set 5",
     "total_question": 30,
-    "topics": ["Geography of India: Transport System in India"],
-    "hindi_topics": ["भारत का भूगोल: भारत का परिवहन प्रणाली"],
+    "topics": ["Number System: Divisibility Rules and Factors - Part 3"],
+    "hindi_topics": ["संख्या प्रणाली: भाज्यता नियम और कारक - भाग 3"],
     "question": [
       {
-        "question_id": "geo_quiz_ques_002671",
+        "question_id": "math_quiz_ques_000121",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "What is the world ranking of Indian Railway network?",
-        "options": ["Third", "First", "Second", "Fourth"],
-        "answer": "Third"
+        "subject": "Math",
+        "question": "Divisibility rule for 17: Multiply the last digit by 5, subtract it from the rest, and check if the result is divisible by 17.",
+        "options": ["Yes", "No, add instead", "Rule for 13", "Rule for 19"],
+        "answer": "Yes"
       },
       {
-        "question_id": "geo_quiz_ques_002672",
+        "question_id": "math_quiz_ques_000122",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "How many zones do Indian Railways have as of now?",
-        "options": ["17", "18", "19", "20"],
-        "answer": "17"
+        "subject": "Math",
+        "question": "Find all the factors of 48.",
+        "options": ["1,2,3,4,6,8,12,16,24,48", "1,2,4,8", "1,3,6,9", "2,4,6"],
+        "answer": "1,2,3,4,6,8,12,16,24,48"
       },
       {
-        "question_id": "geo_quiz_ques_002673",
+        "question_id": "math_quiz_ques_000123",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which is the only metro rail in India recognized as a separate railway zone?",
+        "subject": "Math",
+        "question": "Is 85 divisible by 5?",
+        "options": ["Yes", "No", "By 3", "By 2"],
+        "answer": "Yes"
+      },
+      {
+        "question_id": "math_quiz_ques_000124",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Find the prime factorization of 45.",
+        "options": ["3² × 5", "3 × 15", "5 × 9", "3 × 5 × 3"],
+        "answer": "3² × 5"
+      },
+      {
+        "question_id": "math_quiz_ques_000125",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Divisibility by 22: A number is divisible by 22 if it is divisible by 2 and ___.",
+        "options": ["11", "3", "5", "7"],
+        "answer": "11"
+      },
+      {
+        "question_id": "math_quiz_ques_000126",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Find the total number of factors of 16 (2⁴).",
+        "options": ["5", "4", "6", "8"],
+        "answer": "5"
+      },
+      {
+        "question_id": "math_quiz_ques_000127",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Is 924 divisible by 6? (It’s even and 9+2+4=15, which is divisible by 3.)",
+        "options": ["Yes", "No", "By 4", "By 8"],
+        "answer": "Yes"
+      },
+      {
+        "question_id": "math_quiz_ques_000128",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Divisibility by 27: Check using sum of digit groups or repeated division by 3. Is this true for 729?",
+        "options": ["Yes", "No", "Rule for 9", "Rule for 81"],
+        "answer": "Yes"
+      },
+      {
+        "question_id": "math_quiz_ques_000129",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Find the common factors of 30 and 45.",
+        "options": ["1,3,5,15", "1,2,3", "1,5,10", "3,5,15"],
+        "answer": "1,3,5,15"
+      },
+      {
+        "question_id": "math_quiz_ques_000130",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "For 13: Check 169 (1−6+9=4, not divisible by 13). But since 169 ÷ 13 = 13, is it divisible?",
+        "options": ["Yes", "No", "By 11", "By 17"],
+        "answer": "Yes"
+      },
+      {
+        "question_id": "math_quiz_ques_000131",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Factors can be found by trial division from 1 to √n. Is this true?",
+        "options": ["Yes", "No", "Addition", "Subtraction"],
+        "answer": "Yes"
+      },
+      {
+        "question_id": "math_quiz_ques_000132",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Is 300 divisible by 10?",
+        "options": ["Yes", "No", "By 5", "By 2"],
+        "answer": "Yes"
+      },
+      {
+        "question_id": "math_quiz_ques_000133",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Divisibility by 24: A number is divisible by 8 and ___.",
+        "options": ["3", "2", "6", "4"],
+        "answer": "3"
+      },
+      {
+        "question_id": "math_quiz_ques_000134",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Find the total number of factors of 60 (2² × 3 × 5).",
+        "options": ["12", "6", "8", "10"],
+        "answer": "12"
+      },
+      {
+        "question_id": "math_quiz_ques_000135",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "Find the pair factors of 50.",
         "options": [
-          "Kolkata Metro",
-          "Delhi Metro",
-          "Mumbai Metro",
-          "Bangalore Metro"
+          "(1,50), (2,25), (5,10)",
+          "(1,25), (2,10)",
+          "(5,10)",
+          "(1,2,5)"
         ],
-        "answer": "Kolkata Metro"
+        "answer": "(1,50), (2,25), (5,10)"
       },
       {
-        "question_id": "geo_quiz_ques_002674",
+        "question_id": "math_quiz_ques_000136",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "When was the first railway line in India operated for public transport?",
-        "options": ["1853", "1857", "1860", "1845"],
-        "answer": "1853"
+        "subject": "Math",
+        "question": "Is 1080 divisible by 9?",
+        "options": ["Yes", "No", "By 3", "By 11"],
+        "answer": "Yes"
       },
       {
-        "question_id": "geo_quiz_ques_002675",
+        "question_id": "math_quiz_ques_000137",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which of the following Indian mountain railways is not a UNESCO World Heritage site?",
-        "options": [
-          "North Eastern Railway",
-          "Darjeeling Himalayan Railway",
-          "Nilgiri Mountain Railway",
-          "Kalka-Shimla Railway"
-        ],
-        "answer": "North Eastern Railway"
+        "subject": "Math",
+        "question": "Divisibility rule for 50: A number is divisible by 50 if its last two digits are ___.",
+        "options": ["00", "25", "50", "75"],
+        "answer": "00"
       },
       {
-        "question_id": "geo_quiz_ques_002676",
+        "question_id": "math_quiz_ques_000138",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which railway line runs parallel to the Arabian Sea and the Western Ghats?",
-        "options": [
-          "Konkan Railway",
-          "South Central Railway",
-          "Southern Railway",
-          "South Eastern Railway"
-        ],
-        "answer": "Konkan Railway"
+        "subject": "Math",
+        "question": "What are the factors of a prime number p?",
+        "options": ["1 and p", "Many", "0", "2"],
+        "answer": "1 and p"
       },
       {
-        "question_id": "geo_quiz_ques_002677",
+        "question_id": "math_quiz_ques_000139",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Where is the Railwheel Factory located?",
-        "options": ["Bangalore", "Kapurthala", "Chennai", "Patiala"],
-        "answer": "Bangalore"
+        "subject": "Math",
+        "question": "Is 4096 divisible by 8?",
+        "options": ["Yes", "No", "By 4", "By 2"],
+        "answer": "Yes"
       },
       {
-        "question_id": "geo_quiz_ques_002678",
+        "question_id": "math_quiz_ques_000140",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "The Integral Coach Factory is located at which place?",
-        "options": ["Perambur (Chennai)", "Kapurthala", "Bangalore", "Mumbai"],
-        "answer": "Perambur (Chennai)"
+        "subject": "Math",
+        "question": "Divisibility by 33: A number is divisible by 3 and ___.",
+        "options": ["11", "3", "5", "7"],
+        "answer": "11"
       },
       {
-        "question_id": "geo_quiz_ques_002679",
+        "question_id": "math_quiz_ques_000141",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which port in India is an eco-friendly port located in Tamil Nadu?",
-        "options": [
-          "Ennore Port",
-          "Chennai Port",
-          "Tuticorin Port",
-          "Kochi Port"
-        ],
-        "answer": "Ennore Port"
+        "subject": "Math",
+        "question": "Find the prime factors of 98.",
+        "options": ["2 and 7", "2 and 49", "7 and 14", "2 × 7²"],
+        "answer": "2 and 7"
       },
       {
-        "question_id": "geo_quiz_ques_002680",
+        "question_id": "math_quiz_ques_000142",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which is the second largest container port in Tamil Nadu?",
-        "options": [
-          "Chennai Port",
-          "Kolkata Port",
-          "Ennore Port",
-          "New Mangalore Port"
-        ],
-        "answer": "Chennai Port"
+        "subject": "Math",
+        "question": "Find the sum of all factors of 12.",
+        "options": ["1+2+3+4+6+12=28", "18", "20", "24"],
+        "answer": "1+2+3+4+6+12=28"
       },
       {
-        "question_id": "geo_quiz_ques_002681",
+        "question_id": "math_quiz_ques_000143",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which city is called the 'Gateway of Karnataka'?",
-        "options": ["Mangalore", "Bangalore", "Mysore", "Hubli"],
-        "answer": "Mangalore"
+        "subject": "Math",
+        "question": "Is 14641 divisible by 11?",
+        "options": ["Yes", "No", "By 13", "By 7"],
+        "answer": "Yes"
       },
       {
-        "question_id": "geo_quiz_ques_002682",
+        "question_id": "math_quiz_ques_000144",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "What is the name of the largest railway station in India by altitude?",
-        "options": [
-          "Ghum railway station",
-          "Shimla railway station",
-          "Darjeeling railway station",
-          "Ooty railway station"
-        ],
-        "answer": "Ghum railway station"
+        "subject": "Math",
+        "question": "Divisibility by 40: A number is divisible by 8 and ___.",
+        "options": ["5", "4", "10", "2"],
+        "answer": "5"
       },
       {
-        "question_id": "geo_quiz_ques_002683",
+        "question_id": "math_quiz_ques_000145",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which place houses the Diesel Locomotive Works in India?",
-        "options": ["Varanasi", "Kapurthala", "Perambur", "Bangalore"],
-        "answer": "Varanasi"
+        "subject": "Math",
+        "question": "Find all the factors of 100.",
+        "options": ["1,2,4,5,10,20,25,50,100", "1,2,5,10", "1,4,25", "2,4,5"],
+        "answer": "1,2,4,5,10,20,25,50,100"
       },
       {
-        "question_id": "geo_quiz_ques_002684",
+        "question_id": "math_quiz_ques_000146",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which river basin does the Northern Railway cover?",
-        "options": [
-          "Ganga Basin",
-          "Godavari Basin",
-          "Krishna Basin",
-          "Narmada Basin"
-        ],
-        "answer": "Ganga Basin"
+        "subject": "Math",
+        "question": "To factor large numbers, start checking divisibility from the smallest ___.",
+        "options": ["Prime", "Even", "Odd", "Composite"],
+        "answer": "Prime"
       },
       {
-        "question_id": "geo_quiz_ques_002685",
+        "question_id": "math_quiz_ques_000147",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "What is a major feature of Konkan Railway?",
-        "options": [
-          "Runs parallel to the western coast near Arabian Sea",
-          "Runs across the Himalayan region",
-          "Connects the North and South India via East coast",
-          "Runs through the Central Indian plateau"
-        ],
-        "answer": "Runs parallel to the western coast near Arabian Sea"
+        "subject": "Math",
+        "question": "Is 780 divisible by 3?",
+        "options": ["Yes", "No", "By 5", "By 2"],
+        "answer": "Yes"
       },
       {
-        "question_id": "geo_quiz_ques_002686",
+        "question_id": "math_quiz_ques_000148",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which city is home to the Rail Coach Factory in India?",
-        "options": ["Kapurthala", "Perambur", "Bangalore", "Varanasi"],
-        "answer": "Kapurthala"
+        "subject": "Math",
+        "question": "If a number has an odd number of factors, it is a ___.",
+        "options": ["Perfect square", "Prime", "Even", "Composite"],
+        "answer": "Perfect square"
       },
       {
-        "question_id": "geo_quiz_ques_002687",
+        "question_id": "math_quiz_ques_000149",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which city is the headquarters of South Central Railway zone?",
-        "options": ["Secunderabad", "Hyderabad", "Chennai", "Vijayawada"],
-        "answer": "Secunderabad"
+        "subject": "Math",
+        "question": "Divisibility by 7 example: Check 119 (119 ÷ 7 = 17). Is it divisible?",
+        "options": ["Yes", "No", "By 11", "By 17"],
+        "answer": "Yes"
       },
       {
-        "question_id": "geo_quiz_ques_002688",
+        "question_id": "math_quiz_ques_000150",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which city has the Rail Wheel Plant located?",
-        "options": ["Bangalore", "Perambur", "Kapurthala", "Mumbai"],
-        "answer": "Bangalore"
-      },
-      {
-        "question_id": "geo_quiz_ques_002689",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which port in Gujarat is a major hub connecting the western coast?",
-        "options": ["Kandla Port", "Mundra Port", "Hazira Port", "Okha Port"],
-        "answer": "Kandla Port"
-      },
-      {
-        "question_id": "geo_quiz_ques_002690",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which port is the major port located in Odisha on the east coast?",
-        "options": [
-          "Paradip Port",
-          "Haldia Port",
-          "Kolkata Port",
-          "Visakhapatnam Port"
-        ],
-        "answer": "Paradip Port"
-      },
-      {
-        "question_id": "geo_quiz_ques_002691",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which Indian city has the largest metro rail network as of 2025?",
-        "options": ["Delhi", "Mumbai", "Kolkata", "Bangalore"],
-        "answer": "Delhi"
-      },
-      {
-        "question_id": "geo_quiz_ques_002692",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which of the following is the longest national highway in India?",
-        "options": ["NH-44", "NH-48", "NH-27", "NH-66"],
-        "answer": "NH-44"
-      },
-      {
-        "question_id": "geo_quiz_ques_002693",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which is the busiest airport in India in terms of passenger traffic?",
-        "options": [
-          "Indira Gandhi International Airport, Delhi",
-          "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
-          "Kempegowda International Airport, Bangalore",
-          "Chennai International Airport"
-        ],
-        "answer": "Indira Gandhi International Airport, Delhi"
-      },
-      {
-        "question_id": "geo_quiz_ques_002694",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which port is the largest in terms of cargo handling capacity in India?",
-        "options": [
-          "Jawaharlal Nehru Port (Nhava Sheva)",
-          "Mumbai Port",
-          "Kandla Port",
-          "Chennai Port"
-        ],
-        "answer": "Jawaharlal Nehru Port (Nhava Sheva)"
-      },
-      {
-        "question_id": "geo_quiz_ques_002695",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "The Konkan Railway connects which two cities?",
-        "options": [
-          "Mumbai and Mangalore",
-          "Mumbai and Chennai",
-          "Mumbai and Hyderabad",
-          "Mumbai and Kolkata"
-        ],
-        "answer": "Mumbai and Mangalore"
-      },
-      {
-        "question_id": "geo_quiz_ques_002696",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which city has the headquarters of the Eastern Railway zone?",
-        "options": ["Kolkata", "Delhi", "Mumbai", "Chennai"],
-        "answer": "Kolkata"
-      },
-      {
-        "question_id": "geo_quiz_ques_002697",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which river does the Suez Canal link to the Mediterranean Sea?",
-        "options": ["Not applicable to India", "Ganga", "Yamuna", "Narmada"],
-        "answer": "Not applicable to India"
-      },
-      {
-        "question_id": "geo_quiz_ques_002698",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which state has the maximum length of national highways?",
-        "options": ["Maharashtra", "Uttar Pradesh", "Rajasthan", "Tamil Nadu"],
-        "answer": "Maharashtra"
-      },
-      {
-        "question_id": "geo_quiz_ques_002699",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which is the first metro rail project in India?",
-        "options": [
-          "Kolkata Metro",
-          "Delhi Metro",
-          "Mumbai Metro",
-          "Chennai Metro"
-        ],
-        "answer": "Kolkata Metro"
-      },
-      {
-        "question_id": "geo_quiz_ques_002700",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "Which of the following airports is the busiest cargo airport in India?",
-        "options": ["Mumbai", "Delhi", "Bangalore", "Chennai"],
-        "answer": "Mumbai"
+        "subject": "Math",
+        "question": "All even numbers greater than 2 are ___.",
+        "options": ["Not prime", "Prime", "Odd", "Factors"],
+        "answer": "Not prime"
       }
     ],
     "hindi_question": [
       {
-        "question_id": "geo_quiz_ques_002671",
+        "question_id": "math_quiz_ques_000121",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारतीय रेलवे नेटवर्क का विश्व रैंकिंग क्या है?",
-        "options": ["तीसरा", "पहला", "दूसरा", "चौथा"],
-        "answer": "तीसरा"
+        "subject": "Math",
+        "question": "17 के लिए विभाज्यता नियम: अंतिम अंक को 5 से गुणा करें, इसे शेष संख्या से घटाएँ, और जाँचें कि परिणाम 17 से विभाज्य है या नहीं।",
+        "options": ["हाँ", "नहीं, जोड़ें", "13 का नियम", "19 का नियम"],
+        "answer": "हाँ"
       },
       {
-        "question_id": "geo_quiz_ques_002672",
+        "question_id": "math_quiz_ques_000122",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "वर्तमान में भारतीय रेलवे के कितने जोन हैं?",
-        "options": ["17", "18", "19", "20"],
-        "answer": "17"
+        "subject": "Math",
+        "question": "48 के सभी कारक निकालें।",
+        "options": ["1,2,3,4,6,8,12,16,24,48", "1,2,4,8", "1,3,6,9", "2,4,6"],
+        "answer": "1,2,3,4,6,8,12,16,24,48"
       },
       {
-        "question_id": "geo_quiz_ques_002673",
+        "question_id": "math_quiz_ques_000123",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारत में एकमात्र मेट्रो रेल जो एक अलग रेलवे जोन के रूप में मान्यता प्राप्त है, कौन सी है?",
+        "subject": "Math",
+        "question": "क्या 85, 5 से विभाज्य है?",
+        "options": ["हाँ", "नहीं", "3 से", "2 से"],
+        "answer": "हाँ"
+      },
+      {
+        "question_id": "math_quiz_ques_000124",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "45 का अभाज्य गुणनखंड निकालें।",
+        "options": ["3² × 5", "3 × 15", "5 × 9", "3 × 5 × 3"],
+        "answer": "3² × 5"
+      },
+      {
+        "question_id": "math_quiz_ques_000125",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "22 से विभाज्यता: एक संख्या 22 से विभाज्य होती है यदि यह 2 और ___ से विभाज्य हो।",
+        "options": ["11", "3", "5", "7"],
+        "answer": "11"
+      },
+      {
+        "question_id": "math_quiz_ques_000126",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "16 (2⁴) के कारकों की कुल संख्या निकालें।",
+        "options": ["5", "4", "6", "8"],
+        "answer": "5"
+      },
+      {
+        "question_id": "math_quiz_ques_000127",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "क्या 924, 6 से विभाज्य है? (यह सम है और 9+2+4=15, जो 3 से विभाज्य है।)",
+        "options": ["हाँ", "नहीं", "4 से", "8 से"],
+        "answer": "हाँ"
+      },
+      {
+        "question_id": "math_quiz_ques_000128",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "27 से विभाज्यता: अंक समूहों के योग या 3 से बार-बार विभाजन द्वारा जाँचें। क्या यह 729 के लिए सत्य है?",
+        "options": ["हाँ", "नहीं", "9 का नियम", "81 का नियम"],
+        "answer": "हाँ"
+      },
+      {
+        "question_id": "math_quiz_ques_000129",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "30 और 45 के सामान्य कारक निकालें।",
+        "options": ["1,3,5,15", "1,2,3", "1,5,10", "3,5,15"],
+        "answer": "1,3,5,15"
+      },
+      {
+        "question_id": "math_quiz_ques_000130",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "13 के लिए: 169 की जाँच करें (1−6+9=4, 13 से विभाज्य नहीं)। लेकिन चूंकि 169 ÷ 13 = 13, क्या यह विभाज्य है?",
+        "options": ["हाँ", "नहीं", "11 से", "17 से"],
+        "answer": "हाँ"
+      },
+      {
+        "question_id": "math_quiz_ques_000131",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "कारकों को 1 से √n तक परीक्षण विभाजन द्वारा पाया जा सकता है। क्या यह सत्य है?",
+        "options": ["हाँ", "नहीं", "जोड़", "घटाव"],
+        "answer": "हाँ"
+      },
+      {
+        "question_id": "math_quiz_ques_000132",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "क्या 300, 10 से विभाज्य है?",
+        "options": ["हाँ", "नहीं", "5 से", "2 से"],
+        "answer": "हाँ"
+      },
+      {
+        "question_id": "math_quiz_ques_000133",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "24 से विभाज्यता: एक संख्या 8 और ___ से विभाज्य होनी चाहिए।",
+        "options": ["3", "2", "6", "4"],
+        "answer": "3"
+      },
+      {
+        "question_id": "math_quiz_ques_000134",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "60 (2² × 3 × 5) के कारकों की कुल संख्या निकालें।",
+        "options": ["12", "6", "8", "10"],
+        "answer": "12"
+      },
+      {
+        "question_id": "math_quiz_ques_000135",
+        "exam_type": ["RRB Group D", "Other"],
+        "subject": "Math",
+        "question": "50 के युग्म कारक निकालें।",
         "options": [
-          "कोलकाता मेट्रो",
-          "दिल्ली मेट्रो",
-          "मुंबई मेट्रो",
-          "बेंगलुरु मेट्रो"
+          "(1,50), (2,25), (5,10)",
+          "(1,25), (2,10)",
+          "(5,10)",
+          "(1,2,5)"
         ],
-        "answer": "कोलकाता मेट्रो"
+        "answer": "(1,50), (2,25), (5,10)"
       },
       {
-        "question_id": "geo_quiz_ques_002674",
+        "question_id": "math_quiz_ques_000136",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारत में पहली रेलवे लाइन सार्वजनिक परिवहन के लिए कब शुरू की गई थी?",
-        "options": ["1853", "1857", "1860", "1845"],
-        "answer": "1853"
+        "subject": "Math",
+        "question": "क्या 1080, 9 से विभाज्य है?",
+        "options": ["हाँ", "नहीं", "3 से", "11 से"],
+        "answer": "हाँ"
       },
       {
-        "question_id": "geo_quiz_ques_002675",
+        "question_id": "math_quiz_ques_000137",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "निम्नलिखित में से कौन सी भारतीय पर्वतीय रेलवे यूनेस्को विश्व धरोहर स्थल नहीं है?",
-        "options": [
-          "उत्तर पूर्वी रेलवे",
-          "दार्जिलिंग हिमालयन रेलवे",
-          "नीलगिरी पर्वत रेलवे",
-          "कालका-शिमला रेलवे"
-        ],
-        "answer": "उत्तर पूर्वी रेलवे"
+        "subject": "Math",
+        "question": "50 के लिए विभाज्यता नियम: एक संख्या 50 से विभाज्य होती है यदि इसके अंतिम दो अंक ___ हों।",
+        "options": ["00", "25", "50", "75"],
+        "answer": "00"
       },
       {
-        "question_id": "geo_quiz_ques_002676",
+        "question_id": "math_quiz_ques_000138",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "कौन सी रेलवे लाइन अरब सागर और पश्चिमी घाट के समानांतर चलती है?",
-        "options": [
-          "कोंकण रेलवे",
-          "दक्षिण मध्य रेलवे",
-          "दक्षिणी रेलवे",
-          "दक्षिण पूर्वी रेलवे"
-        ],
-        "answer": "कोंकण रेलवे"
+        "subject": "Math",
+        "question": "अभाज्य संख्या p के कारक क्या हैं?",
+        "options": ["1 और p", "कई", "0", "2"],
+        "answer": "1 और p"
       },
       {
-        "question_id": "geo_quiz_ques_002677",
+        "question_id": "math_quiz_ques_000139",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "रेलव्हील फैक्ट्री कहाँ स्थित है?",
-        "options": ["बेंगलुरु", "कपूरथला", "चेन्नई", "पटियाला"],
-        "answer": "बेंगलुरु"
+        "subject": "Math",
+        "question": "क्या 4096, 8 से विभाज्य है?",
+        "options": ["हाँ", "नहीं", "4 से", "2 से"],
+        "answer": "हाँ"
       },
       {
-        "question_id": "geo_quiz_ques_002678",
+        "question_id": "math_quiz_ques_000140",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "इंटीग्रल कोच फैक्ट्री कहाँ स्थित है?",
-        "options": ["पेरंबूर (चेन्नई)", "कपूरथला", "बेंगलुरु", "मुंबई"],
-        "answer": "पेरंबूर (चेन्नई)"
+        "subject": "Math",
+        "question": "33 से विभाज्यता: एक संख्या 3 और ___ से विभाज्य होनी चाहिए।",
+        "options": ["11", "3", "5", "7"],
+        "answer": "11"
       },
       {
-        "question_id": "geo_quiz_ques_002679",
+        "question_id": "math_quiz_ques_000141",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "तमिलनाडु में स्थित पर्यावरण-अनुकूल बंदरगाह कौन सा है?",
-        "options": [
-          "एन्नोर बंदरगाह",
-          "चेन्नई बंदरगाह",
-          "तुतूकुडी बंदरगाह",
-          "कोचि बंदरगाह"
-        ],
-        "answer": "एन्नोर बंदरगाह"
+        "subject": "Math",
+        "question": "98 के अभाज्य कारक निकालें।",
+        "options": ["2 और 7", "2 और 49", "7 और 14", "2 × 7²"],
+        "answer": "2 और 7"
       },
       {
-        "question_id": "geo_quiz_ques_002680",
+        "question_id": "math_quiz_ques_000142",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "तमिलनाडु में दूसरा सबसे बड़ा कंटेनर बंदरगाह कौन सा है?",
-        "options": [
-          "चेन्नई बंदरगाह",
-          "कोलकाता बंदरगाह",
-          "एन्नोर बंदरगाह",
-          "न्यू मंगलौर बंदरगाह"
-        ],
-        "answer": "चेन्नई बंदरगाह"
+        "subject": "Math",
+        "question": "12 के सभी कारकों का योग निकालें।",
+        "options": ["1+2+3+4+6+12=28", "18", "20", "24"],
+        "answer": "1+2+3+4+6+12=28"
       },
       {
-        "question_id": "geo_quiz_ques_002681",
+        "question_id": "math_quiz_ques_000143",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "किस शहर को 'कर्नाटक का प्रवेश द्वार' कहा जाता है?",
-        "options": ["मंगलौर", "बेंगलुरु", "मैसूर", "हुबली"],
-        "answer": "मंगलौर"
+        "subject": "Math",
+        "question": "क्या 14641, 11 से विभाज्य है?",
+        "options": ["हाँ", "नहीं", "13 से", "7 से"],
+        "answer": "हाँ"
       },
       {
-        "question_id": "geo_quiz_ques_002682",
+        "question_id": "math_quiz_ques_000144",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारत में सबसे ऊँचाई पर स्थित सबसे बड़ा रेलवे स्टेशन कौन सा है?",
-        "options": [
-          "घूम रेलवे स्टेशन",
-          "शिमला रेलवे स्टेशन",
-          "दार्जिलिंग रेलवे स्टेशन",
-          "ऊटी रेलवे स्टेशन"
-        ],
-        "answer": "घूम रेलवे स्टेशन"
+        "subject": "Math",
+        "question": "40 से विभाज्यता: एक संख्या 8 और ___ से विभाज्य होनी चाहिए।",
+        "options": ["5", "4", "10", "2"],
+        "answer": "5"
       },
       {
-        "question_id": "geo_quiz_ques_002683",
+        "question_id": "math_quiz_ques_000145",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारत में डीजल लोकोमोटिव वर्क्स कहाँ स्थित है?",
-        "options": ["वाराणसी", "कपूरथला", "पेरंबूर", "बेंगलुरु"],
-        "answer": "वाराणसी"
+        "subject": "Math",
+        "question": "100 के सभी कारक निकालें।",
+        "options": ["1,2,4,5,10,20,25,50,100", "1,2,5,10", "1,4,25", "2,4,5"],
+        "answer": "1,2,4,5,10,20,25,50,100"
       },
       {
-        "question_id": "geo_quiz_ques_002684",
+        "question_id": "math_quiz_ques_000146",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "उत्तरी रेलवे किस नदी बेसिन को कवर करता है?",
-        "options": [
-          "गंगा बेसिन",
-          "गोदावरी बेसिन",
-          "कृष्णा बेसिन",
-          "नर्मदा बेसिन"
-        ],
-        "answer": "गंगा बेसिन"
+        "subject": "Math",
+        "question": "बड़ी संख्याओं का गुणनखंड करने के लिए, सबसे छोटे ___ से विभाज्यता की जाँच शुरू करें।",
+        "options": ["अभाज्य", "सम", "विषम", "संयुक्त"],
+        "answer": "अभाज्य"
       },
       {
-        "question_id": "geo_quiz_ques_002685",
+        "question_id": "math_quiz_ques_000147",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "कोंकण रेलवे की प्रमुख विशेषता क्या है?",
-        "options": [
-          "पश्चिमी तट के समानांतर अरब सागर के पास चलती है",
-          "हिमालय क्षेत्र के पार चलती है",
-          "पूर्वी तट के माध्यम से उत्तर और दक्षिण भारत को जोड़ती है",
-          "मध्य भारतीय पठार के माध्यम से चलती है"
-        ],
-        "answer": "पश्चिमी तट के समानांतर अरब सागर के पास चलती है"
+        "subject": "Math",
+        "question": "क्या 780, 3 से विभाज्य है?",
+        "options": ["हाँ", "नहीं", "5 से", "2 से"],
+        "answer": "हाँ"
       },
       {
-        "question_id": "geo_quiz_ques_002686",
+        "question_id": "math_quiz_ques_000148",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारत में रेल कोच फैक्ट्री किस शहर में है?",
-        "options": ["कपूरथला", "पेरंबूर", "बेंगलुरु", "वाराणसी"],
-        "answer": "कपूरथला"
+        "subject": "Math",
+        "question": "यदि किसी संख्या में कारकों की संख्या विषम है, तो वह एक ___ है।",
+        "options": ["पूर्ण वर्ग", "अभाज्य", "सम", "संयुक्त"],
+        "answer": "पूर्ण वर्ग"
       },
       {
-        "question_id": "geo_quiz_ques_002687",
+        "question_id": "math_quiz_ques_000149",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "दक्षिण मध्य रेलवे जोन का मुख्यालय किस शहर में है?",
-        "options": ["सिकंदराबाद", "हैदराबाद", "चेन्नई", "विजयवाड़ा"],
-        "answer": "सिकंदराबाद"
+        "subject": "Math",
+        "question": "7 से विभाज्यता का उदाहरण: 119 की जाँच करें। क्या यह विभाज्य है?",
+        "options": ["हाँ", "नहीं", "11 से", "17 से"],
+        "answer": "हाँ"
       },
       {
-        "question_id": "geo_quiz_ques_002688",
+        "question_id": "math_quiz_ques_000150",
         "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "रेल व्हील प्लांट किस शहर में स्थित है?",
-        "options": ["बेंगलुरु", "पेरंबूर", "कपूरथला", "मुंबई"],
-        "answer": "बेंगलुरु"
-      },
-      {
-        "question_id": "geo_quiz_ques_002689",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "गुजरात में कौन सा बंदरगाह पश्चिमी तट को जोड़ने वाला प्रमुख केंद्र है?",
-        "options": [
-          "कांडला बंदरगाह",
-          "मुंद्रा बंदरगाह",
-          "हजीरा बंदरगाह",
-          "ओखा बंदरगाह"
-        ],
-        "answer": "कांडला बंदरगाह"
-      },
-      {
-        "question_id": "geo_quiz_ques_002690",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "पूर्वी तट पर ओडिशा में स्थित प्रमुख बंदरगाह कौन सा है?",
-        "options": [
-          "पारादीप बंदरगाह",
-          "हल्दिया बंदरगाह",
-          "कोलकाता बंदरगाह",
-          "विशाखापट्टनम बंदरगाह"
-        ],
-        "answer": "पारादीप बंदरगाह"
-      },
-      {
-        "question_id": "geo_quiz_ques_002691",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "2025 तक भारत में सबसे बड़ा मेट्रो रेल नेटवर्क वाला शहर कौन सा है?",
-        "options": ["दिल्ली", "मुंबई", "कोलकाता", "बेंगलुरु"],
-        "answer": "दिल्ली"
-      },
-      {
-        "question_id": "geo_quiz_ques_002692",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "निम्नलिखित में से कौन सा भारत का सबसे लंबा राष्ट्रीय राजमार्ग है?",
-        "options": ["NH-44", "NH-48", "NH-27", "NH-66"],
-        "answer": "NH-44"
-      },
-      {
-        "question_id": "geo_quiz_ques_002693",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "यात्री यातायात के मामले में भारत का सबसे व्यस्त हवाई अड्डा कौन सा है?",
-        "options": [
-          "इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डा, दिल्ली",
-          "छत्रपति शिवाजी महाराज अंतरराष्ट्रीय हवाई अड्डा, मुंबई",
-          "केम्पेगौड़ा अंतरराष्ट्रीय हवाई अड्डा, बेंगलुरु",
-          "चेन्नई अंतरराष्ट्रीय हवाई अड्डा"
-        ],
-        "answer": "इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डा, दिल्ली"
-      },
-      {
-        "question_id": "geo_quiz_ques_002694",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारत में माल संभालने की क्षमता के मामले में सबसे बड़ा बंदरगाह कौन सा है?",
-        "options": [
-          "जवाहरलाल नेहरू बंदरगाह (न्हावा शेवा)",
-          "मुंबई बंदरगाह",
-          "कांडला बंदरगाह",
-          "चेन्नई बंदरगाह"
-        ],
-        "answer": "जवाहरलाल नेहरू बंदरगाह (न्हावा शेवा)"
-      },
-      {
-        "question_id": "geo_quiz_ques_002695",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "कोंकण रेलवे किन दो शहरों को जोड़ता है?",
-        "options": [
-          "मुंबई और मंगलौर",
-          "मुंबई और चेन्नई",
-          "मुंबई और हैदराबाद",
-          "मुंबई और कोलकाता"
-        ],
-        "answer": "मुंबई और मंगलौर"
-      },
-      {
-        "question_id": "geo_quiz_ques_002696",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "पूर्वी रेलवे जोन का मुख्यालय किस शहर में है?",
-        "options": ["कोलकाता", "दिल्ली", "मुंबई", "चेन्नई"],
-        "answer": "कोलकाता"
-      },
-      {
-        "question_id": "geo_quiz_ques_002697",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "सुएज़ नहर किस नदी को भूमध्य सागर से जोड़ती है?",
-        "options": ["भारत पर लागू नहीं", "गंगा", "यमुना", "नर्मदा"],
-        "answer": "भारत पर लागू नहीं"
-      },
-      {
-        "question_id": "geo_quiz_ques_002698",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "किस राज्य में राष्ट्रीय राजमार्गों की सबसे अधिक लंबाई है?",
-        "options": ["महाराष्ट्र", "उत्तर प्रदेश", "राजस्थान", "तमिलनाडु"],
-        "answer": "महाराष्ट्र"
-      },
-      {
-        "question_id": "geo_quiz_ques_002699",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "भारत में पहला मेट्रो रेल प्रोजेक्ट कौन सा है?",
-        "options": [
-          "कोलकाता मेट्रो",
-          "दिल्ली मेट्रो",
-          "मुंबई मेट्रो",
-          "चेन्नई मेट्रो"
-        ],
-        "answer": "कोलकाता मेट्रो"
-      },
-      {
-        "question_id": "geo_quiz_ques_002700",
-        "exam_type": ["RRB Group D", "Other"],
-        "subject": "Geography",
-        "question": "निम्नलिखित में से कौन सा हवाई अड्डा भारत में सबसे व्यस्त मालवाहक हवाई अड्डा है?",
-        "options": ["मुंबई", "दिल्ली", "बेंगलुरु", "चेन्नई"],
-        "answer": "मुंबई"
+        "subject": "Math",
+        "question": "2 से बड़ी सभी सम संख्याएँ ___ हैं।",
+        "options": ["अभाज्य नहीं", "अभाज्य", "विषम", "कारक"],
+        "answer": "अभाज्य नहीं"
       }
     ]
   }
