@@ -4,111 +4,74 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A content-production toolkit for building quiz/question-bank JSON data for the "Testly" apps
-(Quiz and PYQ variants). There is no single application here — it's a collection of standalone
-static HTML/JS tools (no build step, no framework) plus one small Node.js CLI script, all working
-on JSON question data as it moves through a manual multi-stage pipeline: raw text → parsed JSON →
-+solutions/tags → +Hindi translation → +explanations → final consumer-ready JSON.
+A content-production toolkit for building quiz/question-bank JSON data for the "Testly" apps.
+Everything now lives under one project, `Testly Data Processor v3/`, which bundles four
+sub-projects covering the manual multi-stage pipeline: raw text/PDF → parsed JSON →
++solutions/tags → +Hindi translation → +explanations → final consumer-ready JSON, plus the
+Firestore upload step.
 
-There is no package.json, linter, or test suite at the repo root. Only `testly-data-processor/`
-has its own `package.json` (and its `test/` folder holds sample data files, not automated tests).
+There is no repo-root package.json, linter, or test suite. Each sub-project below has its own
+`package.json` where relevant.
 
-## Running things
+## One unified local web server
 
-**Static "question maker" viewers** (`TESTLY quiz question maker/`, `Testly PYQ question maker/`,
-`Testly Quiz question maker v2/`): each is `index.html` + `script.js` + `style.css` that
-`fetch("data.json")` from its own folder. Because of the `fetch`, opening `index.html` directly via
-`file://` will fail in most browsers — serve the folder over HTTP instead, e.g. from inside the
-folder:
+Two of the four sub-projects are static browser apps served by a single Node server (only
+core Node modules, no deps of its own):
+
 ```
-npx serve .
-# or
-python -m http.server
+cd "Testly Data Processor v3/PDF scanner/exam-json-tool"
+npm install && npm run setup   # first time only — vendors mupdf-wasm + tesseract + traineddata
+npm start                       # http://localhost:5173 (auto-falls back to the next port if busy)
 ```
 
-**Pipeline tools** (`Testly data processor v2/Row data to pars data/*.html`): each `STEP *.html`
-file is fully self-contained (inline `<script>`, no external deps) — just open it directly in a
-browser, no server needed.
+This one process serves all three URLs:
+- `http://localhost:5173/` — **PDF scanner** (`exam-json-tool`) itself, unchanged.
+- `http://localhost:5173/data-processor-v2/` — the STEP 1/3/4/N pipeline tools from
+  `Testly data processor v2/Row data to pars data/*.html`.
+- `http://localhost:5173/quiz-maker-v2/` — `Testly Quiz question maker v2` (fetches its own
+  `data.json` relative to that mount).
 
-**Gemini explanation generator** (`testly-data-processor/`):
-```
-cd testly-data-processor
-npm install
-node index.js
-```
-Requires a `GEMINI_API_KEY` in `testly-data-processor/.env` (dotenv). Reads `input.json`, writes
-`output_with_explanations.json`, saving progress after every test set so it can be safely re-run
-after a crash (already-present, non-empty `explanation` fields are skipped). Calls are throttled
-with a 4.5s delay to stay under the Gemini free-tier rate limit — don't remove/shrink that delay
-without checking the tier's RPM limit.
+The mount points are defined in `exam-json-tool/server.mjs` (`MOUNTS` array) as plain static
+file roots pointed at the sibling folders — no build step, no proxying, just path resolution.
 
-## The three question-maker apps
+## The four sub-projects under `Testly Data Processor v3/`
 
-All three share the same shape (`allTests` array → `topicMap` keyed by `test.topics[0]` → render
-selected topic's questions), but diverge slightly:
-
-- **`TESTLY quiz question maker/`** — simplest: renders English + Hindi questions side by side
-  from `test.question` / `test.hindi_question`.
-- **`Testly PYQ question maker/`** — subject + language dropdowns instead of EN/HI side-by-side;
-  reads `question_0`, `question_1`, ... arrays keyed by index into `testData.subjects`; renders
-  KaTeX math (`$...$` / `$$...$$`, loaded from CDN) and images. Question/option text can embed
-  `<break_point>filename.png<break_point>` segments — `renderContent()` splits on `<break_point>`
-  and resolves any `.png`-suffixed segment through `images/imageMap.js` (`imageMap[key]` →
-  `images/<file>`); anything not found renders as a red "Missing image" marker.
-- **`Testly Quiz question maker v2/`** — same rendering as the first app, plus an in-page editor:
-  paste a `[{question_id, explanation_en, explanation_hi}]` JSON blob, "Merge & Update UI" patches
-  matching questions in `allTests` in place by `question_id`, "Copy New JSON" serializes the whole
-  (possibly edited) `allTests` back to the clipboard. This is how explanations get folded back into
-  a `data.json` by hand without touching the file system.
-
-When editing one of these apps, check whether the same fix is needed in the others — they were
-forked from each other rather than sharing code, so drift is expected but bugs are often present
-in more than one copy.
-
-## The manual data pipeline
-
-`Testly data processor v2/Row data to pars data/README.MD` documents the intended workflow:
-
-1. **STEP 1** (`STEP 1 row data index.html`) — paste raw exam text, parse into question JSON
-   (`parseData()` / `formatSubjectId()`).
-2. **STEP 2** — get `solution`/`tags`/etc. from Gemini manually (outside this repo).
-3. **STEP 3** (`STEP 3 JSON row + solution mixer.html`) — merge the row JSON with the
-   solution JSON (`mergeData()`).
-4. **STEP 4** (`STEP 4 en + hi final mixer.html`) — merge English + Hindi-translated JSON into the
-   bilingual shape the viewer apps expect.
-5. **STEP N** (`STEP N json mixer.html`) — generic merge utility, used as needed outside the
-   numbered steps.
-6. `translator.js` (Node script, run as `node translator.js`) — translates English question JSON to
-   Hindi.
-
-`STEPS/` and `Working directry/` under that folder hold real intermediate artifacts from past runs
-(one file per pipeline stage) — useful as reference examples of each stage's expected input/output
-shape, not code to execute.
+- **`PDF scanner/exam-json-tool/`** — offline browser tool that turns scanned/text-layer
+  bilingual (EN/HI) RRB exam PDFs into JSON, using mupdf-wasm for rendering, Tesseract.js for
+  OCR, and pixel-colour sampling for answer-key detection. See its own
+  `Testly Data Processor v3/PDF scanner/CLAUDE.md` for the full workflow, extraction prompts,
+  and output schema — that doc is unaffected by this reorg (still `npm start` → `:5173`).
+- **`exam-uploader-firestore/`** — plain Node CLI (`node index.js`, no web UI, no server) that
+  reads local JSON and pushes it into Firestore via `firebase-admin`. Has its own independent
+  nested git repo. **Note:** its `service-account.json` (a live Firebase Admin credential) is
+  committed to that nested repo's history — worth rotating/scrubbing separately; unrelated to
+  this reorg.
+- **`Testly data processor v2/Row data to pars data/`** — the STEP 1/3/4/N raw-text → parsed →
+  merged → bilingual JSON pipeline tools, plus a `pipeline/` Node CLI (PDF-based variant of the
+  same idea, uses Gemini). Each `STEP *.html` file is fully self-contained (inline `<script>`,
+  no external deps) — still openable directly via `file://`, or via the unified server's
+  `/data-processor-v2/` mount. See `README.MD` in that folder for the step-by-step workflow.
+- **`Testly Quiz question maker v2/`** — renders `allTests` → `topicMap` (keyed by
+  `test.topics[0]`) with English + Hindi questions side by side, **plus an in-page editor**:
+  paste a `[{question_id, explanation_en, explanation_hi}]` JSON blob, "Merge & Update UI"
+  patches matching questions in place by `question_id`, "Copy New JSON" serializes the whole
+  (possibly edited) `allTests` back to the clipboard. This is how explanations get folded back
+  into a `data.json` by hand without touching the file system — kept specifically for this.
 
 ## Data model — read carefully, it is NOT consistent across stages
 
 The question JSON schema changes shape as data moves through the pipeline; don't assume one
 schema fits every file in the repo:
 
-- **Consumer-facing schema** (what the three question-maker apps and `Final questions`/`final`/
-  `data.json` files use): top-level array of test objects
-  (`test_id`, `subject`/`subjects`, `test_name`/`title`, `hindi_test_name`, `topics`/
-  `hindi_topics`, and either `question` + `hindi_question`, or `question_0`, `question_1`, ...
-  arrays). Each question has `question_id`, `subject`, `question`, `options` (array), `answer`
-  (the **full text** of the correct option, not a letter), and an optional `explanation`.
-- **Early "row data" / Gemini-oriented schema** (e.g. `meta.js`, `testly-data-processor` input):
-  uses `correct_answer` holding a **letter** (`"A"`–`"D"`) instead of `answer` holding option text,
-  plus extra fields like `difficulty` and `tags`.
+- **Consumer-facing schema** (what `Testly Quiz question maker v2` and `Final questions`/
+  `final`/`data.json` files use): top-level array of test objects (`test_id`, `subject`,
+  `test_name`, `hindi_test_name`, `topics`, `question` + `hindi_question`). Each question has
+  `question_id`, `subject`, `question`, `options` (array), `answer` (the **full text** of the
+  correct option, not a letter), and an optional `explanation`.
+- **Early "row data" / Gemini-oriented schema** (e.g. `Testly data processor v2` pipeline
+  outputs, `PDF scanner` exports): uses `correct_answer` holding a **letter** (`"A"`–`"D"`)
+  instead of `answer` holding option text, plus extra fields like `difficulty` and `tags`.
 
 When writing code that touches question JSON, check the specific file's shape first rather than
 assuming — a script written against one schema will silently produce wrong `answer`/
 `correct_answer` values against the other.
-
-## Images and math
-
-- Images referenced by question/option text live in each app's own `images/` folder, keyed by
-  `images/imageMap.js` (`{ key: "filename.png" }`), and referenced from JSON via the
-  `<break_point>key.png<break_point>` convention (see `Testly PYQ question maker/script.js`,
-  `renderContent()`).
-- Math is authored as KaTeX-flavored LaTeX (`$...$` inline, `$$...$$` display), rendered client-side
-  via `katex` + `auto-render` + `mhchem` loaded from CDN in `Testly PYQ question maker/index.html`.

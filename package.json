@@ -1,0 +1,10 @@
+{
+  "name": "testly-question-maker",
+  "private": true,
+  "scripts": {
+    "start": "node \"Testly Data Processor v3/PDF scanner/exam-json-tool/server.mjs\""
+  },
+  "workspaces": [
+    "Testly Data Processor v3/PDF scanner/exam-json-tool"
+  ]
+}

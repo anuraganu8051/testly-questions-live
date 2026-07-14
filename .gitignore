@@ -1,0 +1,16 @@
+# Dependencies (installed via npm, not source)
+node_modules/
+
+# Secrets / credentials
+.env
+.env.*
+service-account.json
+*.pem
+*.key
+
+# Node CLI scratch/cache files
+.translate_cache.json
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
