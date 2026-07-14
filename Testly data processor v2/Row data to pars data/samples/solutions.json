@@ -1,0 +1,1199 @@
+[
+    {
+        "q_number": 1,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Sound",
+            "Reflection of Sound",
+            "Stethoscope"
+        ],
+        "solution": "The stethoscope functions by capturing sound waves from the body and directing them through its tubing to the listener's ears. This efficient transmission relies entirely on the continuous multiple reflection of sound waves inside the tube. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 2,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Light",
+            "Reflection and Refraction",
+            "Concave Lens",
+            "Image Formation"
+        ],
+        "solution": "A concave lens is a diverging lens that spreads out incoming light rays. As a result, it always forms an image that is virtual, erect, diminished, and on the same side as the object regardless of object distance. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 3,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Electricity",
+            "Electric Field Lines",
+            "Electrostatics"
+        ],
+        "solution": "Electric field lines map the direction of the electric force in space. Because a single point in space cannot have two different directions of electric force simultaneously, these lines never intersect. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 4,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Metals and Non-metals",
+            "Physical Properties of Metals",
+            "Sonorous"
+        ],
+        "solution": "Metals possess distinct physical properties such as malleability, ductility, and high thermal conductivity. Another characteristic physical property is that they are sonorous, meaning they produce a ringing sound when struck. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 5,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Chemical Reactions and Equations",
+            "Double Displacement Reaction",
+            "Lead Iodide",
+            "Precipitation Reaction"
+        ],
+        "solution": "A double displacement reaction occurs between lead nitrate and potassium iodide in aqueous solution. The lead cations and iodide anions combine to form lead(II) iodide, which precipitates as a striking yellow solid. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 6,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Motion",
+            "Acceleration",
+            "Equations of Motion"
+        ],
+        "solution": "Acceleration is defined as the rate of change of velocity over time, given by the formula a = (v - u) / t. Substituting the given values yields an acceleration of (20 - 0) / 4 = 5 m/s². Therefore, the correct option is B."
+    },
+    {
+        "q_number": 7,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Matter in Our Surroundings",
+            "Density",
+            "Effect of Temperature"
+        ],
+        "solution": "Density is defined as mass divided by volume. When a substance is heated, its volume typically increases due to thermal expansion, causing its density to decrease proportionally. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 8,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Improvement in Food Resources",
+            "Crop Protection",
+            "Storage of Grains",
+            "Fumigation"
+        ],
+        "solution": "Fumigation involves filling an area with gaseous pesticides or fumigants to suffocate and eliminate pests. This chemical treatment protects stored food grains from being damaged or consumed by insects and rodents. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 9,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Work and Energy",
+            "Kinetic Energy",
+            "Work-Energy Theorem"
+        ],
+        "solution": "According to the work-energy theorem, the net work done on an object equals its change in kinetic energy. To bring a moving body to rest, the external work required must be exactly equal to its initial kinetic energy. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 10,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "How do Organisms Reproduce",
+            "Reproductive Health",
+            "Medical Care"
+        ],
+        "solution": "Reproductive health encompasses physical, emotional, and social well-being in relation to the reproductive system. Promoting proper health education and ensuring access to appropriate medical care are essential to maintaining it. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 11,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Fundamental Unit of Life",
+            "Cell Organelles",
+            "Smooth Endoplasmic Reticulum",
+            "Lipid Synthesis"
+        ],
+        "solution": "The Smooth Endoplasmic Reticulum (SER) lacks surface ribosomes, giving it a smooth appearance. Its primary biological function is the synthesis of essential lipids, phospholipids, and steroid hormones. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 12,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Electricity",
+            "Electric Current",
+            "Rate of Flow of Charge"
+        ],
+        "solution": "Electric current is the continuous movement of charge carriers through a conducting medium. It is formally defined and mathematically expressed as the rate of flow of electric charge over time. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 13,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Motion",
+            "Average Velocity",
+            "Displacement"
+        ],
+        "solution": "Average velocity is calculated by dividing the total net displacement by the total time taken. For a displacement of 50 m over a period of 10 seconds, the average velocity is 50 / 10 = 5 m/s. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 14,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Carbon and its Compounds",
+            "Functional Groups",
+            "Aldehyde",
+            "CHO Group"
+        ],
+        "solution": "Functional groups dictate the chemical reactivity of organic molecules. Aldehydes are characterized by a carbonyl center bonded to at least one hydrogen atom, represented by the functional group -CHO. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 15,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Carbon and its Compounds",
+            "Ethanol",
+            "Biofuel"
+        ],
+        "solution": "Certain organic alcohols undergo clean combustion to release substantial thermal energy. Ethanol is widely produced from agricultural biomass and is commonly blended with gasoline to be used as a commercial fuel additive. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 16,
+        "subject_id": "general_science",
+        "difficulty": "moderate",
+        "tags": [
+            "Chemistry",
+            "Is Matter Around Us Pure",
+            "Solutions",
+            "Homogeneous Mixture",
+            "Gaseous Solution"
+        ],
+        "solution": "A homogeneous mixture has a uniform composition throughout its volume. A mixture of oxygen and nitrogen in the air consists entirely of elemental gases blending seamlessly together into a single homogeneous phase. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 17,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Heredity and Evolution",
+            "DNA",
+            "Protein Synthesis"
+        ],
+        "solution": "Deoxyribonucleic acid (DNA) stores the genetic instructions necessary for cellular function and development. This encoded information is transcribed and translated directly to synthesize specific biological proteins. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 18,
+        "subject_id": "general_science",
+        "difficulty": "moderate",
+        "tags": [
+            "Physics",
+            "Gravitation",
+            "Buoyant Force",
+            "Archimedes Principle"
+        ],
+        "solution": "Archimedes' principle states that the buoyant force equals the weight of the fluid displaced by the submerged object. This force depends on the fluid's density, displaced volume, and gravity, making the object's own density irrelevant to the buoyant force's magnitude. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 19,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Control and Coordination",
+            "Neuron Structure",
+            "Soma",
+            "Cell Body"
+        ],
+        "solution": "A neuron consists of dendrites, an axon, and a central soma. The soma, or cell body, serves as the metabolic center of the neuron and contains the nucleus alongside the surrounding cytoplasm. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 20,
+        "subject_id": "general_science",
+        "difficulty": "moderate",
+        "tags": [
+            "Biology",
+            "How do Organisms Reproduce",
+            "Human Reproductive System",
+            "Vasectomy",
+            "Vas Deferens"
+        ],
+        "solution": "A vasectomy is a highly effective male sterilization procedure. It involves the surgical cutting and sealing of the vas deferens, safely preventing mature sperm from entering the seminal stream. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 21,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Physics",
+            "Light",
+            "Reflection and Refraction",
+            "Spherical Mirrors",
+            "Sign Convention"
+        ],
+        "solution": "The Cartesian sign convention establishes the coordinate rules for optical measurements. Any height measured vertically upwards from the principal axis is mathematically considered positive. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 22,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Carbon and its Compounds",
+            "Ethanol",
+            "Hydroxyl Group",
+            "Hydrogen Bonding"
+        ],
+        "solution": "Solubility in water often depends on a molecule's ability to form hydrogen bonds. Ethanol is highly miscible with water because the polar hydroxyl (-OH) group on its carbon chain readily forms strong hydrogen bonds with water molecules. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 23,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Chemistry",
+            "Is Matter Around Us Pure",
+            "Heterogeneous Mixture",
+            "Properties of Mixtures"
+        ],
+        "solution": "Heterogeneous mixtures consist of visibly distinct phases and lack a uniform chemical composition. Because the components are not chemically bonded, the individual constituent substances completely retain their original physical properties. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 24,
+        "subject_id": "general_science",
+        "difficulty": "moderate",
+        "tags": [
+            "Biology",
+            "Control and Coordination",
+            "Endocrine System",
+            "Adrenaline",
+            "Fight or Flight Response"
+        ],
+        "solution": "Adrenaline triggers the body's 'fight or flight' response by diverting resources to essential survival systems. It deliberately suppresses non-essential functions like digestion by restricting blood flow to the stomach, making the statement that it promotes digestion incorrect. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 25,
+        "subject_id": "general_science",
+        "difficulty": "easy",
+        "tags": [
+            "Biology",
+            "Improvement in Food Resources",
+            "Crop Protection",
+            "Biological Control",
+            "Pest Predators"
+        ],
+        "solution": "Biological pest control relies on natural ecological mechanisms rather than synthetic chemicals to manage threats. Deliberately introducing natural pest predators into an agricultural field effectively suppresses harmful insect populations organically. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 26,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Profit and Loss",
+            "Marked Price",
+            "Discount",
+            "Cost Price"
+        ],
+        "solution": "The marked price is ₹5,360, and an 8% discount brings the selling price down to 5360 * 0.92 = ₹4,931.20. Setting this selling price equal to 134% of the cost price yields a cost price of 4931.20 / 1.34 = ₹3,680. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 27,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Geometry",
+            "Quadrilateral",
+            "Angle Bisector",
+            "Ratio and Proportion"
+        ],
+        "solution": "In quadrilateral PQRS, the angle formed by the bisectors of R and S is given by STR = 180° - (R+S)/2, so R+S = 312°. The sum of P and Q must be 360° - 312° = 48°, and dividing this into the 3:5 ratio gives a difference of 12°. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 28,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Profit and Loss",
+            "Successive Profit",
+            "Cost Price Difference"
+        ],
+        "solution": "The manufacturer sells at a 20% gain for ₹840, making the original cost price 840 / 1.2 = ₹700. The shopkeeper then resells it at a 10% profit, setting the customer's cost price at 840 * 1.1 = ₹924, yielding a difference of 924 - 700 = ₹224. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 29,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Number System",
+            "Simplification",
+            "Decimals",
+            "Addition"
+        ],
+        "solution": "Arithmetic addition involves aligning decimal points and summing the column values. Combining the designated numerical terms generates a total sum reflecting the correct magnitude of the components. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 30,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Algebra",
+            "Indices and Powers",
+            "Simplification"
+        ],
+        "solution": "Using the laws of exponents, (a^m)^n = a^(mn) and a^m * a^n = a^(m+n). The expression simplifies to (2^12 * 2^10) / 2^7 = 2^22 / 2^7 = 2^15. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 31,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Partnership",
+            "Ratio of Profit",
+            "Profit Sharing"
+        ],
+        "solution": "Profit distribution in a partnership is directly proportional to each partner's capital investment ratio. Simplifying the investment amounts yields the base ratio to divide the total profit of ₹1,440, allocating Raj his fair fraction. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 32,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Time Speed and Distance",
+            "Average Speed",
+            "Round Trip"
+        ],
+        "solution": "The time taken for the initial outbound trip is calculated as distance divided by speed, equating to 150 / 60 = 2.5 hours. Subtracting this from the total 7.5 hours leaves 5 hours for the return trip, establishing the required return speed as 150 / 5 = 30 km/hr. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 33,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Arithmetic",
+            "Percentage",
+            "Fractions"
+        ],
+        "solution": "To calculate what percentage one fraction is of another, divide the first by the second and multiply by 100. Evaluating (1/20) divided by (10/100) simplifies to 0.05 / 0.10, which exactly equals 50%. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 34,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Partnership",
+            "Investment Ratio",
+            "Profit Allocation"
+        ],
+        "solution": "The profit share directly reflects the fractional investment made by each respective business partner. Prakhar's ₹2,000 share out of ₹6,700 dictates that his capital contribution must be exactly that same fraction of the total ₹33,500 investment, yielding ₹10,000. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 35,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Algebra",
+            "Problems on Ages",
+            "Linear Equations"
+        ],
+        "solution": "Let Ravi's current age be R, making his father's age 4R. Modeling the future timeline yields the equation 4R + 5 = 3(R + 5), which algebraically resolves to a present age of R = 10 years. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 36,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Time and Work",
+            "Pipes and Cisterns",
+            "Inlet and Outlet Pipes"
+        ],
+        "solution": "Combining the filling rate of 1/3 per minute and the emptying rate of -1/12 per minute results in a net tank filling rate of 1/4 per minute. Filling exactly one-fourth of the tank at this net capacity requires precisely 1 minute. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 37,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Number System",
+            "LCM and HCF",
+            "Product of Numbers"
+        ],
+        "solution": "Substituting LCM = 4 * HCF into the sum equation LCM + HCF = 140 determines the HCF as 28 and the LCM as 112. Because the product of the two numbers equals the product of their HCF and LCM, the secondary unknown number must be 28. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 38,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Algebra",
+            "Problems on Ages",
+            "Linear Equations"
+        ],
+        "solution": "Setting up the algebraic time progression based on the given ages establishes the future state equation 38 + t = 3(12 + t) - 14. Simplifying this linear relationship isolates the time variable to yield exactly 8 years. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 39,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Percentage",
+            "Number Relations"
+        ],
+        "solution": "The algebraic premise states that adding 84 to 20% of a number yields the full 100% value, indicating that 84 represents exactly 80% of the number. The full number is therefore 105, and calculating 65% of this value yields 68.25. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 40,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Algebra",
+            "Algebraic Identities",
+            "Squares"
+        ],
+        "solution": "The standard algebraic expansion of (a + 1/a)² generates a² + 1/a² + 2. Substituting the given sum of 12 squares the value to 144, and subtracting 2 directly isolates the desired expression as 142. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 41,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Trigonometry",
+            "Trigonometric Ratios",
+            "Reciprocal Relations",
+            "Secant"
+        ],
+        "solution": "The secant trigonometric function is defined fundamentally as the direct mathematical reciprocal of the cosine function. Inverting the provided cosine ratio of 5/13 systematically produces the equivalent secant ratio. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 42,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Mensuration",
+            "Cylinder",
+            "Curved Surface Area",
+            "Volume",
+            "Total Surface Area"
+        ],
+        "solution": "Dividing the cylinder's geometric volume by its curved surface area cleanly isolates the base radius parameter as 7 m. Substituting this radius and the derived height back into the total surface area formula calculates the final combined boundary area. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 43,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Profit and Loss",
+            "Discount",
+            "Successive Discounts",
+            "Ascending Order"
+        ],
+        "solution": "Evaluating the effective commercial discount percentage for each promotional scheme generates comparable normalized values. Sorting these calculated percentages mathematically from lowest to highest produces the designated ascending sequence. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 44,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Average",
+            "Weighted Average",
+            "Alligation and Mixture"
+        ],
+        "solution": "The population breakdown dictates that males constitute 58% of the group while females account for the remaining 42%. Calculating the weighted arithmetic mean using these specific percentage distributions and respective average weights yields 77.8 kg. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 45,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Percentage",
+            "Exam Qualification",
+            "Ratio and Comparison"
+        ],
+        "solution": "Assigning school X a baseline of 100 appearing candidates sets its qualified total to 80. Calculating School Y's metrics based on the given growth percentages creates a new ratio of 104 qualified against 115 appearing, evaluating to 90.4%. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 46,
+        "subject_id": "mathematics",
+        "difficulty": "hard",
+        "tags": [
+            "Mensuration",
+            "Volume and Flow Rate",
+            "Cylindrical Pipe",
+            "Rectangular Tank",
+            "Time and Work"
+        ],
+        "solution": "The required water volume is calculated by multiplying the tank's base area by the specified 0.21 m height increase to get 462 m³. Dividing this total volume by the cylindrical pipe's steady flow rate of 231 m³/hr determines the required duration of 2 hours. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 47,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Time and Work",
+            "Unitary Method",
+            "Inverse Proportion"
+        ],
+        "solution": "Using the inverse proportion principle of worker-days, the initial projected work equals the final adjusted work duration: 28 * X = 30 * (X - 5). Solving this linear algebraic equality for the initial worker count directly yields X = 75. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 48,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Simple Interest",
+            "Rate Change Effect",
+            "Principal Calculation"
+        ],
+        "solution": "An elevated interest rate of 3% applied consistently over 4 years effectively accumulates an extra 12% in simple interest against the base principal. Equating this 12% shift directly to the extra ₹960 earned dictates the principal sum must be ₹8,000. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 49,
+        "subject_id": "mathematics",
+        "difficulty": "easy",
+        "tags": [
+            "Arithmetic",
+            "Average",
+            "Average Age",
+            "Inclusion Problem"
+        ],
+        "solution": "The collective age of the 40 students is exactly 1,320 years, and expanding the group to 41 pushes the new total age to 1,394 years. Subtracting the original class sum from the new inclusive sum accurately isolates the teacher's age as 74 years. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 50,
+        "subject_id": "mathematics",
+        "difficulty": "moderate",
+        "tags": [
+            "Arithmetic",
+            "Time Speed and Distance",
+            "Trains",
+            "Platform Crossing"
+        ],
+        "solution": "The train's required crossing time equates the combined length of the train and platform divided by its constant moving speed. Structuring the algebraic relation (X + 279) / 59 = 9 correctly isolates the missing train length parameter as 252 m. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 51,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Verbal Reasoning",
+            "Blood Relations",
+            "Coded Blood Relations"
+        ],
+        "solution": "Decoding the relationship expression step by step using the provided familial rule keys maps out a distinct multi-generational tree structure. Tracing the ancestral line connecting P directly to T confirms P occupies the structural role of the father's mother. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 52,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Number Series",
+            "Arithmetic Progression",
+            "Missing Number"
+        ],
+        "solution": "Examining the mathematical progression linking the provided sequence elements identifies a uniform, constant arithmetic gap size. Continuing to add the verified step difference to the terminal sequence number accurately produces the subsequent missing integer. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 53,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Distance and Direction",
+            "Shortest Distance",
+            "Pythagoras Theorem",
+            "Direction Sense"
+        ],
+        "solution": "Plotting Shantanu's discrete navigational movements and perpendicular turns on a standard 2D coordinate grid tracks his relative displacement. Tallying his journey establishes his final location at 5 km East of his origin point, requiring a 5 km Westward return drive. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 54,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Coding-Decoding",
+            "Letter Coding",
+            "Comparison Coding"
+        ],
+        "solution": "Comparing the coded alphanumeric strings for 'CLAW' and 'FLAW' immediately isolates the common baseline elements connecting the two phrases. The solitary unique character distinguishing the second word maps perfectly to its corresponding unique leading digit. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 55,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Logical Arrangement",
+            "Sitting Arrangement",
+            "Circular Arrangement",
+            "Facing Centre"
+        ],
+        "solution": "Translating the relative positioning clues builds a concrete circular seating chart of the seven participants facing the table's center. Tracing the specified directional path from G around the completed boundary identifies exactly two sitting occupants before encountering D. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 56,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Letter Series",
+            "Alphabetical Series",
+            "Pattern Completion"
+        ],
+        "solution": "Analyzing the multi-character clusters reveals independent, parallel alphabetical step shifts governing each distinct letter position across the sequence. Projecting these confirmed forward and backward transformation gaps onto the final cluster accurately generates the ensuing UHT triad. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 57,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Test",
+            "Sequence Operations",
+            "Preceded and Followed",
+            "Conditionals"
+        ],
+        "solution": "The prompt requires finding continuous triplet substrings where a single even digit is closely bounded by an odd digit and an even digit in order. Systematically sweeping the numerical string highlights exactly four distinct occurrences meeting these strict bordering criteria. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 58,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Logical Arrangement",
+            "Sitting Arrangement",
+            "Linear Arrangement",
+            "Facing North"
+        ],
+        "solution": "Processing the linear seating constraints aligns the seven individuals precisely across the straight north-facing bench line. Evaluating the established edge constraints ensures character N securely occupies the extreme rightmost position of the completed sequence. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 59,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Analogy",
+            "Letter Analogy",
+            "Triads",
+            "Pattern Finding"
+        ],
+        "solution": "Investigating the letter swaps linking each triad illustrates a specific, repetitive character relocation shuffle applied to the baseline four-letter word. Executing this confirmed numerical reordering protocol on the target phrase generates a perfectly matching character configuration. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 60,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Mathematical Operations",
+            "Interchange of Signs",
+            "BODMAS",
+            "Simplification"
+        ],
+        "solution": "Following the explicit instructions to swap the arithmetic operators converts the initial string into a functional, reordered mathematical expression. Applying the standard BODMAS evaluation hierarchy to resolve the multiplication and subtraction steps generates the exact calculated integer. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 61,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Series",
+            "Mixed Series",
+            "Alternate Pattern"
+        ],
+        "solution": "Observing the internal spacing between consecutive elements inside the numerical series demonstrates a repetitive, repeating mathematical progression cycle. Adding the validated sequential step interval to the final existing number seamlessly predicts the missing value. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 62,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Coding-Decoding",
+            "Letter Coding",
+            "Number Coding"
+        ],
+        "solution": "Comparing the alphanumeric code blocks quickly isolates the shared foundational characters mapping to common, repeating cipher digits. Extracting the exclusive remaining alphabetical character and matching it to the solitary unassigned number solves the targeted identity query. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 63,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Verbal Reasoning",
+            "Ranking and Order",
+            "Total Number of Students"
+        ],
+        "solution": "Applying the classical positional ranking formula utilizes the subject's top and bottom placements to deduce the total population metric. Integrating the respective ranks and subtracting the single overlapping intersection securely evaluates the entire class size tally. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 64,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Syllogism",
+            "Deductive Logic",
+            "Statements and Conclusions"
+        ],
+        "solution": "Reviewing the provided categorical syllogisms establishes a rigid nested subset structure embedding all denims permanently within the shoes framework. Because the boundaries strictly overlap and completely enclose the target groups, both logical inferences naturally follow. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 65,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Logical Arrangement",
+            "Vertical Arrangement",
+            "Box Puzzle",
+            "Ordering"
+        ],
+        "solution": "Synthesizing the relative placement parameters establishes a singular, strict vertical stacking hierarchy organizing the seven different boxes. Counting the distinct physical tiers sitting securely between the target boundaries verifies the accurate containment metric. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 66,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Syllogism",
+            "Deductive Logic",
+            "Statements and Conclusions"
+        ],
+        "solution": "Analyzing the established logical constraints proves the primary category branches out to intersect two completely independent subset circles. Because the subsets only overlap with the parent boundary but not necessarily with each other, only the first logical conclusion remains consistently valid. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 67,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Logical Arrangement",
+            "Sitting Arrangement",
+            "Linear Arrangement",
+            "Positioning"
+        ],
+        "solution": "Assimilating the spacing conditions maps the seven individuals onto a linear axis to satisfy all internal spacing gaps securely. Evaluating the finalized sequence against the query requirements confirms the unique identity of the character occupying the third leftmost seat. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 68,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Word Test",
+            "Alphabetical Operations",
+            "Vowel Counting",
+            "Conditionals"
+        ],
+        "solution": "Shifting every letter in the provided word list one positional step forward accurately generates the newly encoded character groups. Scanning these freshly constructed strings specifically for the complete absence of classical vowels highlights exactly two qualifying word clusters. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 69,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Classification",
+            "Odd One Out",
+            "Letter Clusters",
+            "Alphabetical Positions"
+        ],
+        "solution": "Breaking down the alphabetical spacing spanning the letter halves exposes a consistent structural shift dictating the pairs' formation. While three blocks mirror this precise geometric offset perfectly, one specific pair deviates wildly, flagging it as the structural outlier. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 70,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Test",
+            "Sequence Operations",
+            "Preceded and Followed",
+            "Conditionals"
+        ],
+        "solution": "The analytical criteria demand spotting isolated instances where an even digit is flawlessly bordered by an even digit and an odd digit. Methodically parsing the continuous numerical string isolates specifically two unique sub-sequences fulfilling this precise pattern. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 71,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Analogy",
+            "Letter Analogy",
+            "Triads",
+            "Pattern Finding"
+        ],
+        "solution": "Deconstructing the letter shifts mapping the first triad to the subsequent groups uncovers a repeating negative displacement rule. Duplicating this validated backward alphabetical jump identically onto the remaining query strings flawlessly predicts the resultant pattern. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 72,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Mathematical Operations",
+            "Coded Operations",
+            "Substitution",
+            "BODMAS"
+        ],
+        "solution": "Swapping the assigned alphabetic markers in the string with their designated functional arithmetic operators generates a standard calculable equation. Carefully resolving the resulting expression sequentially via established BODMAS principles generates the targeted numerical integer. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 73,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Logical Reasoning",
+            "Set Analogy",
+            "Number Relations",
+            "Pattern Matching"
+        ],
+        "solution": "Assessing the inter-number relationships operating inside the sample sets confirms the third element acts strictly as the mathematical difference. Validating this foundational subtraction mechanism against the available choices successfully highlights the identical correlating operational set. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 74,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Analogy",
+            "Letter Analogy",
+            "Triads",
+            "Letter Shifting"
+        ],
+        "solution": "Deciphering the letter relocation cycle shifting the baseline word's characters proves a consistent four-step positional rotation template. Enforcing this identical reordering algorithm directly onto the other available candidate sequences pinpoints the sole logically conforming triad. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 75,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Number Test",
+            "Three-Digit Numbers",
+            "Mathematical Operations",
+            "Ordering"
+        ],
+        "solution": "Applying the query's procedural instructions involves multiplying the isolated middle digit of the second-highest number by the terminal digit of the lowest. Calculating the product of these extracted components accurately yields the designated numeric integer. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 76,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Number Series",
+            "Decreasing Series",
+            "Missing Number"
+        ],
+        "solution": "Charting the consecutive downward steps characterizing the numerical series reveals an escalating, repeating subtraction sequence utilizing even gaps. Extending this expanding deductive interval to the final term smoothly projects the subsequent expected data point. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 77,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Number Test",
+            "Ascending Order Arrangement",
+            "Unchanged Positions"
+        ],
+        "solution": "Sorting the constituent digits composing the primary numerical string ascendingly creates an entirely new structural configuration for comparative analysis. Matching the characters positionally against their original native slots verifies precisely two digits remain geographically undisturbed. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 78,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Classification",
+            "Odd One Out",
+            "Letter Clusters",
+            "Alphabetical Relations"
+        ],
+        "solution": "Scrutinizing the alphabetical jumps dictating the internal architecture of the clusters exposes a unified geometric transition rule. Because one singular cluster wildly disobeys this baseline mathematical translation gap, it is easily identified as the divergent group. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 79,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "easy",
+        "tags": [
+            "Alphanumeric Series",
+            "Letter-Number Clusters",
+            "Pattern Completion"
+        ],
+        "solution": "Evaluating the parallel progression defining the alphanumeric clusters highlights a constant, synchronized forward shift crossing both letters and digits. Executing this proven multi-variable transformation step directly upon the final cluster confidently resolves the ensuing series element. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 80,
+        "subject_id": "general_intelligence_reasoning",
+        "difficulty": "moderate",
+        "tags": [
+            "Distance and Direction",
+            "Shortest Distance",
+            "Pythagoras Theorem",
+            "Direction Sense"
+        ],
+        "solution": "Tracking the distinct geometric vector displacements mapping out the navigator's trajectory calculates a definitive end coordinate resting 14 km East. Reversing this exact relative offset to return precisely to the origin demands a continuous 14 km drive directly Westward. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 81,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Judiciary",
+            "Supreme Court Judgment",
+            "Environmental Clearance"
+        ],
+        "solution": "The Supreme Court of India exercises vital judicial oversight concerning national environmental regulations and systemic policy procedures. In May 2025, the apex court issued a significant environmental ruling declaring the controversial practice of granting retrospective environmental clearances as strictly illegal. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 82,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Defense",
+            "Military Operations",
+            "Indian Armed Forces"
+        ],
+        "solution": "The Indian Armed Forces execute highly strategic, classified counter-insurgency operations to neutralize security threats and eliminate terrorist elements. Following the tragic terror incident in Pahalgam in 2025, the military promptly launched a targeted, comprehensive combat initiative officially designated as Operation SINDOOR. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 83,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "hard",
+        "tags": [
+            "Current Affairs",
+            "Sports",
+            "Ice Hockey",
+            "IIHF World Championship"
+        ],
+        "solution": "The IIHF World Championship annually recognizes elite international hockey players displaying extraordinary skill and unmatched competitive value. At the culmination of the highly anticipated 2025 tournament, standout goaltender Leonardo Genoni was officially celebrated and awarded the prestigious MVP title. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 84,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Science and Technology",
+            "Space Program",
+            "ISRO Achievements"
+        ],
+        "solution": "ISRO continuously engineers specialized, heavy-duty industrial infrastructure to manufacture highly stable solid rocket propellants for advanced launch vehicles. In February 2025, the space agency proudly announced the successful commissioning of a colossal vertical propellant mixer boasting an unprecedented 10-tonne processing capacity. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 85,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Polity",
+            "Supreme Court Judgment",
+            "Governor Powers"
+        ],
+        "solution": "The Supreme Court serves as the ultimate constitutional arbiter, resolving crucial legislative disputes occurring between state governments and appointed gubernatorial authorities. In April 2025, the judicial bench delivered a landmark reprimand declaring the Tamil Nadu governor's extended refusal to assent to ten passed bills as unconstitutional. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 86,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Government Schemes",
+            "Environment and Ecology",
+            "MISHTI Scheme",
+            "Mangroves"
+        ],
+        "solution": "The MISHTI scheme represents a targeted national ecological initiative aimed at aggressively expanding coastal mangrove cover to protect fragile shorelines. According to environmental data released in February 2025, the state of Gujarat emerged as the leading regional administrative zone executing the highest volume of successful afforestation. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 87,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Awards and Honours",
+            "Gallantry Awards",
+            "Kirti Chakra"
+        ],
+        "solution": "The Defence Investiture Ceremony is a solemn national event hosted by the President to bestow prestigious gallantry awards upon exceptionally courageous military personnel. During Phase-I of the 2025 honors ceremony, a total of 6 brave individuals were formally conferred with the highly esteemed Kirti Chakra. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 88,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Awards and Honours",
+            "Ayurveda",
+            "National Dhanwantari Ayurveda Awards"
+        ],
+        "solution": "The Ministry of Ayush periodically honors distinguished practitioners who have made profound, lifelong contributions to the advancement of traditional Indian medicine. In 2025, the esteemed trio of Vaidya Tara Chand Sharma, Vaidya Maya Ram Uniyal, and Vaidya Sameer Govind Jamadagni were officially recognized with the National Dhanwantari Ayurveda Awards. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 89,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Banking and Finance",
+            "RBI Approvals",
+            "Payment Aggregators"
+        ],
+        "solution": "The Reserve Bank of India strictly regulates international financial transactions by issuing exclusive in-principle operational licenses to verified payment aggregators. In May 2025, the central bank granted this critical cross-border regulatory approval to digital financial entities PayPal and Worldline. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 90,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "hard",
+        "tags": [
+            "Current Affairs",
+            "Sports",
+            "Athletics",
+            "National Records",
+            "Shot Put"
+        ],
+        "solution": "Record-breaking athletic performances occurring at certified indoor sporting events highlight exceptional personal strength and refined technique. During a prominent 2025 competition, talented thrower Krishna Jayasankar established a massive new athletic milestone by launching the shot put to a remarkable distance of 16.03 m. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 91,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "International Relations",
+            "World Leaders",
+            "South Korea President"
+        ],
+        "solution": "Presidential elections in South Korea dictate vital geopolitical shifts impacting regional diplomacy and economic strategies. Following a rigorous national democratic process in June 2025, prominent political figure Yoon Suk Yeol was officially elected to serve as the nation's new executive leader. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 92,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Environment and Ecology",
+            "Pollution Reports",
+            "CREA"
+        ],
+        "solution": "The Centre for Research on Energy and Clean Air utilizes extensive satellite and terrestrial sensor data to map severe particulate matter concentrations. Evaluating the atmospheric metrics published in October 2025, the researchers identified the heavily populated Indo-Gangetic Plain as the most dangerously polluted geographical zone in India. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 93,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "hard",
+        "tags": [
+            "Current Affairs",
+            "Sports",
+            "Gymnastics",
+            "FIG Apparatus World Cup"
+        ],
+        "solution": "The FIG Apparatus World Cup is a premier international gymnastics competition hosted across varying global locations to test elite athletic prowess. The specific prestigious tournament where Indian gymnast Pranati Nayak successfully secured a bronze medal was officially hosted in the nation of Turkey. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 94,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Banking and Finance",
+            "RBI Governor",
+            "Indian Currency Notes"
+        ],
+        "solution": "The Reserve Bank of India routinely updates its circulating currency by printing fresh banknote series featuring the signature of the actively serving RBI Governor. In May 2025, the central bank officially announced the impending release of the newly signed ₹20 denomination notes within the Mahatma Gandhi (New) Series. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 95,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Books and Authors",
+            "Awards and Honours",
+            "International Booker Prize"
+        ],
+        "solution": "The International Booker Prize is globally celebrated for honoring the finest translated works of contemporary fiction published in the English language. Earning widespread critical literary acclaim in 2025, the magnificent translation of 'Heart Lamp' secured this prestigious international award for acclaimed author Banu Mushtaq. Therefore, the correct option is D."
+    },
+    {
+        "q_number": 96,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Science and Technology",
+            "Deep Ocean Mission",
+            "Samudrayaan"
+        ],
+        "solution": "Project Samudrayaan stands as India's pioneering deep-sea exploration mission designed to dispatch human researchers into extreme underwater environments. Scheduled for deployment by the end of 2026, the highly specialized 'Matsya' submersible is engineered to safely transport aquanauts down to an astonishing depth of 6,000 metres. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 97,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Defense",
+            "Indian Navy",
+            "DRDO",
+            "Combat Trials"
+        ],
+        "solution": "The Multi-Influence Ground Mine (MIGM) is a sophisticated, indigenously engineered naval weapon designed to automatically detect and neutralize hostile maritime vessels. In May 2025, the Indian Navy successfully completed rigorous joint combat deployment trials of this advanced smart mine in direct partnership with the Defense Research and Development Organisation. Therefore, the correct option is B."
+    },
+    {
+        "q_number": 98,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "hard",
+        "tags": [
+            "Current Affairs",
+            "Summits and Conferences",
+            "Maritime Security",
+            "IMSC Singapore"
+        ],
+        "solution": "The International Maritime Security Conference fosters critical diplomatic dialogue focusing on protecting crucial oceanic trade routes and ensuring cooperative naval stability. Hosted by the Republic of Singapore in May 2025, the influential global summit was officially structured around the unifying theme of 'Safe and Secure Seas'. Therefore, the correct option is A."
+    },
+    {
+        "q_number": 99,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "easy",
+        "tags": [
+            "Current Affairs",
+            "Important Days and Themes",
+            "National Doctor's Day"
+        ],
+        "solution": "National Doctor's Day is an annual observance dedicated to celebrating the tireless dedication, compassion, and critical societal contributions of medical professionals. The heartfelt, officially designated theme uniting the medical community for the 2025 celebration was the moving phrase 'Behind the Mask: Who Heals the Healers?'. Therefore, the correct option is C."
+    },
+    {
+        "q_number": 100,
+        "subject_id": "general_awareness_current_affairs",
+        "difficulty": "moderate",
+        "tags": [
+            "Current Affairs",
+            "Sports",
+            "Athletics",
+            "National Records",
+            "Steeplechase"
+        ],
+        "solution": "Track and field steeplechase events demand an extraordinary combination of sustained endurance, hurdling technique, and sheer physical speed. In 2025, elite Indian athlete Parul Chaudhary showcased a spectacularly dominant performance to successfully shatter the existing national record in the grueling 3000 m steeplechase. Therefore, the correct option is B."
+    }
+]

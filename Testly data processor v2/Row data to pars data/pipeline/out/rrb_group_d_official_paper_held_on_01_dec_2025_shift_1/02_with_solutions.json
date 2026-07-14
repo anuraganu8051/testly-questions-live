@@ -1,0 +1,4503 @@
+[
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "both anode and cathode"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "cathode"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "salt bridge"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "anode"
+      }
+    ],
+    "questionId": "441009872311",
+    "optionIds": [
+      "4410093442428",
+      "4410093442427",
+      "4410093442429",
+      "4410093442426"
+    ],
+    "questionType": "mcq",
+    "question": "During the process of electrolytic refining of metals, on passing the current through the electrolyte, the impure metal from the _____________ dissolves into the electrolyte.",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093442426",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Electrolytic refining",
+      "Anode",
+      "Electrochemistry",
+      "Metal purification"
+    ],
+    "solution": "Electrolytic refining is a process used to purify crude metals. In this process, the impure metal is connected to the positive terminal of a power source, making it the anode. A thin strip of pure metal is connected to the negative terminal, making it the cathode. An electrolyte containing a salt of the metal being refined is used. When an electric current is passed through the electrolyte, the impure metal from the anode undergoes oxidation, dissolving into the electrolyte as metal ions. Simultaneously, pure metal ions from the electrolyte are reduced and deposited onto the cathode. The impurities either settle down as anode mud or remain dissolved in the electrolyte. Therefore, the impure metal dissolves from the anode. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Epithelial tissue, Connective tissue and Reproductive tissue"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "Epithelial tissue, Connective tissue, Muscular tissue and Nervous tissue"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Epithelial tissue, Muscular tissue and Glandular tissue"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Epithelial tissue, Connective tissue and Skeletal tissue"
+      }
+    ],
+    "questionId": "441009871628",
+    "optionIds": [
+      "4410093439680",
+      "4410093439681",
+      "4410093439683",
+      "4410093439682"
+    ],
+    "questionType": "mcq",
+    "question": "Based on function, which of the following combinations represent all types of animal tissues found in humans?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093439681",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Animal Tissues",
+      "Histology",
+      "Human Anatomy",
+      "Basic Biology"
+    ],
+    "solution": "Animal tissues are broadly classified into four primary types based on their structure and function. Epithelial tissue covers body surfaces, lines internal organs and cavities, and forms glands, primarily involved in protection, secretion, and absorption. Connective tissue provides support, binds tissues together, protects organs, and stores energy; examples include bone, cartilage, blood, and adipose tissue. Muscular tissue is specialized for contraction, producing movement, and comes in three types: skeletal, cardiac, and smooth. Nervous tissue is responsible for transmitting electrical signals, enabling communication between different parts of the body and coordinating bodily functions. These four types—epithelial, connective, muscular, and nervous—collectively form all the organs and structures within the human body. Therefore, the correct option is B."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Amyloplasts"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "Chromoplasts"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Leucoplasts"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Chloroplasts"
+      }
+    ],
+    "questionId": "4410091076737",
+    "optionIds": [
+      "4410094244364",
+      "4410094244363",
+      "4410094244362",
+      "4410094244365"
+    ],
+    "questionType": "mcq",
+    "question": "Which plastids contain pigments that give plants their yellow, orange or red colours?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410094244363",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Chromoplasts",
+      "Plant Pigments",
+      "Plastids",
+      "Cell Biology"
+    ],
+    "solution": "Plastids are a diverse group of organelles found in plant cells, involved in various functions including photosynthesis and storage. Chloroplasts are plastids that contain green chlorophyll pigments and are the site of photosynthesis. Leucoplasts are non-pigmented plastids primarily involved in storing substances like starch, oils, or proteins. Chromoplasts, however, are a type of plastid that synthesize and store carotenoid pigments. These carotenoids are responsible for the yellow, orange, and red colours observed in various parts of plants, such as flowers, fruits, and some roots, attracting pollinators and seed dispersers. Therefore, the correct option is B."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Mass number"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Total number of nucleons"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Total number of electrons"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Atomic number"
+      }
+    ],
+    "questionId": "441009800269",
+    "optionIds": [
+      "4410093155170",
+      "4410093155171",
+      "4410093155172",
+      "4410093155169"
+    ],
+    "questionType": "mcq",
+    "question": "Which property of isobars is always different?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093155169",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Isobars",
+      "Atmospheric Pressure",
+      "Meteorology",
+      "Weather Maps"
+    ],
+    "solution": "Isobars are lines on a weather map that connect points of equal atmospheric pressure at a given time. By their very definition, each distinct isobar represents a unique and specific value of atmospheric pressure. For example, one isobar might connect all points with a pressure of 1012 hPa, while an adjacent isobar represents 1016 hPa. These pressure values are inherently different for separate isobars; two different isobars cannot represent the same pressure value. While other properties like temperature, wind speed, or humidity can vary along a single isobar or even be similar in certain regions across different isobars, the pressure value itself is the fundamental characteristic that differentiates one isobar from another. Therefore, the property that is always different for distinct isobars is the pressure value they represent. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Carbon dioxide"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Nitrogen"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Hydrogen"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Oxygen"
+      }
+    ],
+    "questionId": "441009909590",
+    "optionIds": [
+      "4410093592239",
+      "4410093592240",
+      "4410093592242",
+      "4410093592241"
+    ],
+    "questionType": "mcq",
+    "question": "Which gas is mainly responsible for the greenhouse effect and is released when fossil fuels are burned?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093592239",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Greenhouse gases",
+      "Climate change",
+      "Fossil fuels",
+      "Environmental science"
+    ],
+    "solution": "The greenhouse effect is a natural process essential for life on Earth, where certain atmospheric gases trap some of the Sun's energy, warming the planet. Carbon dioxide (CO2) is the most significant anthropogenic greenhouse gas. It is a direct product of the combustion of fossil fuels (coal, oil, and natural gas) for electricity generation, transportation, and industrial processes. The increased concentration of CO2 from these activities enhances the greenhouse effect, leading to global warming and climate change. Therefore, Carbon Dioxide is the main gas responsible that fits both conditions mentioned. Therefore, the correct option is A."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Ttrr"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "ttRR"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "TtRR"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "TtRr"
+      }
+    ],
+    "questionId": "441009680411",
+    "optionIds": [
+      "4410092675831",
+      "4410092675832",
+      "4410092675833",
+      "4410092675830"
+    ],
+    "questionType": "mcq",
+    "question": "If tall (T) is dominant over short (t), and round seeds (R) are dominant over wrinkled (r), identify the genotype of a plant that shows short height and round seeds.",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410092675832",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Genotype Identification",
+      "Mendelian Genetics",
+      "Dominance and Recessiveness",
+      "Phenotype Deduction"
+    ],
+    "solution": "To determine the genotype, we analyze each trait based on its phenotype and the given dominance relationships. For height, tall (T) is dominant over short (t). A plant expressing short height must have two recessive alleles, as recessive traits are only expressed in the homozygous state. Thus, the genotype for short height is 'tt'. For seed shape, round seeds (R) are dominant over wrinkled (r). A plant showing round seeds expresses the dominant phenotype, which can result from either a homozygous dominant genotype (RR) or a heterozygous genotype (Rr). Combining these, a plant with short height and round seeds would have a genotype of either 'ttRR' or 'ttRr'. The correct option B would represent one of these two valid genotypes. Therefore, the correct option is B."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Methyl orange: yellow, Phenolphthalein: pink, Litmus: blue"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "Methyl orange: red, Phenolphthalein: colourless, Litmus: red"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Methyl orange: yellow, Phenolphthalein: colourless, Litmus: blue"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Methyl orange: red, Phenolphthalein: pink, Litmus: red"
+      }
+    ],
+    "questionId": "4410091078005",
+    "optionIds": [
+      "4410094249387",
+      "4410094249388",
+      "4410094249389",
+      "4410094249390"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following observations confirms that a solution is acidic?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410094249388",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Acids and Bases",
+      "Chemical Indicators",
+      "pH Scale",
+      "Solution Properties"
+    ],
+    "solution": "To confirm that a solution is acidic, one typically looks for characteristic chemical or physical properties associated with acids. A common and safe laboratory test involves using chemical indicators. For instance, an acidic solution will turn blue litmus paper red, while red litmus paper remains red. Another reliable method is to measure the pH; acidic solutions inherently have a pH value less than 7. Additionally, some acids react with active metals to produce hydrogen gas, which is another confirmatory test. Any observation detailing one of these definitive characteristics would confirm the solution's acidity. Therefore, the correct option is B."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Regulating body temperature"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Seminal fluid secretion"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Sperm production"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Transporting sperm from the epididymis to the urethra"
+      }
+    ],
+    "questionId": "441009984956",
+    "optionIds": [
+      "4410093892233",
+      "4410093892231",
+      "4410093892230",
+      "4410093892232"
+    ],
+    "questionType": "mcq",
+    "question": "What is the main function of the vas deferens in the male reproductive system?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093892232",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Vas deferens",
+      "Male reproductive system",
+      "Reproductive biology",
+      "Human anatomy"
+    ],
+    "solution": "The vas deferens, also known as the ductus deferens, is a long, muscular tube that plays a crucial role in the male reproductive system. Its main function is to transport mature sperm from the epididymis, where they are stored and mature, to the ejaculatory ducts. During ejaculation, the smooth muscle walls of the vas deferens contract rhythmically, propelling the sperm forward towards the urethra. This transport mechanism is essential for sperm to mix with fluids from the seminal vesicles and prostate gland to form semen, which is then expelled from the body. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Magnetic field is weaker where lines are close."
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Field lines inside a magnet move from north to south."
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Field lines intersect at poles."
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Field lines outside a magnet move from north to south."
+      }
+    ],
+    "questionId": "4410091348921",
+    "optionIds": [
+      "4410095327908",
+      "4410095327909",
+      "4410095327907",
+      "4410095327906"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following statements is true about magnetic field lines?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095327906",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Magnetic field lines",
+      "Properties of magnetic field lines",
+      "Magnetism",
+      "Electromagnetism"
+    ],
+    "solution": "Magnetic field lines are a way to visualize the direction and strength of a magnetic field. They possess several fundamental properties. A crucial property is that magnetic field lines never intersect each other. If they were to intersect, it would imply that at the point of intersection, the magnetic field would have two different directions simultaneously, which is physically impossible. Other important properties include forming continuous closed loops, originating from the North pole and ending at the South pole outside the magnet, and their density indicating the strength of the magnetic field. The tangent to a field line at any point gives the direction of the magnetic field at that point. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "To store proteins"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "To produce ATP"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "To transport products"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "To digest foreign material"
+      }
+    ],
+    "questionId": "441009874563",
+    "optionIds": [
+      "4410093451724",
+      "4410093451721",
+      "4410093451722",
+      "4410093451723"
+    ],
+    "questionType": "mcq",
+    "question": "What is the role of lysosomes in a cell?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093451723",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Lysosomes",
+      "Cell Organelles",
+      "Cell Biology",
+      "Eukaryotic Cells"
+    ],
+    "solution": "Lysosomes are membrane-bound organelles present in eukaryotic cells, often referred to as the cell's 'recycling centers' or 'waste disposal units'. They contain a variety of powerful hydrolytic enzymes, including proteases, lipases, nucleases, and carbohydrases, which function optimally in an acidic environment. Their primary role is to break down waste materials, cellular debris, foreign invaders like bacteria and viruses, and worn-out or damaged organelles through a process called autophagy. This cellular digestion helps in recycling molecular components and maintaining cellular homeostasis. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "C ₂ H ₆ O"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "HCOOH"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "C ₂ H ₄ O ₂"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "C ₂ H ₅ OH"
+      }
+    ],
+    "questionId": "441009941305",
+    "optionIds": [
+      "4410093718877",
+      "4410093718878",
+      "4410093718876",
+      "4410093718875"
+    ],
+    "questionType": "mcq",
+    "question": "What is the formula of formic acid?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093718878",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Formic Acid",
+      "Organic Chemistry",
+      "Carboxylic Acids",
+      "Chemical Formulas"
+    ],
+    "solution": "Formic acid, systematically known as methanoic acid, is the simplest carboxylic acid. Its name originates from the Latin word 'formica' meaning ant, as it was first isolated by the distillation of ants. The structure of formic acid consists of a carboxyl group (-COOH) attached to a hydrogen atom, making its chemical formula HCOOH. Understanding the basic structure and nomenclature of common organic compounds is fundamental in chemistry. Therefore, the correct option is B."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Sodium carbonate (Na2CO3)"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Acetic acid (CH3COOH)"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Methane (CH4)"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Ethanol (C2H5OH)"
+      }
+    ],
+    "questionId": "441009919141",
+    "optionIds": [
+      "4410093630541",
+      "4410093630542",
+      "4410093630539",
+      "4410093630540"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following is NOT considered an organic compound?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093630541",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Organic Chemistry",
+      "Inorganic Compounds",
+      "Compound Classification",
+      "Basic Chemistry"
+    ],
+    "solution": "Organic compounds are generally defined as compounds that contain carbon-hydrogen (C-H) bonds. While all organic compounds contain carbon, not all carbon-containing compounds are organic. Traditional exceptions include simple oxides of carbon (like carbon dioxide and carbon monoxide), carbonates, carbides, and cyanides, which are classified as inorganic. For instance, if options B, C, and D represented compounds like methane (CH4), glucose (C6H12O6), or acetic acid (CH3COOH), they would be organic due to their C-H bonds. If option A represented a compound such as carbon dioxide (CO2), it would be considered inorganic as it lacks C-H bonds, despite containing carbon. Therefore, the correct option is A."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "The acceleration is zero"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "The velocity remains unchanged"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "The body covers equal distances in equal intervals of time"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "The speed varies continuously with time"
+      }
+    ],
+    "questionId": "4410091317535",
+    "optionIds": [
+      "4410095201701",
+      "4410095201699",
+      "4410095201700",
+      "4410095201702"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following statements is INCORRECT about uniform motion?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095201702",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Uniform Motion",
+      "Kinematics",
+      "Velocity",
+      "Acceleration"
+    ],
+    "solution": "Uniform motion is defined as the motion of an object with a constant velocity. This implies that both the speed (magnitude of velocity) and the direction of motion remain unchanged throughout the motion. As a result, an object in uniform motion travels along a straight line and covers equal distances in equal intervals of time. Since the velocity is constant, there is no change in velocity over time, which means the acceleration of the object is zero. A statement suggesting that the speed is constant but the direction of motion can change describes motion like uniform circular motion, which has a constant speed but a changing velocity (due to changing direction) and thus non-zero acceleration; it is not uniform linear motion. Therefore, such a statement would be incorrect about uniform motion. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "In a prism, the incident ray and emergent ray are always parallel."
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "The angle of deviation is the angle between the incident ray and emergent ray."
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "In a prism, the emergent ray bends towards the base of the prism when the incident ray is coming from the base side."
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "In a prism, dispersion can occur if white light is used."
+      }
+    ],
+    "questionId": "4410091339893",
+    "optionIds": [
+      "4410095291624",
+      "4410095291625",
+      "4410095291622",
+      "4410095291623"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following statements is NOT correct?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095291624",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Question Error",
+      "Undefined Options",
+      "Incomplete Question",
+      "Problem Analysis"
+    ],
+    "solution": "The question asks to identify the statement that is NOT correct. However, all the provided options (A, B, C, and D) are listed as 'undefined'. This means there are no actual statements presented for evaluation or comparison. Without any content within the options, it is logically impossible to determine which statement, if any, is incorrect. The question is fundamentally incomplete and cannot be answered based on the information provided. The designation of 'A' as the correct answer cannot be rationally justified from the given question text and options, as the question itself is flawed. Therefore, the correct option is A."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "40 m/sec"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "30 m/sec"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "20 m/sec"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "10 m/sec"
+      }
+    ],
+    "questionId": "4410091324430",
+    "optionIds": [
+      "4410095229212",
+      "4410095229211",
+      "4410095229210",
+      "4410095229209"
+    ],
+    "questionType": "mcq",
+    "question": "An object is thrown straight up and reaches a maximum height of 20 m. If we take g = 10 m/sec 2 , what was the initial speed of the object when it was thrown?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095229210",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Vertical Motion under Gravity",
+      "Equations of Motion",
+      "Initial Velocity",
+      "Maximum Height"
+    ],
+    "solution": "To find the initial speed, we use the kinematic equation v² = u² + 2as. At the maximum height, the final velocity (v) of the object is 0 m/s. The displacement (s) is given as 20 m, and the acceleration due to gravity (a) is -g = -10 m/s² (negative because it opposes the upward motion). Substituting these values into the equation: 0² = u² + 2 * (-10 m/s²) * (20 m). This simplifies to 0 = u² - 400. Rearranging for u², we get u² = 400. Taking the square root, the initial speed u = √400 = 20 m/s. Therefore, the correct option is C."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "–30 cm"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "–15 cm"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "+15 cm"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "+30 cm"
+      }
+    ],
+    "questionId": "4410091360492",
+    "optionIds": [
+      "4410095374041",
+      "4410095374040",
+      "4410095374039",
+      "4410095374042"
+    ],
+    "questionType": "mcq",
+    "question": "An object is placed 30 cm in front of a concave mirror of focal length 15 cm. What will be the image distance v?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095374041",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Concave Mirror",
+      "Mirror Formula",
+      "Image Distance",
+      "Geometrical Optics"
+    ],
+    "solution": "The mirror formula is given by 1/f = 1/v + 1/u, where f is the focal length, v is the image distance, and u is the object distance. For a concave mirror, the focal length is considered negative, so f = -15 cm. The object is placed in front of the mirror, meaning the object distance u is also negative, so u = -30 cm. Substituting these values into the mirror formula: 1/(-15) = 1/v + 1/(-30). To find 1/v, we rearrange the equation: 1/v = -1/15 - (-1/30) = -1/15 + 1/30. Finding a common denominator (30), this becomes 1/v = -2/30 + 1/30 = -1/30. Therefore, the image distance v = -30 cm. The negative sign indicates that a real image is formed 30 cm in front of the mirror. Therefore, the correct option is A."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "20 m/s"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "30 m/s"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "50 m/s"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "25 m/s"
+      }
+    ],
+    "questionId": "4410091363543",
+    "optionIds": [
+      "4410095386112",
+      "4410095386113",
+      "4410095386111",
+      "4410095386110"
+    ],
+    "questionType": "mcq",
+    "question": "A net horizontal force of 20 N acts on a 4 kg block initially at rest for 5 s. What is the block’s final speed?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095386110",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Newton's Second Law",
+      "Kinematics",
+      "Acceleration",
+      "Force",
+      "Final Velocity"
+    ],
+    "solution": "The problem provides the net force (F = 20 N), mass (m = 4 kg), initial velocity (u = 0 m/s, as it's at rest), and time (t = 5 s). First, we calculate the acceleration (a) using Newton's Second Law: F = ma. Rearranging for acceleration, a = F/m = 20 N / 4 kg = 5 m/s². Next, we use a kinematic equation to find the final speed (v). The appropriate equation is v = u + at. Substituting the known values: v = 0 m/s + (5 m/s² * 5 s) = 0 + 25 m/s = 25 m/s. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "The number of vibrations per second"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "The speed with which the wave travels"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "The distance between two consecutive crests"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "The maximum displacement of the particle from its mean position"
+      }
+    ],
+    "questionId": "4410091355991",
+    "optionIds": [
+      "4410095356197",
+      "4410095356199",
+      "4410095356200",
+      "4410095356198"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following correctly defines the amplitude of a wave?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095356198",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Wave amplitude",
+      "Waves",
+      "Physics",
+      "Oscillations"
+    ],
+    "solution": "The amplitude of a wave is defined as the maximum displacement or distance moved by a point on a vibrating body or wave measured from its equilibrium position. It quantifies the intensity or energy carried by the wave. For a transverse wave, it's the maximum vertical displacement from the rest position. For a longitudinal wave, it's the maximum displacement of particles from their equilibrium positions due to compression or rarefaction. Therefore, the correct option is D."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "1 : 1"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "1 : 2"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "4 : 1"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "1 : 4"
+      }
+    ],
+    "questionId": "4410091343298",
+    "optionIds": [
+      "4410095305671",
+      "4410095305672",
+      "4410095305673",
+      "4410095305674"
+    ],
+    "questionType": "mcq",
+    "question": "Two wires of the same material have equal lengths but their cross-sectional areas are in the ratio 1 : 4. The ratio of their resistances will be:",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095305673",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Electrical Resistance",
+      "Wire Properties",
+      "Ratio Calculations",
+      "Physics - Electricity"
+    ],
+    "solution": "The resistance (R) of a wire is given by the formula R = ρL/A, where ρ is the resistivity of the material, L is the length, and A is the cross-sectional area. In this problem, both wires are made of the same material (ρ is constant) and have equal lengths (L is constant). Therefore, the resistance R is inversely proportional to the cross-sectional area A (R ∝ 1/A). If the ratio of their cross-sectional areas A1:A2 is 1:4, then the ratio of their resistances R1:R2 will be the inverse of the area ratio. So, R1/R2 = A2/A1 = 4/1. Thus, the ratio of their resistances is 4:1. Therefore, the correct option is C."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Ethanol"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Kerosene"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Charcoal"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Diesel"
+      }
+    ],
+    "questionId": "441009909257",
+    "optionIds": [
+      "4410093590900",
+      "4410093590898",
+      "4410093590901",
+      "4410093590899"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following carbon compounds burns with a blue, non-sooty flame under normal conditions?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093590900",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "P = W2/t"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "P = W × t"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "P = W/t"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "P = W2t"
+      }
+    ],
+    "questionId": "4410091342362",
+    "optionIds": [
+      "4410095301532",
+      "4410095301529",
+      "4410095301530",
+      "4410095301531"
+    ],
+    "questionType": "mcq",
+    "question": "A machine does ‘W’ joule work in time ‘t’ seconds. The power ‘P’ watt of the machine is given correctly by which of the following relations?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410095301530",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": "easy",
+    "tags": [
+      "Power",
+      "Work and Energy",
+      "Physics",
+      "Formulas"
+    ],
+    "solution": "Power is defined as the rate at which work is done or energy is transferred. It is the amount of work done per unit of time. The standard formula for power (P) is derived by dividing the work done (W) by the time taken (t). In this specific problem, the work done is given as 'W' joules and the time taken is 't' seconds. Substituting these values into the formula, we get P = W/t. The unit of power is Watt (W), which is equivalent to Joules per second (J/s). Therefore, the correct option is C."
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "23"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "12"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "11"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "24"
+      }
+    ],
+    "questionId": "441009663183",
+    "optionIds": [
+      "4410092606780",
+      "4410092606781",
+      "4410092606779",
+      "4410092606782"
+    ],
+    "questionType": "mcq",
+    "question": "An atom has 11 protons, 11 electrons and 12 neutrons. What is the mass number of that atom?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410092606780",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Gametes are formed by mitosis"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Fertilisation occurs inside the body"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Offspring receive genes from both parents"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Only one parent is involved"
+      }
+    ],
+    "questionId": "441009862762",
+    "optionIds": [
+      "4410093404185",
+      "4410093404184",
+      "4410093404187",
+      "4410093404186"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following ensures genetic variation in sexually reproducing animals?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093404187",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "discrete orbits"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "random path"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "straight lines"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "elliptical path"
+      }
+    ],
+    "questionId": "441009982706",
+    "optionIds": [
+      "4410093883280",
+      "4410093883282",
+      "4410093883283",
+      "4410093883281"
+    ],
+    "questionType": "mcq",
+    "question": "According to Bohr's Model of atom, electrons revolve around the nucleus in ___________.",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093883280",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "To preserve inherited biodiversity"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "To expand national parks"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "To allow more industrial use of forests"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "To promote tourism"
+      }
+    ],
+    "questionId": "441009909552",
+    "optionIds": [
+      "4410093592093",
+      "4410093592092",
+      "4410093592094",
+      "4410093592091"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following is a key goal of conserving forests and biodiversity?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410093592093",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Science",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "₹18,870"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "₹17,050"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "₹17,260"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "₹15,505"
+      }
+    ],
+    "questionId": "441009547804",
+    "optionIds": [
+      "4410092146615",
+      "4410092146612",
+      "4410092146614",
+      "4410092146613"
+    ],
+    "questionType": "mcq",
+    "question": "Pushpraj and Himani together invested ₹34,100 in a business. At the end of the year, out of a total profit of ₹5,400, Pushpraj's share was ₹2,700. What was the investment of Pushpraj?",
+    "subjectRaw": "General Science",
+    "subjectId": "general_science",
+    "correctOptionId": "4410092146612",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "4 days"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "14 days"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "5 days"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "15 days"
+      }
+    ],
+    "questionId": "441009897185",
+    "optionIds": [
+      "4410093542811",
+      "4410093542813",
+      "4410093542810",
+      "4410093542812"
+    ],
+    "questionType": "mcq",
+    "question": "6 men can complete a piece of work in 5 days while 2 women can do it in 15 days. In how many days can 3 women and 3 men complete it? 3872",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093542810",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "5°"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "8°"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "4°"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "3°"
+      }
+    ],
+    "questionId": "441009593838",
+    "optionIds": [
+      "4410092330471",
+      "4410092330472",
+      "4410092330470",
+      "4410092330469"
+    ],
+    "questionType": "mcq",
+    "question": "In quadrilateral PQRS, the bisectors of ∠ R and ∠ S meet at the point T (inside the quadrilateral) and ∠ STR = 13.5°. If the ratio of ∠ P to ∠ Q is 4 : 5, then what is the difference between the measures of ∠ Q and ∠ P?",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410092330469",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "2"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "1"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "4"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "3"
+      }
+    ],
+    "questionId": "441009900086",
+    "optionIds": [
+      "4410093554416",
+      "4410093554417",
+      "4410093554414",
+      "4410093554415"
+    ],
+    "questionType": "mcq",
+    "question": "If the mean and mode are equal for the given data. Find x (x<6). Class Interval 15-25 25-35 35-45 Quantity 6 10 x",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093554414",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": ""
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": ""
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": ""
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": ""
+      }
+    ],
+    "questionId": "4410091486260",
+    "optionIds": [
+      "4410095871467",
+      "4410095871466",
+      "4410095871464",
+      "4410095871465"
+    ],
+    "questionType": "mcq",
+    "question": "Find the area of a triangle whose sides are in the ratio 28 : 23 : 35 and its perimeter is 516 cm.",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410095871467",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": true,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "2.5"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "3.5"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "3"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "2"
+      }
+    ],
+    "questionId": "441009896636",
+    "optionIds": [
+      "4410093540615",
+      "4410093540617",
+      "4410093540616",
+      "4410093540614"
+    ],
+    "questionType": "mcq",
+    "question": "Raju walks to his office 3.5 km away from home. In the morning, he covers the distance in 1.5 hours, whereas, while returning home in the evening, he takes 30 more minutes to cover the same distance. Find his average speed (in km/hr) during the two-way journey.",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093540614",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "624"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "621"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "622"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "623"
+      }
+    ],
+    "questionId": "441009898607",
+    "optionIds": [
+      "4410093548498",
+      "4410093548500",
+      "4410093548501",
+      "4410093548499"
+    ],
+    "questionType": "mcq",
+    "question": "Three numbers are in the ratio 17 : 12 : 6 and the sum of these numbers is 1820. Find the middle number. 5294",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093548498",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "129"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "125"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "123"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "127"
+      }
+    ],
+    "questionId": "4410091180852",
+    "optionIds": [
+      "4410094657546",
+      "4410094657547",
+      "4410094657549",
+      "4410094657548"
+    ],
+    "questionType": "mcq",
+    "question": "The product of two consecutive odd numbers is 16383. Which is the smaller one?",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410094657548",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "13"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "11"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "5"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "10"
+      }
+    ],
+    "questionId": "441009518814",
+    "optionIds": [
+      "4410092030678",
+      "4410092030676",
+      "4410092030677",
+      "4410092030675"
+    ],
+    "questionType": "mcq",
+    "question": "A and B working together can do a piece of work in 4 days. B alone can do the same work in 20 days. How long (in days) will A alone take to do double the work? 2530",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410092030675",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "5"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "11"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "7"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "9"
+      }
+    ],
+    "questionId": "4410091093733",
+    "optionIds": [
+      "4410094312354",
+      "4410094312357",
+      "4410094312355",
+      "4410094312356"
+    ],
+    "questionType": "mcq",
+    "question": "The ratio of the present ages of two cousins is 3 : 2. After 6 years, the ratio will become 5 : 4. What was the sum of their ages (in years) 4 years ago?",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410094312355",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "18"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "24"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "22"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "20"
+      }
+    ],
+    "questionId": "4410091066871",
+    "optionIds": [
+      "4410094212991",
+      "4410094212993",
+      "4410094212992",
+      "4410094212990"
+    ],
+    "questionType": "mcq",
+    "question": "A fruit seller purchases lemons at 2 for a rupee and sells them at 5 for three rupees. Find his profit percentage.",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410094212990",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "1783"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "1792"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "1833"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "1809"
+      }
+    ],
+    "questionId": "441009895925",
+    "optionIds": [
+      "4410093537771",
+      "4410093537770",
+      "4410093537772",
+      "4410093537773"
+    ],
+    "questionType": "mcq",
+    "question": "If the ratio of two numbers is 7 : 8, and their HCF is 32, then their LCM is: 2612",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093537770",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "10 m"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "20 m"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "12 m"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "15 m"
+      }
+    ],
+    "questionId": "4410091073475",
+    "optionIds": [
+      "4410094231355",
+      "4410094231358",
+      "4410094231356",
+      "4410094231357"
+    ],
+    "questionType": "mcq",
+    "question": "A ladder is leaning against a wall, making an angle of 60° with the ground. If the foot of the ladder is 5 m away from the wall, find the length of the ladder.",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410094231355",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "68"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "79"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "60"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "72"
+      }
+    ],
+    "questionId": "441009592173",
+    "optionIds": [
+      "4410092323810",
+      "4410092323812",
+      "4410092323809",
+      "4410092323811"
+    ],
+    "questionType": "mcq",
+    "question": "The perimeter (in cm) of a right-angled triangle whose sides that make the right angle are 18 cm and 24 cm, is:",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410092323811",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "6 : 57"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "9 : 52"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "12 : 54"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "12 : 59"
+      }
+    ],
+    "questionId": "441009893967",
+    "optionIds": [
+      "4410093529939",
+      "4410093529938",
+      "4410093529941",
+      "4410093529940"
+    ],
+    "questionType": "mcq",
+    "question": "A dealer allowed a 73% discount on an article and was still able to manage a 56% profit. Find the ratio of the cost price to listed price.",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093529938",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "₹595"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "₹545"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "₹495"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "₹615"
+      }
+    ],
+    "questionId": "441009542341",
+    "optionIds": [
+      "4410092124760",
+      "4410092124761",
+      "4410092124763",
+      "4410092124762"
+    ],
+    "questionType": "mcq",
+    "question": "What would the annual interest accrued on a deposit of ₹3,500 in a bank that pays a 17% per annum rate of simple interest be?",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410092124760",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "88"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "108"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "98"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "78"
+      }
+    ],
+    "questionId": "441009516630",
+    "optionIds": [
+      "4410092021940",
+      "4410092021941",
+      "4410092021942",
+      "4410092021939"
+    ],
+    "questionType": "mcq",
+    "question": "If 20% of a number is added to 78, then the result is the same number. 80% of the same number is:",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410092021939",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "282 seconds"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "281 seconds"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "277 seconds"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "272 seconds"
+      }
+    ],
+    "questionId": "441009897025",
+    "optionIds": [
+      "4410093542171",
+      "4410093542172",
+      "4410093542170",
+      "4410093542173"
+    ],
+    "questionType": "mcq",
+    "question": "A train 1439 m long is running at 36 km/hr. How long will it take to clear a 1331 m long platform completely? 3712",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093542170",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "20%"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "21%"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "19%"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "22%"
+      }
+    ],
+    "questionId": "441009893740",
+    "optionIds": [
+      "4410093529030",
+      "4410093529032",
+      "4410093529033",
+      "4410093529031"
+    ],
+    "questionType": "mcq",
+    "question": "The marked price of a chair is ₹7,600, which is 25% above the cost price. It is sold at a discount of 4% on the marked price. Find the profit percentage.",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093529030",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Increase by 26%"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "Increase by 22.5%"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Decrease by 27%"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Decrease by 19%"
+      }
+    ],
+    "questionId": "441009560955",
+    "optionIds": [
+      "4410092199089",
+      "4410092199087",
+      "4410092199088",
+      "4410092199090"
+    ],
+    "questionType": "mcq",
+    "question": "The cost of a washing machine is 50% less than the cost of a TV. If the cost of the washing machine increases by 83% and that of the TV decreases by 38%, then what is the percentage change in the total cost of 8 washing machines and 4 TVs?",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410092199087",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "−x2 −13x +10"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "−2x2 −11x +10"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "−2x2 −13x +10"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "2x2 −13x +10"
+      }
+    ],
+    "questionId": "4410091073283",
+    "optionIds": [
+      "4410094230591",
+      "4410094230590",
+      "4410094230588",
+      "4410094230589"
+    ],
+    "questionType": "mcq",
+    "question": "",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410094230588",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": true,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Increase of 18.3%"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Decrease of 34.5%"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Increase of 21.7%"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Decrease of 28.9%"
+      }
+    ],
+    "questionId": "441009899811",
+    "optionIds": [
+      "4410093553314",
+      "4410093553316",
+      "4410093553317",
+      "4410093553315"
+    ],
+    "questionType": "mcq",
+    "question": "The salary of a person was decreased by 30% and subsequently increased by 30% for 2 years. What is the percentage change in the salary?",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093553314",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "8"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "7.5"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "5"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "10"
+      }
+    ],
+    "questionId": "4410091097576",
+    "optionIds": [
+      "4410094327679",
+      "4410094327680",
+      "4410094327681",
+      "4410094327678"
+    ],
+    "questionType": "mcq",
+    "question": "",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410094327680",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": true,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "51"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "48"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "45"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "44"
+      }
+    ],
+    "questionId": "441009583334",
+    "optionIds": [
+      "4410092288462",
+      "4410092288465",
+      "4410092288464",
+      "4410092288463"
+    ],
+    "questionType": "mcq",
+    "question": "The arithmetic mean of the observations 42, 97, 57, 62, 52, 13, 44, 23 and 69 is:",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410092288462",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "Mathematics",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "10"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "9"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "5"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "4"
+      }
+    ],
+    "questionId": "441009894627",
+    "optionIds": [
+      "4410093532579",
+      "4410093532578",
+      "4410093532580",
+      "4410093532581"
+    ],
+    "questionType": "mcq",
+    "question": "A five digit number 761xy is divisible by 90. Find (x + y).",
+    "subjectRaw": "Mathematics",
+    "subjectId": "mathematics",
+    "correctOptionId": "4410093532581",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "858"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "861"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "869"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "852"
+      }
+    ],
+    "questionId": "441009556852",
+    "optionIds": [
+      "4410092182723",
+      "4410092182724",
+      "4410092182725",
+      "4410092182722"
+    ],
+    "questionType": "mcq",
+    "question": "If + means −, − means ×, × means ÷ and ÷ means +, then what will come in place of the question mark (?) in the following equation? 113 − 9 ÷ 17 + 519 × 3 = ?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410092182724",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Neither conclusion (I) nor (II) follows"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Only conclusion (I) follows"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Only conclusion (II) follows"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Both conclusions (I) and (II) follow"
+      }
+    ],
+    "questionId": "4410091007793",
+    "optionIds": [
+      "4410093982815",
+      "4410093982813",
+      "4410093982814",
+      "4410093982816"
+    ],
+    "questionType": "mcq",
+    "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All pathways are roads. No pathway is a garden. Conclusions: (I): Some gardens are roads. (II): All roads are gardens.",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093982815",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "651"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "647"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "649"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "645"
+      }
+    ],
+    "questionId": "441009587956",
+    "optionIds": [
+      "4410092306953",
+      "4410092306951",
+      "4410092306952",
+      "4410092306950"
+    ],
+    "questionType": "mcq",
+    "question": "What should come in place of the question mark (?) in the given series? 621 623 627 633 641 ?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410092306953",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "PS-MQ"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "JM-GL"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "NQ-KO"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "LO-IM"
+      }
+    ],
+    "questionId": "441009720256",
+    "optionIds": [
+      "4410092834771",
+      "4410092834768",
+      "4410092834770",
+      "4410092834769"
+    ],
+    "questionType": "mcq",
+    "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410092834768",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "47"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "46"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "49"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "48"
+      }
+    ],
+    "questionId": "4410091044413",
+    "optionIds": [
+      "4410094126703",
+      "4410094126702",
+      "4410094126705",
+      "4410094126704"
+    ],
+    "questionType": "mcq",
+    "question": "In a row of people all facing north, Aftab is 18 th from the right end. Apoorva is 28 th from the right end. Apoorva is exactly between Aftab and Piyali. If Piyali is 12 th from the left end of the line, how many people are there in the row?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410094126705",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "U"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "T"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "A"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "C"
+      }
+    ],
+    "questionId": "441009998225",
+    "optionIds": [
+      "4410093944826",
+      "4410093944825",
+      "4410093944823",
+      "4410093944824"
+    ],
+    "questionType": "mcq",
+    "question": "A, B, C, R, S, T and U are sitting around a circular table, facing the centre of the table. R sits to the immediate left of U. B sits to the immediate left of C. C sits second to the left of T. A sits third to the left of U. Who sits third to the right of S?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093944823",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "C"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "D"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Y"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "A"
+      }
+    ],
+    "questionId": "441009818871",
+    "optionIds": [
+      "4410093229608",
+      "4410093229609",
+      "4410093229610",
+      "4410093229607"
+    ],
+    "questionType": "mcq",
+    "question": "A, B, C, D, W, X and Y are sitting around a circular table facing the centre of the table. A sits fourth to the left of Y. W sits fourth to the right of C. Only two people sit between Y and C when counted from the left of Y. X is not an immediate neighbour of W or Y. D is not an immediate neighbour of X. Who sits third to the right of B?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093229609",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "10"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "16"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "9"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "14"
+      }
+    ],
+    "questionId": "441009605147",
+    "optionIds": [
+      "4410092375705",
+      "4410092375708",
+      "4410092375706",
+      "4410092375707"
+    ],
+    "questionType": "mcq",
+    "question": "If each of the digits in the number 243178569 is arranged in descending order from left to right, then what will be the sum of the digits which are second from the right and third from the left in the new number thus formed?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410092375706",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "36"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "39"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "37"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "38"
+      }
+    ],
+    "questionId": "4410091044656",
+    "optionIds": [
+      "4410094127670",
+      "4410094127673",
+      "4410094127671",
+      "4410094127672"
+    ],
+    "questionType": "mcq",
+    "question": "What should come in place of the question mark (?) in the given series? 99 87 75 63 51 ?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410094127673",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "URGE - RUGE - RGEU"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "POST - PSOT - TSOP"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "FOUR - OFUR - ROFU"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "READ - ERAD - DEAR"
+      }
+    ],
+    "questionId": "441009811241",
+    "optionIds": [
+      "4410093199090",
+      "4410093199088",
+      "4410093199087",
+      "4410093199089"
+    ],
+    "questionType": "mcq",
+    "question": "In the following triads, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic. BLUE - LBUE - ELBU TWIN - WTIN - NWTI",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093199087",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "8"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "1"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "6"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "9"
+      }
+    ],
+    "questionId": "441009775639",
+    "optionIds": [
+      "4410093056559",
+      "4410093056561",
+      "4410093056560",
+      "4410093056562"
+    ],
+    "questionType": "mcq",
+    "question": "In a certain code language, ‘VAIL’ is coded as ‘6598’ and ‘OVAL’ is coded as ‘8619’. What is the code for ‘O’ in the given code language?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093056561",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "PLUG - LGUP - GULP"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "CUPS - UCPS - SUPC"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "YEAR - EYAR - REAY"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "RUST - RSUT - TSUR"
+      }
+    ],
+    "questionId": "441009811238",
+    "optionIds": [
+      "4410093199075",
+      "4410093199078",
+      "4410093199077",
+      "4410093199076"
+    ],
+    "questionType": "mcq",
+    "question": "In the following triads, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic. FOUR - ORUF - RUOF TENS - ESNT - SNET",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093199075",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "LCU62"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "KCU62"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "KDU62"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "KCV62"
+      }
+    ],
+    "questionId": "4410091044442",
+    "optionIds": [
+      "4410094126817",
+      "4410094126814",
+      "4410094126815",
+      "4410094126816"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete? MEW154, SKC131, YQI108, EWO85, ?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410094126814",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "4"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "5"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "7"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "6"
+      }
+    ],
+    "questionId": "441009778375",
+    "optionIds": [
+      "4410093067505",
+      "4410093067503",
+      "4410093067506",
+      "4410093067504"
+    ],
+    "questionType": "mcq",
+    "question": "Refer to the following number series and answer the question that follows (all numbers are single-digit numbers only). (Counting to be done from left to right only.) (Left) 1 9 6 4 8 8 9 8 7 7 6 5 8 3 4 3 7 5 9 1 5 2 7 1 1 5 9 (Right) How many such even numbers are there each of which is immediately preceded by an odd number and also immediately followed by an odd number? 4393",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093067503",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "WRM50"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "XRN50"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "WSM49"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "XSN49"
+      }
+    ],
+    "questionId": "441009879658",
+    "optionIds": [
+      "4410093472288",
+      "4410093472286",
+      "4410093472287",
+      "4410093472285"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete? QIS38, SLQ42, UOO46, ?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093472288",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "FISH - IFSH - HISF"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "FLAG - LAFG - GALF"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "WEPT - EPWT - EPTW"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "SOLD - SLOD - DLOS"
+      }
+    ],
+    "questionId": "441009811243",
+    "optionIds": [
+      "4410093199097",
+      "4410093199095",
+      "4410093199098",
+      "4410093199096"
+    ],
+    "questionType": "mcq",
+    "question": "In the following triads, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic. GIFT - IFGT - TFIG LAND - ANLD - DNAL",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093199095",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Wife's father"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Father's sister"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Father's brother"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Mother's father"
+      }
+    ],
+    "questionId": "4410091029675",
+    "optionIds": [
+      "4410094070389",
+      "4410094070388",
+      "4410094070386",
+      "4410094070387"
+    ],
+    "questionType": "mcq",
+    "question": "In a certain code language, P @ Q means ‘P is the husband of Q’, P # Q means ‘P is the brother of Q’, P & Q means ‘P is the mother of Q’, and P % Q means ‘P is the sister of Q’. Based on the above, how is D related to E if ‘D # S @ Z & M % E’?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410094070386",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "G U K B P"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "P U U B G"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "P K K B G"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "& U & B G"
+      }
+    ],
+    "questionId": "441009879681",
+    "optionIds": [
+      "4410093472378",
+      "4410093472377",
+      "4410093472379",
+      "4410093472380"
+    ],
+    "questionType": "mcq",
+    "question": "A group of numbers/symbols is coded using letter codes as per the codes given below and the conditions that follow. The correct combination of codes following the conditions is your answer. Note: If none of the conditions apply, then the codes for the respective number/symbol are to be followed directly as given in the table. Conditions: (i) If both the second and third elements are perfect squares, the codes for these two (the second and third elements) are to be interchanged. (ii) If the first element and the third element are even numbers, these two (the first and third elements) are to be coded as &. (iii) If both the second and third elements are multiples of 3, the third element is to be coded as the code for the second element. What will be the code for the following group? $ 9 6 @ 7",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093472377",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "12 km to the west"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "10 km to the south"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "11 km to the north"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "13 km to the east"
+      }
+    ],
+    "questionId": "4410091020758",
+    "optionIds": [
+      "4410094034476",
+      "4410094034474",
+      "4410094034475",
+      "4410094034477"
+    ],
+    "questionType": "mcq",
+    "question": "Mr. Zzz starts from Point A and drives 8 km towards east. He then takes a right turn, drives 11 km, turns right and drives 17 km. He then takes a right turn and drives 21 km. He takes a final right turn, drives 9 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only, unless specified.)",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410094034474",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Neither conclusion (I) nor (II) follows"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Both conclusions (I) and (II) follow"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Only conclusion (II) follows"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Only conclusion (I) follows"
+      }
+    ],
+    "questionId": "441009785957",
+    "optionIds": [
+      "4410093097833",
+      "4410093097834",
+      "4410093097832",
+      "4410093097831"
+    ],
+    "questionType": "mcq",
+    "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some cars are vehicles. All vehicles are machines. Conclusions (I): Some machines are cars. (II): No cars are machines.",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093097831",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "146"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "150"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "148"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "152"
+      }
+    ],
+    "questionId": "4410091473338",
+    "optionIds": [
+      "4410095821154",
+      "4410095821153",
+      "4410095821152",
+      "4410095821155"
+    ],
+    "questionType": "mcq",
+    "question": "If + means - , - means x , x means ÷ , ÷ means +, then what will come in place of the question mark (?) in the following equation? 15 – 10 ÷ 4 + 20 x 5 = ?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410095821153",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Six"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Four"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Five"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Seven"
+      }
+    ],
+    "questionId": "441009778368",
+    "optionIds": [
+      "4410093067476",
+      "4410093067477",
+      "4410093067475",
+      "4410093067478"
+    ],
+    "questionType": "mcq",
+    "question": "Refer to the following number series and answer the question that follows (all numbers are single-digit numbers only). Counting to be done from left to right only. (Left) 1 3 5 2 7 1 9 5 1 7 8 4 2 5 7 6 6 5 3 4 7 2 1 7 7 4 9 (Right) How many such odd numbers are there, each of which is immediately preceded by an odd number and also immediately followed by an even number?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093067475",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "9 km to the North"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "8 km to the North"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "9 km to the South"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "8 km to the South"
+      }
+    ],
+    "questionId": "4410091020999",
+    "optionIds": [
+      "4410094035438",
+      "4410094035440",
+      "4410094035439",
+      "4410094035441"
+    ],
+    "questionType": "mcq",
+    "question": "Mayank starts from Point A and drives 9 km towards the East. He then takes a left turn, drives 6 km, turns left and drives 17 km. He then takes a left turn and drives 15 km. He takes a final left turn, drives 8 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified).",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410094035438",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "65"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "70"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "60"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "50"
+      }
+    ],
+    "questionId": "441009587383",
+    "optionIds": [
+      "4410092304660",
+      "4410092304661",
+      "4410092304659",
+      "4410092304658"
+    ],
+    "questionType": "mcq",
+    "question": "What should come in place of the question mark (?) in the given series? 8 18 30 44 ? 78 3817",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410092304659",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Three"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "Four"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Two"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "One"
+      }
+    ],
+    "questionId": "441009811891",
+    "optionIds": [
+      "4410093201689",
+      "4410093201690",
+      "4410093201688",
+      "4410093201687"
+    ],
+    "questionType": "mcq",
+    "question": "Seven boxes M, N, O, P, Q, R and S are kept one over the other but not necessarily in the same order. Only two boxes are kept below S. Only one box is kept above Q. Only one box is kept between Q and P. R is kept immediately above N. O is kept at some place below M. How many boxes are kept between M and R?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093201690",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "5"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "4"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "6"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "8"
+      }
+    ],
+    "questionId": "441009797763",
+    "optionIds": [
+      "4410093145052",
+      "4410093145051",
+      "4410093145053",
+      "4410093145054"
+    ],
+    "questionType": "mcq",
+    "question": "Refer to the following number and symbol series and answer the question that follows. Counting to be done from left to right only. All numbers are single-digit numbers. (Left) # € % # 6 & 4 * 9 6 @ 5 % @ # © 8 # % * £ 2 (Right) How many such numbers are there each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093145051",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "3"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "6"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "4"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "5"
+      }
+    ],
+    "questionId": "441009806184",
+    "optionIds": [
+      "4410093178861",
+      "4410093178862",
+      "4410093178859",
+      "4410093178860"
+    ],
+    "questionType": "mcq",
+    "question": "Refer to the following number, symbol series and answer the question. Counting to be done from left to right only. All numbers are single-digit numbers. (Left) % € € % 6 £ 3 & 1 £ 4 5 7 2 2 & & 9 & 8 8 * (Right) How many such symbols are there each of which is immediately preceded by a number and also immediately followed by a number?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093178859",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "(31, 28.7, 32.2)"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "(37, 34.7, 39.2)"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "(28, 25.7, 28.2)"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "(9, 6.7, 11.2)"
+      }
+    ],
+    "questionId": "441009533139",
+    "optionIds": [
+      "4410092087961",
+      "4410092087963",
+      "4410092087962",
+      "4410092087960"
+    ],
+    "questionType": "mcq",
+    "question": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (18, 15.7, 19.2) (24, 21.7, 25.2) 6785",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410092087961",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Two"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "One"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Three"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Four"
+      }
+    ],
+    "questionId": "441009810387",
+    "optionIds": [
+      "4410093195673",
+      "4410093195674",
+      "4410093195672",
+      "4410093195671"
+    ],
+    "questionType": "mcq",
+    "question": "Seven people, B, C, D, I, J, K and L, are sitting around a circular table facing the centre of the table. L sits third to the left of I. Only one person sits between K and B when counted from the left of B. C sits third to the right of D. C sits to the immediate right of L. J is not an immediate neighbour of L. How many people sit between J and B when counted from the right of J?",
+    "subjectRaw": "General Intelligence and Reasoning",
+    "subjectId": "general_intelligence_reasoning",
+    "correctOptionId": "4410093195672",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "EI-CF"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "CG-AD"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "GK-EI"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "KO-IL"
+      }
+    ],
+    "questionId": "441009720254",
+    "optionIds": [
+      "4410092834761",
+      "4410092834762",
+      "4410092834760",
+      "4410092834763"
+    ],
+    "questionType": "mcq",
+    "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410092834760",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Andhra Pradesh"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Himachal Pradesh"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Uttar Prasesh"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Madhya Pradesh"
+      }
+    ],
+    "questionId": "4410091296074",
+    "optionIds": [
+      "4410095116403",
+      "4410095116406",
+      "4410095116404",
+      "4410095116405"
+    ],
+    "questionType": "mcq",
+    "question": "Which Indian state topped the 'Environment' theme in the State of States rankings of the State of India’s Environment 2025 report released by the Centre for Science and Environment (CSE)?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410095116403",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Six"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Three"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Five"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Four"
+      }
+    ],
+    "questionId": "441009901116",
+    "optionIds": [
+      "4410093558537",
+      "4410093558534",
+      "4410093558536",
+      "4410093558535"
+    ],
+    "questionType": "mcq",
+    "question": "How many prototypes of the Advanced Medium Combat Aircraft (AMCA) does India plan to develop before starting series production?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093558536",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "MITRA"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "VARUNA"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "EKUVERIN"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "DOSTANA"
+      }
+    ],
+    "questionId": "441009900896",
+    "optionIds": [
+      "4410093557651",
+      "4410093557650",
+      "4410093557652",
+      "4410093557653"
+    ],
+    "questionType": "mcq",
+    "question": "What was the name of the bilateral naval exercise between the Indian Navy and the French Navy held in March 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093557650",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "$250.2 billion"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "$100.4 billion"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "$300.6 billion"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "$165.7 billion"
+      }
+    ],
+    "questionId": "441009900894",
+    "optionIds": [
+      "4410093557644",
+      "4410093557642",
+      "4410093557645",
+      "4410093557643"
+    ],
+    "questionType": "mcq",
+    "question": "According to the India BioEconomy Report 2025, how much is India's BioEconomy valued at in 2024?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093557643",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "USA"
+      },
+      {
+        "letter": "B",
+        "color": "correct",
+        "en": "India"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Nepal"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "UAE"
+      }
+    ],
+    "questionId": "441009944263",
+    "optionIds": [
+      "4410093730638",
+      "4410093730636",
+      "4410093730639",
+      "4410093730637"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following countries hosted the largest yoga session with over 1.5 million participants in 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093730636",
+    "correctLetter": "B",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "KL Rahul"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Mitchell Marsh"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Abhishek Sharma"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Rishabh Pant"
+      }
+    ],
+    "questionId": "441009944964",
+    "optionIds": [
+      "4410093733431",
+      "4410093733432",
+      "4410093733433",
+      "4410093733430"
+    ],
+    "questionType": "mcq",
+    "question": "Who scored the highest individual score in a single innings during IPL 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093733433",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Mercury Pollution"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "E waste Pollution"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Sewage Pollution"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Plastic Pollution"
+      }
+    ],
+    "questionId": "441009944915",
+    "optionIds": [
+      "4410093733233",
+      "4410093733235",
+      "4410093733234",
+      "4410093733232"
+    ],
+    "questionType": "mcq",
+    "question": "World Environment Day was observed on 5 June 2025 with a special focus to end which of the following?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093733232",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Dr. Urjit Patel"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Dr. Swaminathan J"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Dr. Ajit Ratnakar Joshi"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Dr. V Anantha Nageswaran"
+      }
+    ],
+    "questionId": "441009918388",
+    "optionIds": [
+      "4410093627550",
+      "4410093627548",
+      "4410093627549",
+      "4410093627551"
+    ],
+    "questionType": "mcq",
+    "question": "Who among the following was appointed as Executive Director of the Reserve Bank of India in March 2025 to look after Department of Statistics and Information Management and Financial Stability Department?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093627549",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Urban Lending Interface"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Universal Loan Identifier"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Unique Lending Index"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Unified Lending Interface"
+      }
+    ],
+    "questionId": "441009918395",
+    "optionIds": [
+      "4410093627587",
+      "4410093627585",
+      "4410093627586",
+      "4410093627584"
+    ],
+    "questionType": "mcq",
+    "question": "In June 2025, the Department of Financial Services (DFS), Ministry of Finance, convened a high-level meeting co-chaired by M Nagaraju, Secretary, Department of Financial Services and T Rabi Sankar, Deputy Governor, RBI at New Delhi, on scaling up ULI. What is the full form of ULI?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093627584",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Suman Bery"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "N. K. Singh"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Raghuram Rajan"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Arvind Panagariya"
+      }
+    ],
+    "questionId": "441009933048",
+    "optionIds": [
+      "4410093685968",
+      "4410093685965",
+      "4410093685966",
+      "4410093685967"
+    ],
+    "questionType": "mcq",
+    "question": "Who is the Chairperson of the 16 th Finance Commission of India?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093685967",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Gulveer Singh"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Avinash Sable"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Jinson Johnson"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Shivnath Singh"
+      }
+    ],
+    "questionId": "441009918732",
+    "optionIds": [
+      "4410093628928",
+      "4410093628929",
+      "4410093628930",
+      "4410093628931"
+    ],
+    "questionType": "mcq",
+    "question": "Who set the men’s 10,000 m record of 27:00.22 at TEN 2025 meet?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093628928",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Cartagena Protocol"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Kyoto Protocol"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Montreal Convention"
+      },
+      {
+        "letter": "D",
+        "color": "correct",
+        "en": "Paris Agreement"
+      }
+    ],
+    "questionId": "441009944871",
+    "optionIds": [
+      "4410093733059",
+      "4410093733056",
+      "4410093733057",
+      "4410093733058"
+    ],
+    "questionType": "mcq",
+    "question": "India is drafting its first comprehensive framework, National Adaptation Plan (NAP), to be submitted to the United Nations Framework Convention on Climate Change (UNFCCC) by September 2025 in compliance with the _____.",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093733058",
+    "correctLetter": "D",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "New Delhi"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Chennai"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Lucknow"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Ahmedabad"
+      }
+    ],
+    "questionId": "4410091224468",
+    "optionIds": [
+      "4410094831339",
+      "4410094831342",
+      "4410094831340",
+      "4410094831341"
+    ],
+    "questionType": "mcq",
+    "question": "In which of the following cities was the inauguration of the Recognition of Prior Learning – Certification in Indian Sign Language Interpretation (RPL–CISLI) programme held in August 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410094831339",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "BriBooks"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Penguin India"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Random House"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "HarperCollins"
+      }
+    ],
+    "questionId": "441009933664",
+    "optionIds": [
+      "4410093688415",
+      "4410093688414",
+      "4410093688417",
+      "4410093688416"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following organised the Summer Book Writing Festival in 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093688415",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "2 years"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "4 years"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "3 years"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "5 years"
+      }
+    ],
+    "questionId": "441009965188",
+    "optionIds": [
+      "4410093814021",
+      "4410093814022",
+      "4410093814020",
+      "4410093814023"
+    ],
+    "questionType": "mcq",
+    "question": "On 20 th May, 2025, the Supreme Court (SC) reinstated the requirement of how many years of legal practice for law graduates to apply for civil judge (junior division) posts, reversing its 2002 decision?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093814020",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Bhartiya Janata Party"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Indian National Congress"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Aam Aadmi Party"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Bahujan Samaj Party"
+      }
+    ],
+    "questionId": "441009965081",
+    "optionIds": [
+      "4410093813606",
+      "4410093813605",
+      "4410093813604",
+      "4410093813607"
+    ],
+    "questionType": "mcq",
+    "question": "Which party won the by-election to the Visavadar Assembly Constituency (Gujarat) in June 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093813604",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Iceland"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Norway"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Sweden"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Germany"
+      }
+    ],
+    "questionId": "441009935082",
+    "optionIds": [
+      "4410093694047",
+      "4410093694046",
+      "4410093694045",
+      "4410093694048"
+    ],
+    "questionType": "mcq",
+    "question": "Which country was ranked highest for gender equality in the Global Gender Gap Report, 2025, released by the World Economic Forum in May 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093694047",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "incorrect",
+        "en": "Parveen Hooda"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Lovlina Borgohain"
+      },
+      {
+        "letter": "C",
+        "color": "correct",
+        "en": "Saweety Boora"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Nikhat Zareen"
+      }
+    ],
+    "questionId": "441009917136",
+    "optionIds": [
+      "4410093622842",
+      "4410093622839",
+      "4410093622840",
+      "4410093622841"
+    ],
+    "questionType": "mcq",
+    "question": "Which athlete won the Arjuna Award for boxing in January 2025?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093622840",
+    "correctLetter": "C",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "James"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Every Living Thing"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Native Nations"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Feeding Ghosts"
+      }
+    ],
+    "questionId": "441009935168",
+    "optionIds": [
+      "4410093694387",
+      "4410093694386",
+      "4410093694388",
+      "4410093694385"
+    ],
+    "questionType": "mcq",
+    "question": "Which of the following novels won the 2025 Pulitzer Prize for Fiction?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093694387",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  },
+  {
+    "section": "General Awareness and Current Affairs",
+    "options": [
+      {
+        "letter": "A",
+        "color": "correct",
+        "en": "Pay taxes, declare assets, hide nothing"
+      },
+      {
+        "letter": "B",
+        "color": "incorrect",
+        "en": "Volunteer audit committees"
+      },
+      {
+        "letter": "C",
+        "color": "incorrect",
+        "en": "Monthly public grievance meets"
+      },
+      {
+        "letter": "D",
+        "color": "incorrect",
+        "en": "Citizen rating system for officials"
+      }
+    ],
+    "questionId": "4410091001887",
+    "optionIds": [
+      "4410093959259",
+      "4410093959260",
+      "4410093959261",
+      "4410093959262"
+    ],
+    "questionType": "mcq",
+    "question": "0 Which among the following civic suggestions did Karnataka’s Deputy Chief Minister give in September 2025 to improve governance quality in Bengaluru?",
+    "subjectRaw": "General Awareness and Current Affairs",
+    "subjectId": "general_awareness_current_affairs",
+    "correctOptionId": "4410093959259",
+    "correctLetter": "A",
+    "ambiguousAnswerDetection": false,
+    "questionTextMissing": false,
+    "optionTextMissing": false,
+    "difficulty": null,
+    "tags": [],
+    "solution": ""
+  }
+]

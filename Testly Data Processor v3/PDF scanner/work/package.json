@@ -1,0 +1,1 @@
+{"name":"pdf-work","version":"1.0.0","type":"module","private":true,"dependencies":{"mupdf":"^1.28.0","pngjs":"^7.0.0","tesseract.js":"^7.0.0"}}

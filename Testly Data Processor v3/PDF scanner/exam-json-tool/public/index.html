@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bilingual Exam PDF → JSON</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Bilingual Exam&nbsp;PDF&nbsp;→&nbsp;JSON</h1>
+    <p class="tag">Offline OCR · colour-based answer key · English↔Hindi auto-match. Nothing leaves your machine.</p>
+    <nav class="toolnav">
+      <a href="step1-scrape.html">Step 1 · Raw data → JSON (manual scraping)</a>
+      <a href="stepn-json-mixer.html">Step N · JSON mixer (manual merge)</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- STEP 1: INPUT -->
+    <section id="step-input" class="card">
+      <h2>1&nbsp;·&nbsp;Load the two PDFs</h2>
+      <div class="drops">
+        <label class="drop" id="drop-en">
+          <input type="file" id="file-en" accept="application/pdf" hidden />
+          <span class="drop-title">English PDF</span>
+          <span class="drop-name" id="name-en">click or drop file…</span>
+        </label>
+        <label class="drop" id="drop-hi">
+          <input type="file" id="file-hi" accept="application/pdf" hidden />
+          <span class="drop-title">Hindi PDF</span>
+          <span class="drop-name" id="name-hi">click or drop file…</span>
+        </label>
+      </div>
+
+      <div class="jsons">
+        <label class="jsonbox">
+          <span class="drop-title">English questions JSON <small>(optional — paste)</small></span>
+          <textarea id="json-en" class="json-input" spellcheck="false" placeholder="Paste the English questions JSON array here. Its question/option text is used instead of the PDF's; the PDF is still read for the correct-answer colour and Question IDs."></textarea>
+        </label>
+        <label class="jsonbox">
+          <span class="drop-title">Hindi questions JSON <small>(optional — paste)</small></span>
+          <textarea id="json-hi" class="json-input" spellcheck="false" placeholder="Paste the Hindi questions JSON array here, in Hindi-PDF order. Its text is used instead of the PDF's; questions are matched to English by the PDF's Question ID."></textarea>
+        </label>
+      </div>
+
+      <details class="opts">
+        <summary>Options</summary>
+        <div class="opts-grid">
+          <label>Render DPI (200 is the sweet spot; 150–250 range)
+            <input type="number" id="opt-dpi" value="200" min="120" max="400" step="10" />
+          </label>
+          <label>English OCR langs
+            <input type="text" id="opt-lang-en" value="eng" />
+          </label>
+          <label>Hindi OCR langs
+            <input type="text" id="opt-lang-hi" value="hin+eng" />
+          </label>
+          <label class="chk"><input type="checkbox" id="opt-best" /> High-accuracy models (slower; run <code>npm run setup:best</code> first)</label>
+          <label class="chk"><input type="checkbox" id="opt-single" /> Single language (extract one PDF only)</label>
+        </div>
+      </details>
+
+      <button id="btn-run" class="primary" disabled>Extract &amp; Match</button>
+      <div id="progress" class="progress hidden"></div>
+    </section>
+
+    <!-- STEP 2: REVIEW -->
+    <section id="step-review" class="card hidden">
+      <div id="restored-banner" class="banner hidden"></div>
+      <div class="review-head">
+        <h2>2&nbsp;·&nbsp;Review &amp; fix <span id="save-status" class="save-status"></span></h2>
+        <div id="stats" class="stats"></div>
+        <div class="review-controls">
+          <button id="btn-boost" title="Translate Hindi locally to match the remaining questions (one-time model download)">✨ AI-match unmatched</button>
+          <button id="btn-undo" title="Restore the last deleted question(s)" disabled>↩ Undo delete</button>
+          <label class="chk"><input type="checkbox" id="opt-showpdf" /> Show source PDF</label>
+          <label class="chk hidden" id="pdf-zoom-wrap">zoom <input type="range" id="pdf-zoom" min="0.4" max="3.5" step="0.05" value="1" /><span class="hint">◄ both side-by-side · zoom in ►</span></label>
+          <label class="chk"><input type="checkbox" id="filter-review" /> Only items needing review</label>
+          <input type="search" id="search" placeholder="filter by text…" />
+        </div>
+      </div>
+      <div id="rows" class="rows"></div>
+      <div id="unmatched-hi" class="pool"></div>
+    </section>
+
+    <!-- STEP 3: EXAM INFO -->
+    <section id="step-examinfo" class="card hidden">
+      <div class="review-head">
+        <h2>3&nbsp;·&nbsp;Exam info</h2>
+        <div class="review-controls">
+          <button id="btn-recalc" title="Recompute total questions, subjects and difficulty from the current questions">↻ Recalculate from questions</button>
+        </div>
+      </div>
+      <p class="hint">Auto-filled from the question <code>id</code> and the PDF. Edit anything that needs fixing — the export below updates live.</p>
+      <div id="examinfo-form" class="examinfo-form"></div>
+    </section>
+
+    <!-- STEP 4: EXPORT -->
+    <section id="step-export" class="card hidden">
+      <h2>4&nbsp;·&nbsp;Export</h2>
+      <div class="folder-row" id="folder-row">
+        <span class="hint">Save folder: <b id="folder-name">not set — you'll pick it on first export</b></span>
+        <button id="btn-folder" title="Pick a different folder to hold FINAL READY FILE">📁 Change…</button>
+      </div>
+      <div class="export-btns">
+        <button id="btn-json" class="primary" title="Saves into FINAL READY FILE / <exam name> / <english-pdf-name>.json — you'll be asked once to pick the folder that holds FINAL READY FILE">Download JSON (exam format)</button>
+        <button id="btn-json-en">English only</button>
+        <button id="btn-json-en-raw" class="hidden" title="Your uploaded JSON schema, unchanged, with correct_answer filled in from the PDF scan">English (your JSON schema)</button>
+        <button id="btn-json-hi">Hindi only</button>
+        <button id="btn-copy">Copy JSON</button>
+        <button id="btn-finish" class="danger" title="Download first, then finish: clears the auto-saved session so next time starts fresh">✓ Finish &amp; clear</button>
+      </div>
+      <div id="export-msg" class="hint export-msg"></div>
+      <textarea id="preview" class="preview" readonly spellcheck="false"></textarea>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

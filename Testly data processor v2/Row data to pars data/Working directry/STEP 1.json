@@ -2,844 +2,437 @@
     {
         "q_number": 1,
         "q_order": 1,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q1",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q1",
         "question_type": "mcq",
-        "subject_id": "general_science",
-        "question": "Oxidation is defined as:",
+        "question": "What advantage does asexual reproduction provide in a stable environment?",
         "options": [
-            "loss of protons",
-            "gain of neutrons",
-            "loss of electrons",
-            "gain of electrons"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Wave Mechanics",
-            "Sound Waves Characteristics",
-            "Frequency and Pitch"
+            "Adaptation to new environment",
+            "Genetic variation",
+            "Sexual diversity",
+            "Rapid and identical reproduction"
         ]
     },
     {
         "q_number": 2,
         "q_order": 2,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q2",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q2",
         "question_type": "mcq",
-        "subject_id": "general_science",
-        "question": "On which of the following does resistivity of a material depend?",
+        "question": "Which of the following statements is/are correct regarding the female reproductive\nsystem?\nStatement A: The egg is carried from the ovary to the womb through a thin oviduct or\nfallopian tube.\nStatement B: The uterus opens into the vagina through the cervix.",
         "options": [
-            "Nature of the material",
-            "Current passing through it",
-            "Shape of the conductor",
-            "Length and area of the conductor"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Light Reflection and Refraction",
-            "Spherical Lenses",
-            "Convex Lens Power"
+            "Neither statement A nor B",
+            "Only statement A",
+            "Both statement A and B",
+            "Only statement B"
         ]
     },
     {
         "q_number": 3,
         "q_order": 3,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q3",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q3",
         "question_type": "mcq",
-        "subject_id": "general_science",
-        "question": "Which of the following statement is true regarding big dams and flood control?",
+        "question": "Truck and motorbus tyres are designed to be much wider than car tyres, while cutting\ntools and nails are designed with sharp, small tips. This contrast in design illustrates\nthe principle that ___________.",
         "options": [
-            "Big dams can help in flood control by regulating river flow.",
-            "Big dams are never used for flood control.",
-            "Big dams completely eliminate the possibility of floods.",
-            "Big dams do not increase the risk of floods."
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Magnetic Effects of Electric Current",
-            "Fleming's Left-Hand Rule",
-            "Electric Motor Principle"
+            "larger thrust always results in lower pressure",
+            "thrust is directly proportional to the area of contact",
+            "pressure is inversely proportional to the mass of the object",
+            "the same thrust acting on a smaller area exerts a larger pressure"
         ]
     },
     {
         "q_number": 4,
         "q_order": 4,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q4",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q4",
         "question_type": "mcq",
-        "subject_id": "general_science",
-        "question": "Which of the following is the chemical formula of fullerene carbon allotropes?",
+        "question": "Select the correct function of the smooth endoplasmic reticulum.",
         "options": [
-            "C60",
-            "C6",
-            "C0",
-            "C"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Work, Power and Energy",
-            "Kinetic Energy Formula Relations"
+            "Carbohydrate synthesis",
+            "Lipid synthesis",
+            "Protein synthesis",
+            "Nucleic acid synthesis\nTest Date 02/02/2026\nTest Time 9:00 AM - 10:30 AM\nSubject RRB Level 01 Stage I\n* Note\nCorrect Answer will carry 1 mark per Question.\nIncorrect Answer will carry 1/3 Negative mark per Question.\n1. Options shown in green color with a tick icon are correct.\n2. Chosen option on the right of the question indicates the option selected by the candidate."
         ]
     },
     {
         "q_number": 5,
         "q_order": 5,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q5",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q5",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "A body of mass 2 kg is moving with a speed of 3 m/s. Its kinetic energy is _________.",
+        "question": "From the given alternatives, select the correct statement related to garbage from a\ngeneral household.",
         "options": [
-            "18 J",
-            "9 J",
-            "3 J",
-            "6 J"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Chemistry",
-            "Is Matter Around Us Pure",
-            "Solutions and Mixtures",
-            "Stability of Solutions"
+            "Safe disposal of garbage is not mandatory.",
+            "Entire garbage is non-biodegradable.",
+            "Garbage contains both biodegradable and non-biodegradable components.",
+            "Entire garbage is biodegradable."
         ]
     },
     {
         "q_number": 6,
         "q_order": 6,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q6",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q6",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Where is the embryo implanted after fertilisation in the human female body under normal conditions?",
+        "question": "Which of the following best illustrates Newton’s Third Law of Motion?",
         "options": [
-            "Uterus lining",
-            "Oviduct",
-            "Ovary",
-            "Cervix"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Chemistry",
-            "Carbon and its Compounds",
-            "Combustion of Hydrocarbons"
+            "A ball falling under gravity.",
+            "A rocket propelling upward by expelling gases downward.",
+            "A car accelerating on a road due to engine power.",
+            "A pendulum oscillating back and forth."
         ]
     },
     {
         "q_number": 7,
         "q_order": 7,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q7",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q7",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following is a diatomic molecule formed by a non-metallic element?",
+        "question": "What is the transfer of pollen grain from one flower to another flower called?",
         "options": [
-            "He",
-            "Mg",
-            "O₂",
-            "Na"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Chemistry",
-            "Chemical Reactions and Equations",
-            "Balancing Chemical Equations"
+            "Self pollination",
+            "Auto pollination",
+            "Autogamy",
+            "Cross pollination"
         ]
     },
     {
         "q_number": 8,
         "q_order": 8,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q8",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q8",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following statements best explains why isotopes of an element have identical chemical properties but different physical properties?",
+        "question": "Sodium hydroxide is prepared by passing electricity through an aqueous solution of\nsodium chloride. The process is called:",
         "options": [
-            "Isotopes have the same atomic number but differ in their number of neutrons, which affects physical properties like mass.",
-            "Isotopes have completely different atomic structures, affecting both their physical and chemical properties.",
-            "Isotopes differ in the number of protons, leading to different behaviours in chemical reactions.",
-            "Isotopes have the same number of protons and neutrons but different numbers of electrons."
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Laws of Motion",
-            "Newton's First Law",
-            "Inertia of Motion"
+            "Dow’s",
+            "Born Haber",
+            "Chlor-alkali",
+            "Hall-Héroult"
         ]
     },
     {
         "q_number": 9,
         "q_order": 9,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q9",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q9",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following statements is correct about acceleration due to gravity?",
+        "question": "The distance between the optical centre of a lens and its principal focus is called\n________.",
         "options": [
-            "It increases as we go inside the Earth",
-            "It decreases with altitude",
-            "It is the same everywhere on Earth",
-            "It remains constant with depth"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Plant Reproduction",
-            "Vegetative Propagation",
-            "Root Modifications"
+            "magnification",
+            "focal length",
+            "radius of curvature",
+            "aperture"
         ]
     },
     {
         "q_number": 10,
         "q_order": 10,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q10",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q10",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following organs is present in chest cavity?",
+        "question": "Which of the following hydrocarbons are organic compounds with elements\n__________?",
         "options": [
-            "Pharynx",
-            "Pancreas",
-            "Lungs",
-            "Liver"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Genetics and Evolution",
-            "Importance of Variation"
+            "both hydrogen and carbon",
+            "Carbon",
+            "Oxygen",
+            "Hydrogen"
         ]
     },
     {
         "q_number": 11,
         "q_order": 11,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q11",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q11",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following muscular structures is/are responsible for modifying the curvature and thus changing the focal length of the fibrous, jelly-like eye lens?",
+        "question": "Estimate the concentration of the solution in terms of mass by mass percentage if 50 g\nof common salt is dissolved in 300 g of water.",
         "options": [
-            "Retina",
-            "Iris",
-            "Pupil",
-            "Ciliary muscles"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Improvement in Food Resources",
-            "Cropping Patterns",
-            "Inter-cropping"
+            "12%",
+            "14.28%",
+            "12.22%",
+            "14%"
         ]
     },
     {
         "q_number": 12,
         "q_order": 12,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q12",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q12",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which equation correctly represents the reaction of aluminum with hydrochloric acid?",
+        "question": "Which of the following chemical equations is correctly balanced?",
         "options": [
-            "2Al + 3HCl → 2AlCl₃ + 3H₂",
-            "Al + HCl → AlCl₃ + H₂",
-            "2Al + 6HCl → 2AlCl₃ + 3H₂",
-            "Al + HCl → AlCl + H₂"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Laws of Motion",
-            "Newton's Third Law",
-            "Action and Reaction Pairs"
+            "Fe + H₂O → Fe₃O₄ + H₂",
+            "3Fe + 4H₂O → Fe₃O₄ + 4H₂",
+            "2Fe + 3H₂O → 2Fe₃O₄ + 3H₂",
+            "3Fe + 4H₂O → Fe₃O₄ + 2H₂"
         ]
     },
     {
         "q_number": 13,
         "q_order": 13,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q13",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q13",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following statements about a spherical lens is NOT correct?",
+        "question": "Which organism is a key indicator of a healthy aquatic ecosystem?",
         "options": [
-            "Every spherical lens has two centres of curvature.",
-            "The line joining the two centres of curvature is called the principal axis.",
-            "The optical centre coincides with the centre of curvature.",
-            "A concave lens also possesses two centres of curvature."
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Cell Structure and Functions",
-            "Cell Organelles",
-            "Rough Endoplasmic Reticulum",
-            "Ribosomes"
+            "Lichen",
+            "Fish",
+            "Cockroach",
+            "Earthworm"
         ]
     },
     {
         "q_number": 14,
         "q_order": 14,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q14",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q14",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following is NOT an example of a tissue of an organism?",
+        "question": "Which of the following correctly describes the direction of the magnetic field outside a\nsolenoid?",
         "options": [
-            "Muscle",
-            "Blood",
-            "Neuron",
-            "Bone"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Cell Structure and Functions",
-            "Cell Structural Organisation"
+            "South pole to North pole",
+            "From the ends to the centre",
+            "North pole to South pole",
+            "From the centre to the ends"
         ]
     },
     {
         "q_number": 15,
         "q_order": 15,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q15",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q15",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following methods of reproduction ensures rapid increase in population?",
+        "question": "Meristematic tissues are found only in a specific region. On the basis of position, which\nis NOT a meristematic tissue type?",
         "options": [
-            "Self pollination",
-            "Asexual reproduction",
-            "Internal fertilisation",
-            "Cross poliination"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Chemistry",
-            "Metals and Non-metals",
-            "Metallurgical Processes",
-            "Electrolytic Refining"
+            "Apical",
+            "Intercalary",
+            "Basal",
+            "Lateral"
         ]
     },
     {
         "q_number": 16,
         "q_order": 16,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q16",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q16",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "A car moving at a speed of 720 km/hr comes to a stop in 4 seconds after the brakes are applied. If the total mass of the car and passengers is 80 kg, what is the force applied by the brakes?",
+        "question": "Which of the following statements best explains why all atoms of an element are\nrepresented by the same symbol?",
         "options": [
-            "– 2000 N",
-            "4000 N",
-            "– 14,400 N",
-            "– 4000 N"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Chemistry",
-            "Atoms and Molecules",
-            "Law of Constant Proportions",
-            "Mass Ratios in Compounds"
+            "Because they have the same number of neutrons in the nucleus",
+            "Because they have the same number of protons in their nucleus",
+            "Because they have identical physical properties",
+            "Because their mass numbers are always the same"
         ]
     },
     {
         "q_number": 17,
         "q_order": 17,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q17",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q17",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following is related to human females in the same manner as vasectomy is related to human males?",
+        "question": "Which of the following statements is/are NOT true according to the sign convention for\nspherical lenses?\n(i) All distances parallel to the principal axis are measured from the focus of the lens.\n(ii) All the distances measured to the right of the origin are taken as positive.\n(iii) Distances measured perpendicular to and above the principal axis are taken as\nnegative.\n(iv) The object is always placed to the left of the lens.",
         "options": [
-            "Coitus interruptus",
-            "Copper-T",
-            "Cervical caps",
-            "Tubectomy"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Human Physiology",
-            "Excretory System",
-            "Anatomy of Kidneys"
+            "Both (ii) and (iii)",
+            "Both (i) and (iv)",
+            "Both (i) and (iii)",
+            "Both (ii) and (iv)"
         ]
     },
     {
         "q_number": 18,
         "q_order": 18,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q18",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q18",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "The speed of sound in air is approximately 340 m/s. If a reflecting surface is 17 m away, how long does it take for an echo to return to the source?",
+        "question": "Can the displacement of an object be greater than the distance travelled?",
         "options": [
-            "1 s",
-            "0.05 s",
-            "0.5 s",
-            "0.1 s"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Gravitation",
-            "Mass vs Weight Properties"
+            "Only when the object moves in a straight line",
+            "Yes, sometimes",
+            "No, displacement can never be greater than distance",
+            "Yes, always"
         ]
     },
     {
         "q_number": 19,
         "q_order": 19,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q19",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q19",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "What are the primary functions of xylem and phloem tissues in a plant?",
+        "question": "If voltage (V) is constant, the power is directly proportional to which of the following?",
         "options": [
-            "Both xylem and phloem transport water and minerals.",
-            "Xylem transports water and minerals, phloem transports food.",
-            "Xylem transports food, phloem transports water and minerals.",
-            "Both xylem and phloem transport food."
-        ],
-        "correct_answer": "B",
-        "difficulty": "moderate",
-        "tags": [
-            "Physics",
-            "Electricity",
-            "Heating Effect of Electric Current",
-            "Joule's Law of Heating"
+            "Resistance",
+            "Current",
+            "Energy",
+            "Square of Resistance"
         ]
     },
     {
         "q_number": 20,
         "q_order": 20,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q20",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q20",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "A solenoid behaves like a magnet because:",
+        "question": "Which of the following displacement reactions are possible?",
         "options": [
-            "Current in its turns produces a magnetic field",
-            "It has a high resistance",
-            "It contains iron inside",
-            "It stores electricity"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Chemistry",
-            "Atoms and Molecules",
-            "Chemical Formulas",
-            "Formula Unit Mass Definition"
+            "II and IV only",
+            "I, II, and III only",
+            "I and III only",
+            "I, III and IV only"
         ]
     },
     {
         "q_number": 21,
         "q_order": 21,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q21",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q21",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "In which of the following states of matter do particles possess the highest speed of rapid random motion?",
+        "question": "Which process is used for the extraction of aluminium from bauxite?",
         "options": [
-            "Liquid and solid both",
-            "Gas",
-            "Liquid only",
-            "Solid only"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Improvement in Food Resources",
-            "Weed Control Management",
-            "Parthenium"
+            "Displacement by zinc",
+            "Roasting followed by reduction",
+            "Electrolysis of molten aluminium oxide",
+            "Calcination followed by carbon reduction"
         ]
     },
     {
         "q_number": 22,
         "q_order": 22,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q22",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q22",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "Which of the following functional groups is represented by -OH in carbon compounds?",
+        "question": "Which of the following devices work on the principle of multiple reflections of sound\nwaves?",
         "options": [
-            "Carboxylic acid",
-            "Aldehyde",
-            "Ketone",
-            "Alcohol"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Physics",
-            "Light Reflection and Refraction",
-            "Dispersion through Prism",
-            "Visible Spectrum"
+            "Stethoscope",
+            "Thermometer",
+            "Megaphone",
+            "Microscope"
         ]
     },
     {
         "q_number": 23,
         "q_order": 23,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q23",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q23",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "A force that changes the state of motion of an object is called:",
+        "question": "The SI unit of Power is watt (W). As per the relation of work-power, one watt is\nequivalent to _____________.",
         "options": [
-            "Unbalanced force",
-            "Balanced force",
-            "Gravitational force",
-            "Frictional force"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Biology",
-            "Human Reproduction",
-            "Male Reproductive System Anatomy"
+            "1 Newton per meter (1 N/m)",
+            "1 Joule-second (1 J.s)",
+            "A kilowatt-hour (1 kWh)",
+            "1 Joule per second (1 J/s)"
         ]
     },
     {
         "q_number": 24,
         "q_order": 24,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q24",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q24",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "What happens to the pH of a solution when the concentration of H+ ions increases?",
+        "question": "Which of the following is a compound that forms a solution when dissolved in water?",
         "options": [
-            "It decreases.",
-            "It cannot be determined.",
-            "It increases.",
-            "It remains the same."
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Chemistry",
-            "Acids, Bases and Salts",
-            "Chemical Reactions",
-            "Neutralisation Reactions"
+            "Sodium Chloride",
+            "Sand",
+            "Oil",
+            "Iron filings"
         ]
     },
     {
         "q_number": 25,
         "q_order": 25,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q25",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q25",
         "question_type": "mcq",
         "subject_id": "general_science",
-        "question": "The main thinking part of the human brain is located in the:",
+        "question": "Which of the following processes results in the formation of two identical daughter\ncells?",
         "options": [
-            "Medulla",
-            "Spinal cord",
-            "Mid-brain",
-            "Fore-brain"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Chemistry",
-            "Structure of the Atom",
-            "Subatomic Particles",
-            "Nucleons Composition"
+            "Meiosis",
+            "Mitosis",
+            "Fertilisation",
+            "Cytokinesis without karyokinesis"
         ]
     },
     {
         "q_number": 26,
         "q_order": 26,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q26",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q26",
         "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "",
+        "subject_id": "general_science",
+        "question": "The number 8,33,525 is NOT divisible by:",
         "options": [
-            "",
-            "",
-            "D."
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Mensuration 2D",
-            "Area of Triangle",
-            "Heron's Formula",
-            "Altitude Calculation"
+            "35",
+            "25",
+            "55",
+            "15"
         ]
     },
     {
         "q_number": 27,
         "q_order": 27,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q27",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q27",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "In an election between two candidates, 80% of the total voters cast their votes. Out of the total votes cast, 10% were declared invalid. If Candidate A secured 70% of the valid votes and Candidate B received the rest, and the total number of eligible voters was 50,000. How many votes did candidate A receive?4351",
+        "question": "In a test, B got 50 marks while A got 75 marks, out of 80 maximum marks. What\npercentage of A's marks was B's marks? (Round off the answer to two decimal places.)",
         "options": [
-            "25,200",
-            "25,500",
-            "26,200",
-            "26,500"
-        ],
-        "correct_answer": "A",
-        "difficulty": "hard",
-        "tags": [
-            "Discount",
-            "Successive Discounts",
-            "Card Payment Reductions"
+            "66.67%",
+            "150.46%",
+            "80.33%",
+            "93.75%"
         ]
     },
     {
         "q_number": 28,
         "q_order": 28,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q28",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q28",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "An article was bought for ₹2,600. Its price was marked up by 20%. Thereafter, it was sold at a discount of 10% on the marked price. What was the profit percentage on the transaction?",
+        "question": "A dealer allowed a 77% discount on an article and was still able to manage a 49% profit.\nFind the ratio of the cost price to the listed price.",
         "options": [
-            "9%",
-            "7%",
-            "10%",
-            "8%"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Time and Work",
-            "Combined Efficiencies",
-            "Work Scale Changes"
+            "20 : 150",
+            "26 : 152",
+            "23 : 149",
+            "25 : 154"
         ]
     },
     {
         "q_number": 29,
         "q_order": 29,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q29",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q29",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "Ravi spends ₹80 more than Raj. If together they spend ₹380, how much does Raj spend?",
+        "question": "The price of fuel decreases by 10%, 50% and 10% in three successive months, but\nincreases by 45% in the fourth month. What is the percentage increase/decrease in the\nprice of fuel in the fourth month as compared to its original price? (Round off your\nanswer to two decimal places.)",
         "options": [
-            "₹150",
-            "₹140",
-            "₹120",
-            "₹110"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Statistics",
-            "Ungrouped Raw Data",
-            "Mode Calculation"
+            "Increases by 46.86%",
+            "Decreases by 44.56%",
+            "Decreases by 41.28%",
+            "Increases by 42.91%"
         ]
     },
     {
         "q_number": 30,
         "q_order": 30,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q30",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q30",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "A jeep travels 80 km at the speed of 40 km/hr and the next 32 km at the speed of 16 km/hr. What is its average speed (in km/hr)?3318",
+        "question": "",
         "options": [
-            "28",
-            "22",
-            "32",
-            "34"
-        ],
-        "correct_answer": "A",
-        "difficulty": "hard",
-        "tags": [
-            "Problems on Ages",
-            "Linear Equation Formulations",
-            "Multiple Variable Conditions"
+            "1",
+            "2",
+            "4",
+            "3"
         ]
     },
     {
         "q_number": 31,
         "q_order": 31,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q31",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q31",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "A shopkeeper buys an article for ₹12,000 and sells it for ₹13,500. Find his profit percentage.",
+        "question": "For 7 innings, a cricketer has an average of 90 runs. In the 8th inning, he scores 176\nruns. His average score increased by ______. (Round off your answer to the nearest\nwhole number.)987",
         "options": [
-            "15%",
-            "10.5%",
-            "12.5%",
-            "20%"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Profit and Loss",
-            "Selling Price & Cost Price",
-            "Loss Percentage"
+            "14",
+            "11",
+            "20",
+            "7"
         ]
     },
     {
         "q_number": 32,
         "q_order": 32,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q32",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "",
-        "options": [
-            "10 m",
-            "12 m",
-            "11 m",
-            "15 m"
-        ],
-        "correct_answer": "A",
-        "difficulty": "hard",
-        "tags": [
-            "Percentage",
-            "Income, Expenditure and Savings",
-            "Dynamic Income Variable Tracking"
-        ]
-    },
-    {
-        "q_number": 33,
-        "q_order": 33,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q33",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "The average age of 25 students of a class is 33 years. If the age of the teacher is also included, the average age of the whole group becomes 34 years. The age (in years) of the teacher is:",
-        "options": [
-            "61",
-            "56",
-            "55",
-            "59"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Average",
-            "Data Modification Average Shifts",
-            "Teacher's Inclusion"
-        ]
-    },
-    {
-        "q_number": 34,
-        "q_order": 34,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q34",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "Simplify the following. 6 × 6 + 6 × (8 − 5) ² ÷ 3 × 9",
-        "options": [
-            "164",
-            "138",
-            "198",
-            "192"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Mensuration 3D",
-            "Sphere Surface Area",
-            "Recasting Shapes Proportions"
-        ]
-    },
-    {
-        "q_number": 35,
-        "q_order": 35,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q35",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "The insect population in a building was 9580 in 2015. It increased by 12% in 2016, decreased by 8% in 2017, and again increased by 8% in 2018. Find the insect population in 2018, rounded off to the nearest integer.",
-        "options": [
-            "10,665",
-            "11,665",
-            "11,661",
-            "10,661"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Simplification",
-            "BODMAS",
-            "Arithmetic Word Applications"
-        ]
-    },
-    {
-        "q_number": 36,
-        "q_order": 36,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q36",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "After selling an article at a discount of 20%, the profit percentage obtained is 32%. What is the markup percentage?",
-        "options": [
-            "69%",
-            "71%",
-            "61%",
-            "65%"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Discount",
-            "Marked Price & Selling Price",
-            "Discount Percentage"
-        ]
-    },
-    {
-        "q_number": 37,
-        "q_order": 37,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q37",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "A, B and C can complete a piece of work in 3, 9 and 18 days, respectively. How long (in days) will they take to complete thrice the same work, working together?2522",
-        "options": [
-            "7",
-            "18",
-            "12",
-            "6"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Percentage",
-            "Basic Reverse Value Percentage Formulations"
-        ]
-    },
-    {
-        "q_number": 38,
-        "q_order": 38,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q38",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "A train passes two tunnels of length 2708 m and 2195 m in 88 seconds and 76 seconds, respectively. What is the length of the train?",
-        "options": [
-            "1064 m",
-            "1054 m",
-            "1048 m",
-            "1063 m"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Mensuration 2D",
-            "Area of Rectangle",
-            "Perimeter and Dimensions Calculation"
-        ]
-    },
-    {
-        "q_number": 39,
-        "q_order": 39,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q39",
-        "question_type": "mcq",
-        "subject_id": "mathematics",
-        "question": "The median of the data 4, 23, 11, 7, 6, 9, (K + 5), 15, 20 and 16 is 12. Find the value of K.",
-        "options": [
-            "8",
-            "5",
-            "7",
-            "6"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Algebra",
-            "Algebraic Identities",
-            "Conditional Identities"
-        ]
-    },
-    {
-        "q_number": 40,
-        "q_order": 40,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q40",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q32",
         "question_type": "mcq",
         "subject_id": "mathematics",
         "question": "",
@@ -847,1243 +440,957 @@
             "",
             "",
             "D."
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Time and Work",
-            "Fractional Task Workflows",
-            "Combined Time Tracking"
+        ]
+    },
+    {
+        "q_number": 33,
+        "q_order": 33,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q33",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "What is the simple interest on a sum of ₹5,500, if the rate of interest for the first 4 years\nis 6% per annum and for the last 2 years is 5% per annum?",
+        "options": [
+            "₹1,870",
+            "₹1,920",
+            "₹1,660",
+            "₹1,750"
+        ]
+    },
+    {
+        "q_number": 34,
+        "q_order": 34,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q34",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "",
+        "options": [
+            "32 minutes",
+            "33 minutes",
+            "26 minutes",
+            "29 minutes"
+        ]
+    },
+    {
+        "q_number": 35,
+        "q_order": 35,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q35",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "If 20% of a number is added to 66, then the result is the same number. 60% of the same\nnumber is:",
+        "options": [
+            "49.5",
+            "59.5",
+            "79.5",
+            "69.5"
+        ]
+    },
+    {
+        "q_number": 36,
+        "q_order": 36,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q36",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "A leaves point X at 9:00 AM and reaches point Y at 1:00 PM. B leaves point Y at 9:00 AM\nand reaches point X at 3:00 PM. At what time will they meet?",
+        "options": [
+            "1:24 PM",
+            "12:36 PM",
+            "10:24 AM",
+            "11:24 AM"
+        ]
+    },
+    {
+        "q_number": 37,
+        "q_order": 37,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q37",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "The ages of Renu and Kashish are in the ratio 9 : 8. After 5 years, the ratio of their ages\nwill be 10 : 9. Find the difference between their present ages.",
+        "options": [
+            "5 years",
+            "4 years",
+            "7 years",
+            "6 years"
+        ]
+    },
+    {
+        "q_number": 38,
+        "q_order": 38,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q38",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "What is the volume (in cm3\n, rounded off to 1 decimal place) of a spherical shell whose\ninternal and external diameters are 10 cm and 12 cm, respectively?",
+        "options": [
+            "323.9",
+            "401.5",
+            "381.3",
+            "345.7"
+        ]
+    },
+    {
+        "q_number": 39,
+        "q_order": 39,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q39",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "One pipe can fill a tank in 7 minutes while another pipe can empty\nthe completely filled tank in 56 minutes. If both the pipes are\nopened together when the tank is empty, how many minutes will it\ntake to fill one-half of the tank?",
+        "options": [
+            "8",
+            "5",
+            "4",
+            "9"
+        ]
+    },
+    {
+        "q_number": 40,
+        "q_order": 40,
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q40",
+        "question_type": "mcq",
+        "subject_id": "mathematics",
+        "question": "",
+        "options": [
+            "",
+            "",
+            "D."
         ]
     },
     {
         "q_number": 41,
         "q_order": 41,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q41",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q41",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "A solid metallic sphere of radius 10.5 cm is melted and recast into smaller spherical balls of radius 1.5 cm each. If the surface area of the original sphere is S, what is the total surface area of all the small balls combined?",
+        "question": "Which of the following is the correct model for finding the Highest Common Factor\n(HCF) of two numbers?",
         "options": [
-            "5S",
-            "8S",
-            "6S",
-            "7S"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Compound Interest",
-            "Annual Interest Computations",
-            "Amount Calculation"
+            "Prime Factorization Model: Find the prime factorization of both numbers, then multiply the common prime factors with the\nlowest powers.",
+            "Addition Model: Add the two numbers and check the common factors of the sum.",
+            "Division Model: Divide both numbers by a common number to find the highest factor.",
+            "Subtraction Model: Subtract both the numbers and check the common factor."
         ]
     },
     {
         "q_number": 42,
         "q_order": 42,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q42",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q42",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "Which of the following numbers is divisible by 41?",
+        "question": "A grocer marked his goods at 50% above their cost price and sold them at a discount of\nX%. If he gained 35% profit, then find the value of X.",
         "options": [
-            "7575438",
-            "7132975",
-            "7397665",
-            "7497194"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Ratio and Proportion",
-            "Three Element Dynamic Ratios",
-            "Token Composition Sets"
+            "9",
+            "12",
+            "10",
+            "11"
         ]
     },
     {
         "q_number": 43,
         "q_order": 43,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q43",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q43",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "",
+        "question": "The measure of each interior angle of a regular pentagon is:",
         "options": [
-            "3800",
-            "6880",
-            "4620",
-            "7200"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Trigonometry",
-            "Trigonometric Identities",
-            "Complementary Angle Ratios"
+            "118°",
+            "108°",
+            "78°",
+            "128°"
         ]
     },
     {
         "q_number": 44,
         "q_order": 44,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q44",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q44",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "The sum of three numbers is 8784. If the ratio between the first and second numbers is 20 :18 and that of between second and third is 21 : 12, then find the difference between the first and the third number.",
+        "question": "Two lines are planned such that the equations representing their paths are: (k−4)x + 2y\n= 6 and 2x + y = 4. If the lines are to be constructed parallel to each other, what value of\nk will ensure that?",
         "options": [
-            "1687",
-            "1786",
-            "1678",
-            "1768"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Time Speed and Distance",
-            "Average Speed Metric Calculation"
+            "10",
+            "8",
+            "7",
+            "6"
         ]
     },
     {
         "q_number": 45,
         "q_order": 45,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q45",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q45",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "The ratio of the present age of Sunil and Shyam is 3 : 4. The ratio of their age after 25 years from now, will be 8 : 9. What is the present age of Sunil?",
+        "question": "The average age of 24 students of a class is 17 years. If the age of the teacher is also\nincluded, the average age of the whole group becomes 18 years. The age (in years) of\nthe teacher is:",
         "options": [
-            "18 years",
-            "16 years",
-            "15 years",
-            "14 years"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Time Speed and Distance",
-            "Problems on Trains",
-            "Pole and Platform Crossing Timelines"
+            "45",
+            "43",
+            "42",
+            "44"
         ]
     },
     {
         "q_number": 46,
         "q_order": 46,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q46",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q46",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "The sides of a triangle are 41 cm, 21 cm, and 50 cm. What is the length of its altitude corresponding to the side with a length of 21 cm?",
+        "question": "If third proportional of 75 and Z be 12, then what is the value of Z?4959",
         "options": [
-            "22 cm",
-            "54 cm",
-            "85 cm",
-            "40 cm"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Partnership",
-            "Capital Sharing Proportions",
-            "Profit Split Proportions"
+            "32",
+            "27",
+            "28",
+            "30"
         ]
     },
     {
         "q_number": 47,
         "q_order": 47,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q47",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q47",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "men and 13 women can complete a piece of work in 12 days, while 17 men and 9 women can complete the same work in 14 days. The work of how many women is equivalent to that of one man?",
+        "question": "A vendor buys a washing machine for ₹12,000. He sells it to a retailer at 10% profit, and\nthe retailer sells it to a customer at 15% loss. What is the final selling price?",
         "options": [
-            "3",
-            "5",
-            "2",
-            "4"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Percentage",
-            "Fraction Value Percent Relations"
+            "₹11,220",
+            "₹11,000",
+            "₹11,620",
+            "₹11,420"
         ]
     },
     {
         "q_number": 48,
         "q_order": 48,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q48",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q48",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "Two banks, A and B, offered loans at 3.5% and 7.5% per annum, respectively. Nirmal borrowed an amount of ₹2,40,000 from each bank. Find the positive difference (in ₹) between the amounts of simple interest paid to the two banks by Nirmal after 3 years.",
+        "question": "₹13,403 is divided among S, B and C in such a way that if ₹40, ₹83 and ₹68 be deducted\nfrom their respective shares, they have money in the ratio 21:11:4. Find the difference\nbetween the original shares of B and C.",
         "options": [
-            "28,300",
-            "28,800",
-            "29,800",
-            "30,300"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Number System",
-            "Prime Numbers Distribution"
+            "₹2,519",
+            "₹2,669",
+            "₹2,719",
+            "₹2,584"
         ]
     },
     {
         "q_number": 49,
         "q_order": 49,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q49",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q49",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "The sum of the first 16 prime numbers is:",
+        "question": "Two pipes, P and Q, can fill a cistern in 30 hours and 40 hours, respectively. If pipe P is\nopened alone for 15 hours and then closed, after which pipe Q fills the cistern until it is\nfull, then what percentage of the cistern is filled by pipe P relative to the portion filled by\npipe Q?",
         "options": [
-            "381",
-            "383",
-            "382",
-            "377"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Linear Equations",
-            "Segment Length Gaps Criteria"
+            "150%",
+            "50%",
+            "120%",
+            "100%"
         ]
     },
     {
         "q_number": 50,
         "q_order": 50,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q50",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q50",
         "question_type": "mcq",
         "subject_id": "mathematics",
-        "question": "If the third proportional of 8 and 56 is x, then what is the value of x?",
+        "question": "The perimeter of a square is equal to the one-half of radius of a circle whose area is\n39424 cm2\n. What is the area of the square?\n.",
         "options": [
-            "392",
-            "390",
-            "394",
-            "393"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Number System",
-            "LCM & HCF",
-            "Greatest Common Factor Measure"
+            "204 cm2",
+            "169 cm2",
+            "196 cm2",
+            "135 cm2"
         ]
     },
     {
         "q_number": 51,
         "q_order": 51,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q51",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q51",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Refer to the following series and answer the question that follows (all numbers are single digit numbers only). Counting to be done from left to right only. (Left) 5 1 3 8 4 5 1 6 3 7 1 9 2 5 9 4 8 5 5 3 1 2 2 1 6 2 8 (Right) How many such odd numbers are there each of which is immediately preceded by an odd number and also immediately followed by an even number?15356",
+        "subject_id": "mathematics",
+        "question": "Based on the English alphabetical order, three of the following four letter-clusters are\nalike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to\nthat group?\n(Note: The odd one out is not based on the number of consonants/vowels or their\nposition in the letter-cluster.)",
         "options": [
-            "5",
-            "7",
-            "6",
-            "4"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Seating Arrangement & Puzzles",
-            "Linear Row Placement Graphs"
+            "NKP",
+            "RQP",
+            "MJO",
+            "HEJ"
         ]
     },
     {
         "q_number": 52,
         "q_order": 52,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q52",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q52",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "If ‘A’ stands for ‘÷’, ‘B’ stands for ‘×’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘−’, what will come in place of the question mark (?) in the following equation? 12 C 16 B 15 A 8 D 14 = ?3842",
+        "subject_id": "mathematics",
+        "question": "In a row of 25 people facing north, Sanjay is 7th from the right end. If Anu sits 3rd to the\nleft of Sanjay, then what is Anu’s position from the left end of the line?",
         "options": [
-            "28",
-            "29",
-            "23",
-            "27"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Number Series Test",
-            "Preceded and Followed Conditions"
+            "17th",
+            "16th",
+            "18th",
+            "15th"
         ]
     },
     {
         "q_number": 53,
         "q_order": 53,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q53",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q53",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Refer to the given number, symbol series and answer the question that follows. Counting to be done from left to right only. All numbers are single-digit numbers. (Left) $ 9 $ 6 7 8 £ 5 1 8 2 £ 9 3 4 6 9 # 8 8 7 7 (Right) How many such numbers are there, each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series?\n94 130 179 243 324 ?",
         "options": [
-            "2",
-            "1",
-            "0",
-            "3"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Syllogism",
-            "Two Statement Venn Graphs"
+            "426",
+            "423",
+            "424",
+            "425"
         ]
     },
     {
         "q_number": 54,
         "q_order": 54,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q54",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q54",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "If ‘A’ stands for ‘÷’ , ‘B’ stands for ‘x’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘-‘ , what will come in place of the question mark ‘?’ in the following equation? 8 D 14 A 2 C 3 B 9 = ?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "This question is based on the five, three-digit numbers given below.\n(Left) 593, 784, 358, 631, 296 (Right)\n(Example: 697 – First digit = 6, second digit = 9 and third digit = 7)\nNote: All operations to be done from left to right.\nWhat will be the resultant if the third digit of the highest number is added to the second\ndigit of the lowest number?",
         "options": [
-            "27",
-            "26",
-            "28",
-            "25"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Number Series",
-            "Missing Item Continuations"
+            "10",
+            "14",
+            "17",
+            "13"
         ]
     },
     {
         "q_number": 55,
         "q_order": 55,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q55",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q55",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "SG 11 is related to VH −6 in a certain way. In the same way, NM 19 is related to QN 2. To which of the given options is ON 2 related, following the same logic?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "In the following triads, each group of letters is related to the subsequent one following a\ncertain logic. Select from the given options, the one which follows the same logic.\nJOIN - OJIN - NOJI\nMALE - AMLE - EAML",
         "options": [
-            "QP −15",
-            "SP −18",
-            "RO −15",
-            "SO −18"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Number Elements Reordering",
-            "Ascending Order Trackers"
+            "NEAR - NAER - RAEN",
+            "USER - SUER - SERU",
+            "LION - ILON - NILO",
+            "PAGE - APGE - EAGP"
         ]
     },
     {
         "q_number": 56,
         "q_order": 56,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q56",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q56",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "In a certain code language, ‘queen area add’ is coded as ' mk ng uk' and ‘game queen ant’ is coded as ‘ng oz ie’. How is ‘queen’ coded in the given language?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Which of the following letter-number clusters will replace the question mark (?) in the\ngiven series to make it logically complete?\nYCG 87 IMQ 95 SWA 103 CGK 111 ?",
         "options": [
-            "uk",
-            "ng",
-            "mk",
-            "oz"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Coding Decoding",
-            "Shared Group Matrix Values"
+            "MRT 119",
+            "MPT 118",
+            "MRX 118",
+            "MQU 119"
         ]
     },
     {
         "q_number": 57,
         "q_order": 57,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q57",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q57",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "In a certain code language, ‘ROUT’ is coded as ‘1625’ and ‘AUTO’ is coded as ‘1546’. What is the code for ‘A’ in the given code language?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Seven friends, B, C, D, T, U, V and W, are sitting in a straight line facing north. Only\nthree people sit to the left of T. Only W sits to the right of D. Only three people sit\nbetween D and C. B sits at some place to the left of U but at some place to the right of V.\nHow many people sit between V and U?",
         "options": [
-            "6",
-            "1",
-            "4",
-            "5"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Mathematical Operations",
-            "BODMAS Multi Symbol Interchanges"
+            "Three",
+            "Two",
+            "Four",
+            "One"
         ]
     },
     {
         "q_number": 58,
         "q_order": 58,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q58",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q58",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "PO 8 is related to SM -5 in a certain way. In the same way, QW 12 is related to TU -1. To which of the following is CJ 18 related, following the same logic?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Six friends, G, H, I, Q, R and S, are sitting around a circular table facing the centre of the\ntable. Q sits third to the left of G. G sits second to the left of R. Only S sits between G\nand H. I is not an immediate neighbour of Q. How many people sit between H and I when\ncounted from the right of H?",
         "options": [
-            "FH 5",
-            "EH 7",
-            "FG 7",
-            "EG 5"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Seating Arrangement & Puzzles",
-            "Circular Seating Layouts"
+            "One",
+            "Two",
+            "Four",
+            "Three"
         ]
     },
     {
         "q_number": 59,
         "q_order": 59,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q59",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q59",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "A, B, C, D, E, F and G are sitting around a circular table facing the centre. Only two people sit between F and B when counted from the right of F. Only two people sit between B and A when counted from the right of B. Only three people sit between F and E when counted from the right of F. D sits to the immediate left of C. How many people sit between F and G when counted from the left of F?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Select the pair which follows the same pattern as that followed by the two pairs given\nbelow. Both pairs follow the same pattern.\nDBD−BZB\nJHJ−HFH",
         "options": [
-            "Two",
-            "Four",
-            "Three",
-            "One"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Number Series Test",
-            "Condition Criteria Digit Counts"
+            "VST−TRT",
+            "VST−SQS",
+            "VTV−SRS",
+            "VTV−TRT"
         ]
     },
     {
         "q_number": 60,
         "q_order": 60,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q60",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q60",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Naveen starts from Point A and drives 11 km towards the south. He then takes a left turn, drives 5 km, turns left and drives 4 km. He then takes a right turn and drives 6 km. He takes a final left turn, drives 7 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified).",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "In a certain code language, ‘AMIE’ is coded as ‘9432’ and ‘SAME’ is coded as ‘4279’.\nWhat is the code for ‘S’ in that language?",
         "options": [
-            "11 km towards the west",
-            "5 km towards the north",
-            "5 km towards the east",
-            "11 km towards the south"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Alphanumeric Symbol Series",
-            "Preceded and Followed Run Criteria"
+            "2",
+            "9",
+            "4",
+            "7"
         ]
     },
     {
         "q_number": 61,
         "q_order": 61,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q61",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q61",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "What should come in place of the question mark (?) in the given series? 113 99 85 71 57 ?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Refer to the following number and symbol series and answer the question that follows.\nCounting to be done from left to right only.\n(Left) 9 @ 3 $ 2 ! 1 6 ^ & 9 3 ! @ # 3 $ 5 + ! (Right)\nIf all the symbols are dropped from the series, which of the following will be seventh\nfrom the right?",
         "options": [
-            "47",
-            "43",
-            "45",
-            "39"
-        ],
-        "correct_answer": "B",
-        "difficulty": "hard",
-        "tags": [
-            "Distance and Direction",
-            "Multi-Turn Vector Tracking",
-            "Shortest Distance Coordinates"
+            "2",
+            "9",
+            "3",
+            "6"
         ]
     },
     {
         "q_number": 62,
         "q_order": 62,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q62",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q62",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s). Statements: Some teachers are writers. All writers are professionals. Conclusions: (I) Some professionals are teachers. (II) All teachers are professionals.12100",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "In a certain code language, ‘SOUP’ is coded as ‘5179’ and ‘PACE’ is coded as ‘2418’.\nWhat is the code for ‘P’ in the given code language?",
         "options": [
-            "Neither conclusion (I) nor (II) follows",
-            "Only conclusion (I) follows",
-            "Both conclusions (I) and (II) follow",
-            "Only conclusion (II) follows"
-        ],
-        "correct_answer": "A",
-        "difficulty": "hard",
-        "tags": [
-            "Seating Arrangement & Puzzles",
-            "Complex Circular Placements"
+            "7",
+            "9",
+            "2",
+            "1"
         ]
     },
     {
         "q_number": 63,
         "q_order": 63,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q63",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q63",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "In a certain code language, A + B means ‘A is the sister of B’, A − B means ‘A is the mother of B’, A × B means ‘A is the husband of B’ and A ÷ B means ‘A is the brother of B’. Based on the above, how is T related to J if ‘T + K ÷ S × U - J’?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "In a certain code language,\nA + B means ‘A is the son of B’,\nA - B means ‘A is the brother of B’,\nA x B means ‘A is the wife of B’,\nand A & B means ‘A is the father of B’.\nHow is K related to V if ‘K-TxR+Z&V’?",
         "options": [
-            "Mother’s sister",
-            "Father’s sister",
-            "Father’s mother",
-            "Mother’s mother"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Alphabet Series",
-            "Cluster Step Gaps Tracking"
+            "Brother's wife's father",
+            "Brother's wife's brother",
+            "Husband",
+            "Son"
         ]
     },
     {
         "q_number": 64,
         "q_order": 64,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q64",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q64",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "This question is based on the five, three-digit numbers given below. (Left) 458 569 248 671 349 (Right) (Example: 697 – First digit = 6, second digit = 9 and third digit = 7) (NOTE: All operations to be done from left to right.) If 2 is added to the first digit of every number, in how many numbers will the first digit be exactly divisible by the second digit?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Refer to the given series and answer the question that follows. (All numbers are single\ndigit numbers only.) Counting to be done from left to right only.\n(Left) 9 6 7 2 3 7 3 8 1 7 2 8 6 3 6 8 9 9 3 9 5 6 1 5 1 7 8 (Right)\nHow many such odd numbers are there, each of which is immediately preceded by an\nodd number and also immediately followed by an odd number?",
         "options": [
-            "One",
-            "Two",
-            "Three",
-            "Four"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Number Series",
-            "Alternating Decreasing Step Continuations"
+            "6",
+            "7",
+            "5",
+            "8"
         ]
     },
     {
         "q_number": 65,
         "q_order": 65,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q65",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q65",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete? UXZ 79, QTV 77, MPR 75, ILN 73, ?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Read the given statements and conclusions carefully. Assuming that the information\ngiven in the statements is true, even if it appears to be at variance with commonly\nknown facts, decide which of the given conclusions logically follow(s) from the\nstatements.\nStatements:\nAll jacks are hammers.\nAll jacks are keys.\nAll jacks are drillers.\nConclusions:\n(I) All hammers are drillers.\n(II) Some drillers are keys.",
         "options": [
-            "EHJ 71",
-            "FGJ 71",
-            "EGJ 71",
-            "FHJ 71"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Distance and Direction",
-            "Multiple Gaps Intersection Vectors"
+            "Only conclusion (II) follows.",
+            "Both conclusions (I) and (II) follow.",
+            "Only conclusion (I) follows.",
+            "Neither conclusion (I) nor (II) follows."
         ]
     },
     {
         "q_number": 66,
         "q_order": 66,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q66",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q66",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Rahul starts from Point A and drives 9 km towards North. He then takes a right turn, drives 6 km, turns right and drives 14 km. He then takes a right turn and drives 9 km. He takes a final right turn, drives 5 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified)",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Each of the digits in the number 56378492 is arranged in descending order from left to\nright. What will be the product of the digits that are second from the left and second\nfrom the right in the new number thus formed?",
         "options": [
-            "3 km to the west",
-            "4 km to the west",
-            "3 km to the east",
-            "4 km to the east"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Coded Blood Relations",
-            "Symbolic Character Mapping Tree"
+            "28",
+            "24",
+            "21",
+            "32"
         ]
     },
     {
         "q_number": 67,
         "q_order": 67,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q67",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q67",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Seven boxes, A, B, C, D, I, J and K, are kept one over the other, but not necessarily in the same order. Only two boxes are kept below I. Only one box is kept above J. Only one box is kept between J and K. B is kept immediately above C. D is kept at some place below A. How many boxes are kept between A and B?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "DRBH is related to SGQW in a certain way based on the English alphabetical order. In\nthe same way, LZJP is related to AOYE. To which of the given options is ESCI related,\nfollowing the same logic?",
         "options": [
-            "Two",
-            "Four",
-            "Three",
-            "One"
-        ],
-        "correct_answer": "B",
-        "difficulty": "moderate",
-        "tags": [
-            "Classification",
-            "Odd One Out Pairings",
-            "Alphabet Matrix Distance Shifts"
+            "THRE",
+            "THYU",
+            "THRX",
+            "THDR"
         ]
     },
     {
         "q_number": 68,
         "q_order": 68,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q68",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q68",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All fruits are candies. All fruits are sprouts. Conclusions: (I): Some candies are sprouts. (II): All sprouts are fruits.",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Read the given statements and conclusions carefully. Assuming that the information\ngiven in the statements is true, even if it appears to be at variance with commonly\nknown facts, decide which of the given conclusions logically follow(s) from the\nstatements.\nStatements:\nSome rabbits are fans.\nNo fan is a car.\nConclusions:\n(I): Some rabbits are cars.\n(II): Some fans are rabbits.",
         "options": [
-            "Only conclusion (I) follows",
-            "Both conclusions (I) and (II) follow",
+            "Only conclusion (II) follows",
             "Neither conclusion (I) nor (II) follows",
-            "Only conclusion (II) follows"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Order and Ranking",
-            "Total Class Elements Counter From Top and Bottom"
+            "Only conclusion (I) follows",
+            "Both conclusions (I) and (II) follow"
         ]
     },
     {
         "q_number": 69,
         "q_order": 69,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q69",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q69",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. PPR NQO LRL ? HTF",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Refer to the following number series and answer the question that follows (all numbers\nare single-digit numbers only). Counting to be done from left to right only.\n(Left) 9 8 9 8 1 9 4 4 8 2 8 2 9 6 8 9 9 8 8 9 6 5 5 1 5 3 1 (Right)\nHow many such even numbers are there, each of which is immediately preceded by an\nodd number and also immediately followed by an odd number?",
         "options": [
-            "LKJ",
-            "JSI",
-            "IJG",
-            "KJU"
-        ],
-        "correct_answer": "B",
-        "difficulty": "moderate",
-        "tags": [
-            "Alphanumeric Series",
-            "Complex Sequence Step Continuation Models"
+            "4",
+            "3",
+            "2",
+            "5"
         ]
     },
     {
         "q_number": 70,
         "q_order": 70,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q70",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q70",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Refer to the given number series and answer the question that follows. Counting to be done from left to right only. All numbers are single-digit numbers. (Left) 1 1 9 6 4 1 5 3 1 1 8 2 3 2 1 4 5 9 3 9 5 5 4 6 9 3 1 (Right) How many such odd numbers are there each of which is immediately preceded by an odd number and also immediately followed by an odd number?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Select the set in which the numbers are related in the same way as are the numbers of\nthe following sets.\n(Note: Operations should be performed on the whole numbers, without breaking down\nthe numbers into their constituent digits. E.g. 13 – Operations on 13 such as\nadding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3\nand then performing mathematical operations on 1 and 3 is not allowed.)\n(55, 11, 5)\n(36, 3, 12)",
         "options": [
-            "8",
-            "9",
-            "10",
-            "11"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Syllogism",
-            "Two Statement Syllogisms"
+            "(42, 15, 3)",
+            "(70, 5, 16)",
+            "(65, 5, 13)",
+            "(56, 14, 3)"
         ]
     },
     {
         "q_number": 71,
         "q_order": 71,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q71",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q71",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Five people, A, B, C, D and E are sitting in a row, facing north. D sits third from the left end of the line. E sits fifth from the left end of the line. B sits between A and D. Who sits at the extreme left end of the line?6098",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Seven boxes, B, D, E, P, S, T and W, are kept one over the other, but not necessarily in\nthe same order.\nW is kept second from the bottom. Only three boxes are kept between W and B. P is\nkept at one of the positions below W. Only D is kept between B and S. E is kept at one of\nthe positions above B.\nHow many boxes are kept between P and E?",
         "options": [
-            "E",
-            "A",
-            "B",
-            "C"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Order and Ranking",
-            "Elements Counter Indexes"
+            "Three",
+            "One",
+            "Five",
+            "Four"
         ]
     },
     {
         "q_number": 72,
         "q_order": 72,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q72",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q72",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series?\n71 59 46 32 17 ?",
         "options": [
-            "DA−BY",
-            "CZ−AX",
-            "GD−EB",
-            "CZ−ZZ"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Coding Decoding",
-            "Matrix Shared Key Extraction"
+            "3",
+            "1",
+            "−1",
+            "2"
         ]
     },
     {
         "q_number": 73,
         "q_order": 73,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q73",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q73",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Roshan ranked 54th from the top and 18th from the bottom in his class. How many students are there in his class?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "In a school complex, Building A is to the south of Building B. Building E is to the east of\nBuilding B. Building D is to the west of Building A. Building C is to the south of Building\nE. What is the position of Building C with respect to Building B?",
         "options": [
-            "73",
-            "70",
-            "71",
-            "72"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Number Set Analogy",
-            "Triplet Core Rule Matching"
+            "South",
+            "South-east",
+            "West",
+            "East"
         ]
     },
     {
         "q_number": 74,
         "q_order": 74,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q74",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q74",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "What should come in place of the question mark (?) in the given series? 5 7 11 19 ? 67",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series based on the\nEnglish alphabetical order?\nARB YVZ WZX UDV ?",
         "options": [
-            "34",
-            "44",
-            "35",
-            "20"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Classification",
-            "Odd One Out Trait Groups",
-            "Alphabet Runs Gaps"
+            "SHT",
+            "RHS",
+            "RGT",
+            "TGU"
         ]
     },
     {
         "q_number": 75,
         "q_order": 75,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q75",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q75",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "What should come in place of the question mark (?) in the given series? 532 530 526 520 512 ?3901",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Priya starts from point A and drives 32 km towards the south. She then takes a right\nturn, drives 31 km, turns right and drives 43 km. She then takes a right turn and drives\n54 km. She takes a final right turn, drives 11 km and stops at point P. How far (shortest\ndistance) and towards which direction should she drive in order to reach point A again?\n(All turns are 90-degree turns only, unless specified.)",
         "options": [
-            "498",
-            "499",
-            "501",
-            "502"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Mathematical Operations",
-            "BODMAS Complex Interchanges"
+            "22 km to the west",
+            "21 km to the west",
+            "23 km to the west",
+            "24 km to the south"
         ]
     },
     {
         "q_number": 76,
         "q_order": 76,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q76",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q76",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "O, P, Q, R, W, X and Y are sitting in a straight line facing north. Only three people sit\nbetween W and Y. P sits to the immediate left of Y. No one sits to the right of Q. Only two\npeople sit between Q and P. X sits to the immediate right of O. How many people sit\nbetween R and X?",
         "options": [
-            "FHM",
-            "ACI",
-            "DFL",
-            "LNT"
-        ],
-        "correct_answer": "A",
-        "difficulty": "easy",
-        "tags": [
-            "Number Series",
-            "Common Difference Step Continuations"
+            "One",
+            "Two",
+            "Three",
+            "Four"
         ]
     },
     {
         "q_number": 77,
         "q_order": 77,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q77",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q77",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "KP 15 is related to NL 7 in a certain way. In the same way, BL 5 is related to EH −3. To which of the given options is RP 18 related, following the same logic?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "If 3 is added to each odd digit and 2 is subtracted from each even digit in the number\n5341256, what will be the sum of the digits which are first from the left and second from\nthe right in the new number thus formed?",
         "options": [
-            "UL 10",
-            "VL 8",
-            "UK 8",
-            "VK 10"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Number Series Test",
-            "Perfect Square Preceded Run Tracks"
+            "8",
+            "14",
+            "16",
+            "10"
         ]
     },
     {
         "q_number": 78,
         "q_order": 78,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q78",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q78",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘ ÷ ‘ are interchanged and ‘ - ’ and ‘ x ’ are interchanged? 312 + 6 x 5 - 32 ÷ 300 = ?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "If ‘P’ stands for ‘×’, ‘Q’ stands for ‘÷’, ‘R’ stands for ‘−’ and ‘S’ stands for ‘+’, then what\nwill come in place of question mark (?) in the following equation?\n78 P 3 R 15 Q 5 S 126 Q 3 S 117 Q 9 S 125 Q 5 = ?",
         "options": [
-            "186",
-            "180",
-            "192",
-            "179"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Analogy",
-            "Four Character Shuffling Cycles",
-            "Triad Logics"
+            "351",
+            "384",
+            "332",
+            "311"
         ]
     },
     {
         "q_number": 79,
         "q_order": 79,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q79",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q79",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "M, N, O, P, W, X and Y are sitting around a circular table facing the centre of the table. Only two people sit between P and O when counted from the left of O. W sits third to the left of N. Y sits to the immediate right of N. Y sits second to the left of P. X is not an immediate neighbour of W. Who sits third to the right of M?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "What should come in place of the question mark (?) in the given series?\n2, 27, 63, 112, 176, ?",
         "options": [
-            "O",
-            "N",
-            "Y",
-            "W"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Analogy",
-            "Four Character Offset Shifts"
+            "257",
+            "258",
+            "259",
+            "256"
         ]
     },
     {
         "q_number": 80,
         "q_order": 80,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q80",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q80",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_reasoning",
-        "question": "In the following number-pairs, the second number is obtained by applying certain mathematical operation(s) to the first number. Select the number-pair in which the numbers are related in the same way as are the numbers of the following pairs. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding to/subtracting from/multiplying with 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 16, 29 25, 47",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Based on the English alphabetical order, three of the following four letter-cluster pairs\nare alike in a certain way and thus form a group. Which is the one that does not belong\nto that group?\n(Note: The odd man out is not based on the number of consonants/vowels or their\nposition in the letter-cluster.)",
         "options": [
-            "95, 186",
-            "78, 152",
-            "84, 79",
-            "62, 121"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Analogy",
-            "Alphanumeric Dual Step Offset Pairings"
+            "AQ - YO",
+            "NB - LZ",
+            "DW - BV",
+            "EL - CJ"
         ]
     },
     {
         "q_number": 81,
         "q_order": 81,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q81",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q81",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Which of the following services have been integrated into the newly revamped Mission Vatsalya Portal launched by the Ministry of Women and Child Development in July 2025?",
+        "subject_id": "general_intelligence_and_reasoning",
+        "question": "Which of the following parties won 5 seats in the Bihar Assembly elections 2025?",
         "options": [
-            "Poshan Abhiyaan and Ujjawala Scheme",
-            "Beti Bachao Beti Padhao and Childline 1098",
-            "TrackChild and Khoya-Paya Services",
-            "Pradhan Mantri Matru Vandana Yojana and Sakhi"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "International Agreements and Treaties",
-            "Chagos Archipelago Sovereignty Deal"
+            "Bahujan Samaj Party",
+            "Hindustani Awam Morcha (Secular)",
+            "Janata Dal (United)",
+            "Lok Janshakti Party (Ram Vilas)"
         ]
     },
     {
         "q_number": 82,
         "q_order": 82,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q82",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q82",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Who was named the Men's Player of the Year at the AIFF Awards 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "In which union territory of India was the world’s highest rail arch bridge inaugurated by\nthe Prime Minister of India in June 2025?",
         "options": [
-            "Subhasish Bose",
-            "Brison Fernandes",
-            "Vishal Kaith",
-            "Khalid Jamil"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Economic Banking Reports",
-            "SBI Poverty Index Metric Updates"
+            "Jammu and Kashmir",
+            "New Delhi",
+            "Chandigarh",
+            "Ladakh"
         ]
     },
     {
         "q_number": 83,
         "q_order": 83,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q83",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q83",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "In June 2025, the Bonn Climate Change Conference 2025 was held in:",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "When did the Government of India reconstitute the Atomic Energy Commission to\ninclude TV Somanathan and Manoj Govil?",
         "options": [
-            "Switzerland",
-            "Germany",
-            "Paris",
-            "France"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Current Affairs",
-            "Global Financial Forecast Reports",
-            "IMF World Economic Outlook Projections"
+            "December 2024",
+            "January 2025",
+            "November 2024",
+            "March 2025"
         ]
     },
     {
         "q_number": 84,
         "q_order": 84,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q84",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q84",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "In 2025, which Union Minister inaugurated the Khelo India multipurpose hall in Kamle district, Arunachal Pradesh?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "What is the name of the new defence facility inaugurated by Rajnath Singh in New Delhi\nin November 2025?",
         "options": [
-            "Dharmendra Pradhan",
-            "Anurag Thakur",
-            "Kiren Rijiju",
-            "Mansukh Mandaviya"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Tennis Grand Slam Titles Records",
-            "Australian Open Finals Outcomes"
+            "DPSU Bhawan",
+            "National Defence Hub",
+            "India Defence Parisar",
+            "Defence PSU Nilayam"
         ]
     },
     {
         "q_number": 85,
         "q_order": 85,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q85",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q85",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Which Pakistani female cricketer was inducted into the ICC Hall of Fame in June 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "In October 2024, which of the following state governments launched India’s first\nintegrated state-level Cyber Command and Control Centre to serve as a comprehensive\nhub for handling grievances through multiple channels, including a helpline, web portal\nand mobile app?",
         "options": [
-            "Diana Baig",
-            "Nida Dar",
-            "Sana Mir",
-            "Bismah Maroof"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Telecom Telecom Valuation Projections",
-            "World Wi-Fi Day Declarations"
+            "Kerala",
+            "Chhattisgarh",
+            "Haryana",
+            "Maharashtra"
         ]
     },
     {
         "q_number": 86,
         "q_order": 86,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q86",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q86",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "World Ocean Day 2025, observed on 8 June, emphasised which of the following themes?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "In September 2025, which range of Kaziranga National Park and Tiger Reserve was\nannounced to open first for the 2025–26 tourist season?",
         "options": [
-            "Blue Future, Green Planet",
-            "Wonder: Sustaining what sustains us",
-            "Sustain the Sea",
-            "Revive Ocean Life"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Current Affairs",
-            "Science and Tech Foundations",
-            "National Semiconductor Chip Design Infrastructure"
+            "Bagori Range",
+            "Kohora Range",
+            "Burapahar Range",
+            "Agaratoli Range"
         ]
     },
     {
         "q_number": 87,
         "q_order": 87,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q87",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q87",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Who among the following was appointed as a Whole-time Member (Life) at the Insurance Regulatory and Development Authority of India (IRDAI) in March 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Who developed the Adarsh Sports Complex in Jaipur that was inaugurated in April\n2025?",
         "options": [
-            "Dinesh Khara",
-            "Ramesh B Iyer",
-            "Ajay Kumar Bhalla",
-            "Swaminathan S Iyer"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Current Affairs",
-            "State Tourism Infrastructure Programs",
-            "Jungle Safari Vistadome Trains"
+            "Jaipur Development Authority (JDA)",
+            "Jaipur Municipal Corporation - Greater (JMC-G)",
+            "Ministry of Youth Affairs and Sports",
+            "Rajasthan Sports Authority"
         ]
     },
     {
         "q_number": 88,
         "q_order": 88,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q88",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q88",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Where was India’s first wooden Gurdwara, Sri Nanak Niwas, constructed in Punjab in July 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "In April 2025, which international organisation acknowledged India’s achievement in\nlifting 171 million people out of extreme poverty?",
         "options": [
-            "Moga",
-            "Abohar",
-            "Khanna",
-            "Fazilka"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Space Electronics Components",
-            "Indigenous Indian Microprocessors Specifications"
+            "Asian Development Bank",
+            "United Nations",
+            "World Bank",
+            "International Monetary Fund"
         ]
     },
     {
         "q_number": 89,
         "q_order": 89,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q89",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q89",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Which of the following is the goal of the India AI Safety Institute set up in January 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "As of 11 June 2025, approximately how much aid did Punjab National Bank (PNB)\nprovide under the Rakshak Plus Scheme for martyrs' families?",
         "options": [
-            "Promoting online gaming",
-            "Developing quantum computers",
-            "Ensuring safe and ethical AI",
-            "Regulating social media ads"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Current Affairs",
-            "Cue Sports Tournaments",
-            "Asian Snooker Championship Records"
+            "₹17 crore",
+            "₹37 crore",
+            "₹7 crore",
+            "₹27 crore"
         ]
     },
     {
         "q_number": 90,
         "q_order": 90,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q90",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q90",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "In July 2025, which investigative authority unearthed over ₹24 crore in unaccounted assets in Karnataka?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Before the approval of caste census in 2025, the last major attempt to gather castebased data at the national level was made through which exercise?",
         "options": [
-            "Income Tax Department",
-            "Karnataka Lokayukta",
-            "Enforcement Directorate",
-            "Central Bureau of Investigation"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "General Awareness",
-            "National Transport Construction Feats",
-            "Pamban Maritime Lift Mechanisms"
+            "Census of India, 1971",
+            "National Sample Survey, 2005",
+            "Socio-Economic and Caste Census (SECC), 2011",
+            "Economic Census of 2001"
         ]
     },
     {
         "q_number": 91,
         "q_order": 91,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q91",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q91",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "How much carbon sink does the Revised Green India Mission (GIM) Plan released in 2025 aim to create by 2030?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Where was the Senior Asian Wrestling Championship 2025 held?",
         "options": [
-            "4 billion tonnes",
-            "2.5 billion tonnes",
-            "1 billion tonnes",
-            "3.39 billion tonnes"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Bilateral State Handover Conventions",
-            "Sovereignty Deal Accords"
+            "Uzbekistan",
+            "Jordan",
+            "Qatar",
+            "Saudi Arabia"
         ]
     },
     {
         "q_number": 92,
         "q_order": 92,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q92",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q92",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "As of April 2025, which Ministry/Department approved 10 Plastic Parks in different states under the Scheme for Setting up of Plastic Parks in India?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "In January 2025, Gujarat Chief Minister Bhupendra Patel inaugurated the Khel\nMahakumbh 3.0 in which city?",
         "options": [
-            "Department of Pharmaceuticals",
-            "Ministry of Power",
-            "Department of Chemicals and Petro-Chemicals",
-            "Ministry of Environment, Forest and Climate Change"
-        ],
-        "correct_answer": "C",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Environmental Compliance Waste Rules",
-            "End-of-Life Vehicles Frameworks"
+            "Ahmedabad",
+            "Rajkot",
+            "Vadodara",
+            "Surat"
         ]
     },
     {
         "q_number": 93,
         "q_order": 93,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q93",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q93",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Which of the following female runners won the women’s race in the Paris Marathon 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Which city hosted the prestigious Michelin Guide awards in February 2025?",
         "options": [
-            "Angela Tanui",
-            "Dera Dida",
-            "Letesenbet Gidey",
-            "Bedatu Hirpa"
-        ],
-        "correct_answer": "A",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Seismological Occurrence Summaries",
-            "Earthquake Record Metrics"
+            "Birmingham, England",
+            "Cardiff, Wales",
+            "Glasgow, Scotland",
+            "Edinburgh, Scotland"
         ]
     },
     {
         "q_number": 94,
         "q_order": 94,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q94",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q94",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Which of the following labs under the Defence Research and Development Organisation (DRDO), successfully conducted high-altitude trials of the Indigenous On-Board Oxygen Generating System (OBOGS)-based Integrated Life Support System (ILSS) for the LCA Tejas aircraft, on March 04, 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Which important day commemorating India’s victory over Pakistan was observed on 26\nJuly 2025?",
         "options": [
-            "Aerial Delivery Research and Development Establishment (ADRDE)",
-            "Defence Bio-Engineering & Electro Medical Laboratory (DEBEL)",
-            "Defence Electronics Research Laboratory (DLRL)",
-            "Defence Laboratory Jodhpur (DLJ)"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "General Awareness",
-            "National Housing Flagship Programs",
-            "Pradhan Mantri Awas Yojana Urban Completions"
+            "Kargil Vijay Diwas",
+            "Republic Day",
+            "Independence Day",
+            "Border Security Day"
         ]
     },
     {
         "q_number": 95,
         "q_order": 95,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q95",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q95",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Who joined as the Mission Director of Atal Innovation Mission under NITI Aayog in 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "What was the central focus of the 7th Future Food Forum 2025 held in Dubai, UAE?",
         "options": [
-            "Poonam Gupta",
-            "B S Subrahmanyam",
-            "V. K. Paul",
-            "Deepak Bagla"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "National Para Sports Awards Recipients",
-            "Arjuna Award Lifetime Winners"
+            "Advancing food security, trade and innovation",
+            "Building a circular economy for global manufacturing networks",
+            "Enhancing tourism-led growth through digital platforms",
+            "Strengthening financial inclusion and fintech cooperation"
         ]
     },
     {
         "q_number": 96,
         "q_order": 96,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q96",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q96",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "In June 2025, the Government of India launched which of the following new disaster management tech platforms?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Who set the record for the highest individual score in the history of the Champions\nTrophy innings with 165 runs?",
         "options": [
-            "Integrated Centre Room for Emergency Response",
-            "Integrated Control Room for Emergency Response",
-            "Integrated Common Response for Emergency Response",
-            "Indian Control Room for Emergency Response"
-        ],
-        "correct_answer": "B",
-        "difficulty": "easy",
-        "tags": [
-            "Current Affairs",
-            "National Field Accomplishments",
-            "Arjuna Award Track and Field Athletics"
+            "Josh Inglis",
+            "Alex Carey",
+            "Ibrahim Zadran",
+            "Ben Duckett\n\""
         ]
     },
     {
         "q_number": 97,
         "q_order": 97,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q97",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q97",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "What is the name of Google’s largest campus in India, unveiled in February 2025, that marks a milestone in the ongoing seismic shift in technology?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Who conferred awards to cities under the Swachh Vayu Sarvekshan Awards 2025?",
         "options": [
-            "Mahakaya",
-            "Kshitij",
-            "Ananta",
-            "Vishaal"
-        ],
-        "correct_answer": "C",
-        "difficulty": "easy",
-        "tags": [
-            "Current Affairs",
-            "State Civil Administration surprise inspections",
-            "Rajasthan Agriculture Godown Raids"
+            "Finance Minister, GoI",
+            "President of India",
+            "Prime Minister of India",
+            "Environment Minister, GoI"
         ]
     },
     {
         "q_number": 98,
         "q_order": 98,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q98",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q98",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "Who inaugurated the newly established Hedging Desk in Pune in 2025?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Who, as a digital content creator, co-founded Monk Entertainment and was a prominent\nfigure in 2025?",
         "options": [
-            "Uddhav Thackeray",
-            "Eknath Shinde",
-            "Sharad Pawar",
-            "Devendra Fadnavis"
-        ],
-        "correct_answer": "D",
-        "difficulty": "easy",
-        "tags": [
-            "Current Affairs",
-            "Digital Legislative Platform Enrolments",
-            "National e-Vidhan Application Assembly Systems"
+            "Abhishek Mishra",
+            "Sanchit Patil",
+            "Jeet Shah",
+            "Ranveer Allahbadia"
         ]
     },
     {
         "q_number": 99,
         "q_order": 99,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q99",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q99",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "As per Union Budget 2025–26, for how many years has the Cotton Mission been planned to enhance cotton productivity, especially in extra-long staple varieties?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "As notified in February 2025, which of the following companies introduced India’s first\nAir Quality Index-based parametric insurance for construction workers in the DelhiNational Capital Region?",
         "options": [
-            "5 years",
-            "2 years",
-            "12 years",
-            "10 years"
-        ],
-        "correct_answer": "D",
-        "difficulty": "moderate",
-        "tags": [
-            "General Awareness",
-            "Judiciary Procedure Framework Updates",
-            "Supreme Court Amendment Rules Timeline"
+            "Tata AIG General Insurance",
+            "Go Digit General Insurance Limited",
+            "National Insurance Company Limited",
+            "Star Health and Allied Insurance"
         ]
     },
     {
         "q_number": 100,
         "q_order": 100,
-        "id": "rrb_group_d_cbt_2025_12_02_shift_1_cen_08_2024_en_q100",
+        "id": "rrb_group_d_cbt_2026_02_02_shift_1_cen_08_2024_q100",
         "question_type": "mcq",
-        "subject_id": "general_awareness_current_affairs",
-        "question": "How many indigenously developed weapon systems were released by Defence Research and Development Organization (DRDO) in June 2024 to Indian armed forces under the emergency procurement clause?",
+        "subject_id": "general_awareness_and_current_affairs",
+        "question": "Which student-led national case competition launched in October 2025 aims to address\nmalnutrition and promotes SDG 2 (Zero Hunger) and SDG 3 (Good Health & Wellbeing)?",
         "options": [
-            "38",
-            "28",
-            "18",
-            "48"
-        ],
-        "correct_answer": "B",
-        "difficulty": "moderate",
-        "tags": [
-            "Current Affairs",
-            "Forestry Revitalization Plans",
-            "Green India Mission Vulnerable Landscapes"
+            "Swasth India Mission",
+            "Yukti – Nutrition Nirmaan",
+            "Udaan – Education for All",
+            "Viksit Bharat Challenge"
         ]
     }
 ]

@@ -1,0 +1,20 @@
+{
+  "name": "exam-json-tool",
+  "version": "1.0.0",
+  "description": "Offline browser tool to extract bilingual (English+Hindi) MCQ exam PDFs into JSON with answer key, via mupdf-wasm rendering + Tesseract.js OCR + colour-based answer detection.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/fetch-vendor.mjs",
+    "setup:best": "node scripts/fetch-vendor.mjs --best eng hin",
+    "start": "node server.mjs",
+    "serve": "node server.mjs"
+  },
+  "dependencies": {
+    "mupdf": "^1.28.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.1"
+  }
+}
