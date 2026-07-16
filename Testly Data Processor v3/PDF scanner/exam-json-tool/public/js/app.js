@@ -37,7 +37,7 @@ const S = {
   enImages: [],      // content-page images aligned to core's page index
   hiImages: [],
   examInfo: null,    // the editable exam_info object shown before Export
-  baseDir: null,     // FileSystemDirectoryHandle for the folder holding "FINAL READY FILE"
+  baseDir: null,     // FileSystemDirectoryHandle for the folder exports are saved into
   showPdf: false,
   pdfZoom: 1,
   imgCache: new Map(),
@@ -959,7 +959,6 @@ function download(name, obj) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 const base = () => (S.files.en?.name || S.files.hi?.name || S.savedBase || 'exam').replace(/\.(pdf|json)$/i, '');
-const sanitizeName = (s) => (s || '').replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ').trim();
 // The exam-format filename = the English PDF's name minus its language suffix
 // (" en" / " english" / " hi" / " hindi") and extension, + ".json".
 function exportFileName() {
@@ -973,7 +972,7 @@ function setExportMsg(msg, warn) {
 // Show which folder exports go into (the handle only exposes its last segment).
 function updateFolderLabel() {
   const n = $('#folder-name'); if (!n) return;
-  n.textContent = S.baseDir ? `${S.baseDir.name} / FINAL READY FILE / …` : "not set — you'll pick it on first export";
+  n.textContent = S.baseDir ? S.baseDir.name : "not set — you'll pick it on first export";
   const btn = $('#btn-folder'); if (btn) btn.classList.toggle('hidden', !('showDirectoryPicker' in window));
 }
 // Explicitly pick a new save folder (the "Change…" button), replacing any
@@ -985,11 +984,11 @@ async function chooseBaseDir() {
     S.baseDir = handle;
     try { await idbPut('baseDir', handle); } catch {}
     updateFolderLabel();
-    setExportMsg(`Save folder set to "${handle.name}". Exports go to ${handle.name} / FINAL READY FILE / <exam name> / …`);
+    setExportMsg(`Save folder set to "${handle.name}". Exports go directly into this folder.`);
   } catch (e) { if (e && e.name !== 'AbortError') { console.error(e); setExportMsg('Folder pick failed: ' + (e && e.message), true); } }
 }
 
-// Get (and remember) the folder that holds "FINAL READY FILE". The handle is
+// Get (and remember) the folder exports are saved into. The handle is
 // cached in IndexedDB so it's picked only once; permission is re-checked each run.
 async function getBaseDirHandle() {
   if (S.baseDir) {
@@ -1002,15 +1001,13 @@ async function getBaseDirHandle() {
   try { await idbPut('baseDir', handle); } catch {}
   return handle;
 }
-// Save the exam-format JSON into  <picked>/FINAL READY FILE/<exam_name>/<file>.json,
-// creating the folders if missing. Falls back to a plain download when the File
-// System Access API isn't available (Firefox/Safari).
+// Save the exam-format JSON directly into the picked folder. Falls back to a
+// plain download when the File System Access API isn't available (Firefox/Safari).
 async function saveExamJson(obj) {
   const fileName = exportFileName();
-  const examName = sanitizeName(S.examInfo?.exam_name) || 'Exam';
   if (!('showDirectoryPicker' in window)) {
     download(fileName, obj);
-    setExportMsg(`Saved "${fileName}" to Downloads. Auto-foldering needs Chrome/Edge — expected: FINAL READY FILE / ${examName} / ${fileName}`, true);
+    setExportMsg(`Saved "${fileName}" to Downloads. Auto-foldering needs Chrome/Edge.`, true);
     return;
   }
   let dir;
@@ -1019,13 +1016,11 @@ async function saveExamJson(obj) {
   if (!dir) return;
   updateFolderLabel();
   try {
-    const finalDir = dir.name === 'FINAL READY FILE' ? dir : await dir.getDirectoryHandle('FINAL READY FILE', { create: true });
-    const examDir = await finalDir.getDirectoryHandle(examName, { create: true });
-    const fh = await examDir.getFileHandle(fileName, { create: true });
+    const fh = await dir.getFileHandle(fileName, { create: true });
     const w = await fh.createWritable();
     await w.write(JSON.stringify(obj, null, 2));
     await w.close();
-    setExportMsg(`✓ Saved to  FINAL READY FILE / ${examName} / ${fileName}`);
+    setExportMsg(`✓ Saved "${fileName}" to ${dir.name}`);
   } catch (e) {
     console.error(e);
     download(fileName, obj);
@@ -1170,9 +1165,9 @@ async function finish() {
 }
 $('#btn-finish').addEventListener('click', finish);
 
-// Load the remembered "FINAL READY FILE" parent folder (if the user picked one
-// before) so the exam-format save doesn't re-prompt every time. Kept across
-// papers — "Finish & clear" does NOT delete it.
+// Load the remembered save folder (if the user picked one before) so the
+// exam-format save doesn't re-prompt every time. Kept across papers —
+// "Finish & clear" does NOT delete it.
 async function initBaseDir() { try { S.baseDir = (await idbGet('baseDir')) || null; } catch { S.baseDir = null; } updateFolderLabel(); }
 $('#btn-folder').addEventListener('click', chooseBaseDir);
 initBaseDir();

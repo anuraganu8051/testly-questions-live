@@ -52,11 +52,10 @@ input/output schemas.
    updates live. **↻ Recalculate from questions** refreshes total/subjects/
    difficulty after you delete questions.
 7. **Export → "Download JSON (exam format)"** → the bilingual schema below.
-   Saves into `FINAL READY FILE / <exam_name> / <english-pdf-name>.json` (folder
-   from `exam_info.exam_name`; filename = the English PDF's name minus its
-   language suffix). You pick the folder holding `FINAL READY FILE` once (File
-   System Access API, Chrome/Edge); existing folders are reused, and the
-   **📁 Change…** button re-picks it. Other browsers fall back to a plain download.
+   Saves as `<english-pdf-name>.json` directly into the folder you pick (filename
+   = the English PDF's name minus its language suffix). You pick the save folder
+   once (File System Access API, Chrome/Edge); it's reused on later exports, and
+   the **📁 Change…** button re-picks it. Other browsers fall back to a plain download.
 8. **Auto-save / resume**: the session (edits, matches, and the exam-info form)
    is saved in the browser (IndexedDB) on every change, so reopening the app
    restores it automatically — no re-running. After downloading, click
