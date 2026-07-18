@@ -88,25 +88,8 @@ Maths & formulae:
   - Represent maths, chemical formulae, fractions, powers, roots, symbols, etc.
     using real Unicode (UTF-8) characters wherever possible — e.g. ½, x², √, ×,
     ÷, →, °, H₂O, CO₂, 14.28%, a/b.
-  - Only if a construct cannot be written faithfully in Unicode (stacked
-    fractions, matrices, nested radicals, integrals), fall back to inline LaTeX
-    for just that part, wrapped in $…$, e.g.
-    "$\frac{5^{3x+4}+125^{x+1}}{125^{x+1}-5^{3x+2}}$".
-  - Never render a formula as an image reference or as garbled text.
-  - (You don't add any latex flag — the tool auto-detects a $…$ span and tags
-    that content block "latex": "true" in the exported schema.)
 
-Layout & formatting:
-  - Output each question as ONE flat line — do NOT add "\n" line breaks. The tool
-    rebuilds the layout for the two special shapes below from the markers you keep.
-  - Statements/conclusions questions: keep the literal labels "Statements:" and
-    "Conclusions:" (Hindi "कथनः" / "निष्कर्षः"), and label each conclusion
-    "(I):", "(II):", … The tool splits these onto their own lines and bolds the
-    labels automatically.
-  - Number/symbol series questions: keep the whole series inline and verbatim,
-    including the "(Left) … (Right)" (Hindi "(बाएं) … (दाएं)") wrapper and every
-    symbol (& £ $ * # € % © …), e.g.
-    "(Left) 6 7 8 9 & 5 £ & $ £ $ 1 * * # * € 8 % 8 © 7 (Right)".
+  - Never render a formula as an image reference or as garbled text.
 
 Hard rules:
   - Output ONLY a JSON array. No prose, no markdown, no ``` fences.
@@ -125,6 +108,9 @@ Output shape:
   { "question": "…", "options": ["…", "…", "…", "…"] },
   { "question": "…", "options": ["…", "…", "…", "…"] }
 ]
+
+Note: dont change any thing in question and option. give as it is written in
+the pdf.
 ```
 
 ## Extraction prompt — English PDF → JSON
@@ -134,6 +120,36 @@ translate" line), and keep the **Maths & formulae** block unchanged. English is
 aligned by content, so order matters less, but keeping PDF order is still safest.
 You may optionally add `"q_number"`, `"q_order"`, `"id"`, `"question_type"` per
 object — the tool passes any extra fields through untouched.
+
+---
+
+## Extraction prompt — Difficulty & tags JSON
+
+Paste this to an LLM together with the PDF to generate a difficulty/tags
+side-file, merged into the output schema by matching `id` (see "Output schema"
+below) — not positional.
+
+```
+For this pdf give me json of format:
+[
+  {
+    "id": "…",
+    "difficulty": "", "tags": []
+  }
+]
+
+Go through the PDF in order, from the first question to the last, and emit one
+object per question.
+
+  - "id": start from "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_en_q1"
+    and increment only the trailing question number per question, in PDF
+    order (…_q1, …_q2, …_q3, …). Swap the date/shift/CEN segment for whatever
+    exam this PDF actually is.
+  - "difficulty": one of "easy", "moderate", "hard".
+  - "tags": an array of relevant topic tags for the question.
+
+Output ONLY a JSON array. No prose, no markdown, no ``` fences.
+```
 
 ---
 

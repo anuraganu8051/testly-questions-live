@@ -1036,6 +1036,78 @@ $('#btn-copy').addEventListener('click', async () => {
   $('#btn-copy').textContent = 'Copied!'; setTimeout(() => ($('#btn-copy').textContent = 'Copy JSON'), 1200);
 });
 
+// ---------------------- LLM extraction prompts (copy-to-clipboard) ---------------------
+const PROMPT_HINDI_EXTRACTION = `You are extracting questions from a Hindi RRB exam answer-key PDF into JSON.
+
+Go through the PDF in order, from the first question to the last. For EVERY
+question, output one JSON object with exactly these two fields:
+
+  - "question": the full question text in Hindi, exactly as printed. Keep any
+    English words/glosses shown in parentheses, e.g. "निषेचन (Fertilisation)".
+    Do NOT include the "Q.1" / "प्र.1" question-number marker.
+  - "options": an array of EXACTLY 4 strings — the four options in the printed
+    top-to-bottom order (A, B, C, D). Include ONLY the option text; do NOT
+    include the "A." / "B." letter labels, the tick/cross icons, or any colour.
+
+Maths & formulae:
+  - Represent maths, chemical formulae, fractions, powers, roots, symbols, etc.
+    using real Unicode (UTF-8) characters wherever possible — e.g. ½, x², √, ×,
+    ÷, →, °, H₂O, CO₂, 14.28%, a/b.
+
+  - Never render a formula as an image reference or as garbled text.
+
+Hard rules:
+  - Output ONLY a JSON array. No prose, no markdown, no \`\`\` fences.
+  - One object per question, in the SAME order they appear in the PDF. Do not
+    sort, renumber, deduplicate, or reorder the options.
+  - Do NOT include the correct answer, the "Ans" label, "Question ID",
+    "Option N ID", "Question Type", "Status", or "Chosen Option" — ignore that
+    metadata table entirely.
+  - Do NOT translate anything. Preserve the Devanagari text as UTF-8.
+  - Every question must have exactly 4 options. If a question or option is an
+    image/figure with no readable text, use an empty string "" for it rather
+    than guessing.
+
+Output shape:
+[
+  { "question": "…", "options": ["…", "…", "…", "…"] },
+  { "question": "…", "options": ["…", "…", "…", "…"] }
+]
+
+Note: dont change any thing in question and option. give as it is written in
+the pdf.`;
+
+const PROMPT_DIFFICULTY_TAGS = `For this pdf give me json of format:
+[
+  {
+    "id": "…",
+    "difficulty": "", "tags": []
+  }
+]
+
+Go through the PDF in order, from the first question to the last, and emit one
+object per question.
+
+  - "id": start from "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_en_q1"
+    and increment only the trailing question number per question, in PDF
+    order (…_q1, …_q2, …_q3, …). Swap the date/shift/CEN segment for whatever
+    exam this PDF actually is.
+  - "difficulty": one of "easy", "moderate", "hard".
+  - "tags": an array of relevant topic tags for the question.
+
+Output ONLY a JSON array. No prose, no markdown, no \`\`\` fences.`;
+
+function wireCopyPromptBtn(id, text, label) {
+  const btn = $(id);
+  btn.addEventListener('click', async () => {
+    await navigator.clipboard.writeText(text);
+    btn.textContent = '✓ Copied!';
+    setTimeout(() => (btn.textContent = label), 1200);
+  });
+}
+wireCopyPromptBtn('#btn-copy-prompt-hi', PROMPT_HINDI_EXTRACTION, '📋 Copy Hindi extraction prompt');
+wireCopyPromptBtn('#btn-copy-prompt-tags', PROMPT_DIFFICULTY_TAGS, '📋 Copy difficulty & tags prompt');
+
 // ---------------------- auto-save / restore (IndexedDB) ---------------------
 // The whole review session is kept in the browser so closing the tab and
 // reopening the app restores exactly where you left off — no re-running the
