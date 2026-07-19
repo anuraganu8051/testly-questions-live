@@ -60,7 +60,7 @@
             "en": "General Intelligence and Reasoning",
             "hi": "सामान्य बुद्धिमत्ता एवं तर्कशक्ति"
           },
-          "subject_code": "general_intelligence_and_reasoning",
+          "subject_code": "general_intelligence_reasoning",
           "total_questions": 30
         },
         {
@@ -68,7 +68,7 @@
             "en": "General Awareness and Current Affairs",
             "hi": "सामान्य ज्ञान एवं वर्तमान घटनाएँ"
           },
-          "subject_code": "general_awareness_and_current_affairs",
+          "subject_code": "general_awareness_current_affairs",
           "total_questions": 20
         }
       ],
@@ -3816,7 +3816,7 @@
         "q_order": 51,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q51",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -3889,7 +3889,7 @@
         "q_order": 52,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q52",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -3962,7 +3962,7 @@
         "q_order": 53,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q53",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4037,7 +4037,7 @@
         "q_order": 54,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q54",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4111,7 +4111,7 @@
         "q_order": 55,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q55",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4184,7 +4184,7 @@
         "q_order": 56,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q56",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4258,7 +4258,7 @@
         "q_order": 57,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q57",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4332,7 +4332,7 @@
         "q_order": 58,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q58",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4406,7 +4406,7 @@
         "q_order": 59,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q59",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4479,7 +4479,7 @@
         "q_order": 60,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q60",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4553,7 +4553,7 @@
         "q_order": 61,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q61",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4627,7 +4627,7 @@
         "q_order": 62,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q62",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4700,7 +4700,7 @@
         "q_order": 63,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q63",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4775,7 +4775,7 @@
         "q_order": 64,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q64",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4849,7 +4849,7 @@
         "q_order": 65,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q65",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4922,7 +4922,7 @@
         "q_order": 66,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q66",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -4997,7 +4997,7 @@
         "q_order": 67,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q67",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5071,7 +5071,7 @@
         "q_order": 68,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q68",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5145,7 +5145,7 @@
         "q_order": 69,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q69",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5219,7 +5219,7 @@
         "q_order": 70,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q70",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5293,7 +5293,7 @@
         "q_order": 71,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q71",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5367,7 +5367,7 @@
         "q_order": 72,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q72",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5440,7 +5440,7 @@
         "q_order": 73,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q73",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5515,7 +5515,7 @@
         "q_order": 74,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q74",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5589,7 +5589,7 @@
         "q_order": 75,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q75",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5663,7 +5663,7 @@
         "q_order": 76,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q76",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5737,7 +5737,7 @@
         "q_order": 77,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q77",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5811,7 +5811,7 @@
         "q_order": 78,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q78",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5885,7 +5885,7 @@
         "q_order": 79,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q79",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -5959,7 +5959,7 @@
         "q_order": 80,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q80",
         "question_type": "mcq",
-        "subject_id": "general_intelligence_and_reasoning",
+        "subject_id": "general_intelligence_reasoning",
         "question": [
           {
             "type": "text",
@@ -6032,7 +6032,7 @@
         "q_order": 81,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q81",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6107,7 +6107,7 @@
         "q_order": 82,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q82",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6182,7 +6182,7 @@
         "q_order": 83,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q83",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6257,7 +6257,7 @@
         "q_order": 84,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q84",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6332,7 +6332,7 @@
         "q_order": 85,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q85",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6407,7 +6407,7 @@
         "q_order": 86,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q86",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6482,7 +6482,7 @@
         "q_order": 87,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q87",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6557,7 +6557,7 @@
         "q_order": 88,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q88",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6632,7 +6632,7 @@
         "q_order": 89,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q89",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6706,7 +6706,7 @@
         "q_order": 90,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q90",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6781,7 +6781,7 @@
         "q_order": 91,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q91",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6856,7 +6856,7 @@
         "q_order": 92,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q92",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -6931,7 +6931,7 @@
         "q_order": 93,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q93",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -7006,7 +7006,7 @@
         "q_order": 94,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q94",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -7082,7 +7082,7 @@
         "q_order": 95,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q95",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -7157,7 +7157,7 @@
         "q_order": 96,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q96",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -7231,7 +7231,7 @@
         "q_order": 97,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q97",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -7306,7 +7306,7 @@
         "q_order": 98,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q98",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -7381,7 +7381,7 @@
         "q_order": 99,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q99",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",
@@ -7456,7 +7456,7 @@
         "q_order": 100,
         "id": "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q100",
         "question_type": "mcq",
-        "subject_id": "general_awareness_and_current_affairs",
+        "subject_id": "general_awareness_current_affairs",
         "question": [
           {
             "type": "text",

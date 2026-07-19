@@ -141,7 +141,7 @@ For this pdf give me json of format:
 Go through the PDF in order, from the first question to the last, and emit one
 object per question.
 
-  - "id": start from "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_en_q1"
+  - "id": start from "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q1"
     and increment only the trailing question number per question, in PDF
     order (…_q1, …_q2, …_q3, …). Swap the date/shift/CEN segment for whatever
     exam this PDF actually is.

@@ -879,6 +879,7 @@ function eiSet(path, raw, type) {
   setPath(S.examInfo, path, val);
 }
 function renderExamInfo() {
+  updatePageTitle();
   const wrap = $('#examinfo-form'); if (!wrap) return;
   wrap.innerHTML = '';
   if (!S.examInfo) return;
@@ -967,7 +968,20 @@ function langJson(list) {
   return { meta: { generator: 'exam-json-tool', createdAt: new Date().toISOString(), count: list.length },
     questions: list.map((q, i) => ({ id: i + 1, section: q.section || null, ...pack(q), needsReview: !!q.needsReview })) };
 }
-function updateExport() { $('#preview').value = JSON.stringify(buildFinalFormat(), null, 2); scheduleSave(); }
+function updateExport() { $('#preview').value = JSON.stringify(buildFinalFormat(), null, 2); scheduleSave(); updatePageTitle(); }
+
+// Reflects the exam's Display name (exam_info.exam_display_name) at the top of
+// the page — in the <h1> badge and the browser tab title — once data is
+// present (freshly derived, edited, or restored from a prior session).
+function updatePageTitle() {
+  const badge = $('#exam-name-badge');
+  const name = S.examInfo && S.examInfo.exam_display_name;
+  if (badge) {
+    badge.textContent = name || '';
+    badge.classList.toggle('hidden', !name);
+  }
+  document.title = name ? `${name} — Bilingual Exam PDF → JSON` : 'Bilingual Exam PDF → JSON';
+}
 
 function download(name, obj) {
   const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
@@ -1104,7 +1118,7 @@ const PROMPT_DIFFICULTY_TAGS = `For this pdf give me json of format:
 Go through the PDF in order, from the first question to the last, and emit one
 object per question.
 
-  - "id": start from "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_en_q1"
+  - "id": start from "rrb_group_d_cbt_2025_12_05_shift_2_cen_08_2024_q1"
     and increment only the trailing question number per question, in PDF
     order (…_q1, …_q2, …_q3, …). Swap the date/shift/CEN segment for whatever
     exam this PDF actually is.
