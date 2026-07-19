@@ -2286,6 +2286,7 @@
             "content": [
               {
                 "type": "text",
+                "latex": "true",
                 "value": {
                   "en": "$15$",
                   "hi": "$15$"
@@ -2311,6 +2312,7 @@
             "content": [
               {
                 "type": "text",
+                "latex": "true",
                 "value": {
                   "en": "$125$",
                   "hi": "$125$"

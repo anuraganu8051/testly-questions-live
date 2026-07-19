@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JSON Checker &amp; Find/Replace</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+        background: #f4f4f9;
+        margin: 0;
+        color: #222;
+      }
+      .container {
+        max-width: 95%;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      h2 { margin-top: 0; }
+      h3 { margin-bottom: 6px; }
+      label { font-weight: bold; margin-bottom: 8px; display: block; color: #333; }
+      .editor-wrap {
+        display: flex;
+        height: 380px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        overflow: hidden;
+        resize: vertical;
+      }
+      .gutter {
+        flex: none;
+        width: 48px;
+        overflow: hidden;
+        padding: 10px 6px 10px 0;
+        box-sizing: border-box;
+        text-align: right;
+        background: #f0f0f2;
+        color: #999;
+        font-family: monospace;
+        font-size: 13px;
+        line-height: 20px;
+        white-space: pre;
+        user-select: none;
+        border-right: 1px solid #ddd;
+      }
+      .gutter .err-line {
+        color: #fff;
+        background: #dc3545;
+        border-radius: 3px;
+        padding: 0 4px;
+        margin-right: -4px;
+      }
+      textarea#input {
+        flex: 1;
+        min-width: 0;
+        padding: 10px;
+        box-sizing: border-box;
+        border: none;
+        outline: none;
+        font-family: monospace;
+        font-size: 13px;
+        line-height: 20px;
+        white-space: pre;
+        overflow-wrap: normal;
+        resize: none;
+      }
+      .error-snippet {
+        margin-top: 8px;
+        background: rgba(0,0,0,0.85);
+        color: #f8f8f2;
+        padding: 8px 12px;
+        border-radius: 4px;
+        font-family: monospace;
+        font-size: 12.5px;
+        white-space: pre;
+        overflow-x: auto;
+      }
+      .error-snippet .caret { color: #ff6b6b; }
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        margin: 12px 0 20px;
+      }
+      button {
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 10px 16px;
+        cursor: pointer;
+        border-radius: 4px;
+        font-size: 14px;
+        font-weight: bold;
+      }
+      button:hover { background: #0056b3; }
+      button.secondary { background: #6c757d; }
+      button.secondary:hover { background: #545b62; }
+      button.copy-btn { background: #28a745; }
+      button.copy-btn:hover { background: #1e7e34; }
+
+      .findreplace-box {
+        margin-bottom: 22px;
+        padding: 15px;
+        background: #eef;
+        border-radius: 4px;
+        border: 1px solid #ccd;
+      }
+      .fr-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-bottom: 10px;
+      }
+      .fr-grid input[type="text"] {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 8px 10px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        font-family: monospace;
+        font-size: 13px;
+      }
+      .fr-opts { display: flex; gap: 18px; align-items: center; margin-bottom: 10px; font-weight: normal; color: #333; font-size: 13px; }
+      .fr-opts label { display: flex; align-items: center; gap: 5px; font-weight: normal; margin: 0; }
+      .fr-status { font-size: 13px; color: #555; margin-left: 6px; }
+
+      .report {
+        padding: 14px 16px;
+        border-radius: 4px;
+        margin-bottom: 20px;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .report.ok { background: #d4edda; border: 1px solid #c3e6cb; color: #155724; }
+      .report.bad { background: #f8d7da; border: 1px solid #f5c6cb; color: #721c24; }
+      .report.warn { background: #fff3cd; border: 1px solid #ffeeba; color: #856404; }
+      .report ul { margin: 8px 0 0; padding-left: 20px; }
+      .report code { background: rgba(0,0,0,0.06); padding: 1px 5px; border-radius: 3px; }
+
+      .output-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 4px 0 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav style="max-width:95%;margin:0 auto 12px;font:13px sans-serif;">
+      <a href="index.html" style="color:#007bff;text-decoration:none;">◂ Bilingual PDF → JSON tool</a>
+      &nbsp;·&nbsp;
+      <a href="step1-scrape.html" style="color:#007bff;text-decoration:none;">Step 1 · Raw data scraper</a>
+      &nbsp;·&nbsp;
+      <a href="stepn-json-mixer.html" style="color:#007bff;text-decoration:none;">Step N · JSON mixer</a>
+    </nav>
+    <div class="container">
+      <h2>JSON Checker &amp; Find/Replace</h2>
+      <p style="color:#555;margin-top:-6px;">
+        Paste any question-JSON here (any of the pipeline's shapes — this doesn't assume one
+        fixed schema). Validate checks it's syntactically correct JSON and that every item in
+        an array has the same set of fields; Find/Replace edits the raw text in place.
+      </p>
+
+      <label for="input">Paste JSON:</label>
+      <div class="editor-wrap" id="editorWrap">
+        <div class="gutter" id="gutter">1</div>
+        <textarea id="input" placeholder='[{"question": "…", "options": ["…","…","…","…"]}]' spellcheck="false"></textarea>
+      </div>
+
+      <div class="toolbar">
+        <button onclick="validate()">✓ Validate structure</button>
+        <button class="secondary" onclick="prettyPrint()">{ } Pretty-print</button>
+        <button class="copy-btn" id="copyBtn" onclick="copyJson()">Copy JSON</button>
+      </div>
+
+      <div id="reportBox"></div>
+
+      <div class="findreplace-box">
+        <h3>Find &amp; Replace</h3>
+        <div class="fr-grid">
+          <div>
+            <label for="findInput" style="font-size:12px;">Find</label>
+            <input type="text" id="findInput" placeholder="text or /regex/" />
+          </div>
+          <div>
+            <label for="replaceInput" style="font-size:12px;">Replace with</label>
+            <input type="text" id="replaceInput" placeholder="replacement" />
+          </div>
+        </div>
+        <div class="fr-opts">
+          <label><input type="checkbox" id="frRegex" /> Use regex</label>
+          <label><input type="checkbox" id="frCase" /> Match case</label>
+          <button class="secondary" onclick="countMatches()" style="padding:6px 12px;">Count matches</button>
+          <button onclick="replaceAll()" style="padding:6px 12px;">Replace all</button>
+          <span class="fr-status" id="frStatus"></span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function positionToLineCol(text, pos) {
+        let line = 1, col = 1;
+        for (let i = 0; i < pos && i < text.length; i++) {
+          if (text[i] === "\n") { line++; col = 1; } else col++;
+        }
+        return { line, col };
+      }
+
+      // Hand-rolled JSON grammar scanner used ONLY to locate the failure position
+      // when JSON.parse() throws. Different engines format JSON.parse error
+      // messages differently — some include "at position N", newer V8 instead
+      // embeds a truncated context snippet with no position at all — so
+      // regex-scraping the message is unreliable. Re-scanning the text ourselves
+      // against the JSON grammar gives a consistent position on every engine.
+      function locateJsonError(text) {
+        let i = 0;
+        const n = text.length;
+        const isWs = (c) => c === " " || c === "\t" || c === "\n" || c === "\r";
+        const skipWs = () => { while (i < n && isWs(text[i])) i++; };
+        const fail = () => { throw i; };
+        function parseValue() {
+          skipWs();
+          if (i >= n) fail();
+          const c = text[i];
+          if (c === "{") return parseObject();
+          if (c === "[") return parseArray();
+          if (c === '"') return parseString();
+          if (c === "-" || (c >= "0" && c <= "9")) return parseNumber();
+          if (text.startsWith("true", i)) { i += 4; return; }
+          if (text.startsWith("false", i)) { i += 5; return; }
+          if (text.startsWith("null", i)) { i += 4; return; }
+          fail();
+        }
+        function parseString() {
+          if (text[i] !== '"') fail();
+          i++;
+          while (i < n) {
+            const c = text[i];
+            if (c === '"') { i++; return; }
+            if (c === "\\") { i += 2; continue; }
+            if (c === "\n") fail();
+            i++;
+          }
+          fail();
+        }
+        function parseNumber() {
+          const start = i;
+          if (text[i] === "-") i++;
+          while (i < n && text[i] >= "0" && text[i] <= "9") i++;
+          if (text[i] === ".") { i++; while (i < n && text[i] >= "0" && text[i] <= "9") i++; }
+          if (text[i] === "e" || text[i] === "E") {
+            i++;
+            if (text[i] === "+" || text[i] === "-") i++;
+            while (i < n && text[i] >= "0" && text[i] <= "9") i++;
+          }
+          if (i === start) fail();
+        }
+        function parseArray() {
+          i++;
+          skipWs();
+          if (text[i] === "]") { i++; return; }
+          for (;;) {
+            parseValue();
+            skipWs();
+            if (text[i] === ",") { i++; skipWs(); if (text[i] === "]") fail(); continue; }
+            if (text[i] === "]") { i++; return; }
+            fail();
+          }
+        }
+        function parseObject() {
+          i++;
+          skipWs();
+          if (text[i] === "}") { i++; return; }
+          for (;;) {
+            skipWs();
+            if (text[i] !== '"') fail();
+            parseString();
+            skipWs();
+            if (text[i] !== ":") fail();
+            i++;
+            parseValue();
+            skipWs();
+            if (text[i] === ",") { i++; skipWs(); if (text[i] === "}") fail(); continue; }
+            if (text[i] === "}") { i++; return; }
+            fail();
+          }
+        }
+        try {
+          parseValue();
+          skipWs();
+          if (i < n) fail();
+          return null; // scanner found nothing wrong (shouldn't happen if JSON.parse threw)
+        } catch (errPos) {
+          return typeof errPos === "number" ? errPos : i;
+        }
+      }
+
+      function parseWithLocation(text) {
+        try {
+          return { ok: true, value: JSON.parse(text) };
+        } catch (e) {
+          const pos = locateJsonError(text);
+          let line = null, col = null, where = "";
+          if (pos != null) {
+            ({ line, col } = positionToLineCol(text, pos));
+            if (!/line \d+ column \d+/i.test(e.message)) where = ` (line ${line}, column ${col})`;
+          }
+          return { ok: false, error: e.message + where, pos, line, col };
+        }
+      }
+
+      // ---------------------- line-number gutter + error highlight ----------------------
+      const ta = document.getElementById("input");
+      const gutter = document.getElementById("gutter");
+      let errorLine = null;
+
+      function updateGutter() {
+        const lineCount = ta.value.split("\n").length;
+        const rows = [];
+        for (let i = 1; i <= lineCount; i++) {
+          rows.push(i === errorLine ? `<span class="err-line">${i}</span>` : String(i));
+        }
+        gutter.innerHTML = rows.join("\n");
+        gutter.scrollTop = ta.scrollTop;
+      }
+      ta.addEventListener("input", () => { errorLine = null; updateGutter(); });
+      ta.addEventListener("scroll", () => { gutter.scrollTop = ta.scrollTop; });
+      updateGutter();
+
+      // Scrolls the erroring line into view, selects the offending character, and
+      // marks its row red in the gutter — the textarea equivalent of an editor's
+      // red squiggle, since a plain <textarea> can't render one inline.
+      function jumpToError(pos, line) {
+        errorLine = line;
+        updateGutter();
+        if (pos != null) {
+          ta.focus();
+          ta.setSelectionRange(pos, Math.min(pos + 1, ta.value.length));
+        }
+        const lineHeight = 20;
+        ta.scrollTop = Math.max(0, (line - 1) * lineHeight - ta.clientHeight / 2);
+        gutter.scrollTop = ta.scrollTop;
+      }
+
+      function errorSnippet(text, line, col) {
+        const lineText = text.split("\n")[line - 1] || "";
+        const caret = " ".repeat(Math.max(0, col - 1)) + "^";
+        return `<div class="error-snippet">Line ${line}:\n${escapeHtml(lineText)}\n<span class="caret">${caret}</span></div>`;
+      }
+
+      // Best-effort, schema-agnostic structural check: for an array of objects,
+      // find the most common key set and flag items that deviate from it
+      // (missing/extra fields) rather than assuming any single fixed schema.
+      function analyzeArray(arr) {
+        const sigCounts = new Map();
+        const sigOf = (obj) => Object.keys(obj).slice().sort().join("|");
+        arr.forEach((it) => {
+          if (it && typeof it === "object" && !Array.isArray(it)) {
+            const sig = sigOf(it);
+            sigCounts.set(sig, (sigCounts.get(sig) || 0) + 1);
+          }
+        });
+        let baseline = null, best = -1;
+        for (const [sig, c] of sigCounts) if (c > best) { best = c; baseline = sig; }
+        const baselineKeys = baseline ? baseline.split("|").filter(Boolean) : [];
+        const issues = [];
+        arr.forEach((it, i) => {
+          if (it == null || typeof it !== "object" || Array.isArray(it)) {
+            issues.push(`#${i + 1}: item is not an object`);
+            return;
+          }
+          const keys = Object.keys(it);
+          if (sigOf(it) === baseline) return;
+          const missing = baselineKeys.filter((k) => !keys.includes(k));
+          const extra = keys.filter((k) => !baselineKeys.includes(k));
+          const parts = [];
+          if (missing.length) parts.push("missing " + missing.map((k) => "`" + k + "`").join(", "));
+          if (extra.length) parts.push("extra " + extra.map((k) => "`" + k + "`").join(", "));
+          if (parts.length) issues.push(`#${i + 1}: ${parts.join("; ")}`);
+        });
+        return { baselineKeys, issues };
+      }
+
+      // Extra sanity checks for shapes commonly seen in this repo's pipeline —
+      // applied only when the relevant fields are actually present.
+      function shapeChecks(arr) {
+        const notes = [];
+        const idIssues = [];
+        const seenIds = new Map();
+        arr.forEach((it, i) => {
+          if (!it || typeof it !== "object") return;
+          const idKey = "question_id" in it ? "question_id" : ("id" in it ? "id" : null);
+          if (idKey && it[idKey] != null && it[idKey] !== "") {
+            const v = String(it[idKey]);
+            if (seenIds.has(v)) idIssues.push(`#${i + 1}: duplicate ${idKey} "${v}" (also #${seenIds.get(v) + 1})`);
+            else seenIds.set(v, i);
+          }
+          if (Array.isArray(it.options) && it.options.length !== 4) {
+            idIssues.push(`#${i + 1}: options has ${it.options.length} entries, expected 4`);
+          }
+          if (typeof it.answer === "string" && Array.isArray(it.options) && it.options.length) {
+            if (!it.options.includes(it.answer)) idIssues.push(`#${i + 1}: answer text not found among options`);
+          }
+          if (typeof it.correct_answer === "string" && it.correct_answer && !/^[A-D]$/.test(it.correct_answer)) {
+            idIssues.push(`#${i + 1}: correct_answer "${it.correct_answer}" is not a single letter A–D`);
+          }
+        });
+        if (idIssues.length) notes.push(...idIssues);
+        return notes;
+      }
+
+      function renderReport(html, cls) {
+        document.getElementById("reportBox").innerHTML = `<div class="report ${cls}">${html}</div>`;
+      }
+
+      function validate() {
+        const text = document.getElementById("input").value;
+        if (!text.trim()) { renderReport("Nothing to validate — paste some JSON first.", "warn"); return; }
+        const parsed = parseWithLocation(text);
+        if (!parsed.ok) {
+          let html = `✕ Invalid JSON — ${escapeHtml(parsed.error)}`;
+          if (parsed.line != null) {
+            html += errorSnippet(text, parsed.line, parsed.col);
+            jumpToError(parsed.pos, parsed.line);
+          }
+          renderReport(html, "bad");
+          return;
+        }
+        errorLine = null; updateGutter();
+        let root = parsed.value;
+        let target = root;
+        let note = "";
+        // Unwrap the `[{ exam_info, sections }]` bilingual export shape so the
+        // per-question checks run against `sections`, not the 1-item wrapper.
+        if (Array.isArray(root) && root.length === 1 && root[0] && typeof root[0] === "object" &&
+            Array.isArray(root[0].sections)) {
+          target = root[0].sections;
+          note = "Detected shape: <code>[{ exam_info, sections }]</code> — checking <code>sections</code>.<br>";
+        } else if (root && typeof root === "object" && !Array.isArray(root) && Array.isArray(root.sections)) {
+          target = root.sections;
+          note = "Detected shape: <code>{ exam_info, sections }</code> — checking <code>sections</code>.<br>";
+        }
+
+        if (!Array.isArray(target)) {
+          renderReport(`✓ Valid JSON. Root is a <code>${Array.isArray(root) ? "array" : typeof root}</code> — nothing array-shaped to structurally compare.`, "ok");
+          return;
+        }
+        const { baselineKeys, issues } = analyzeArray(target);
+        const shapeIssues = shapeChecks(target);
+        const allIssues = [...issues, ...shapeIssues];
+        const lines = [];
+        lines.push(note + `✓ Valid JSON. ${target.length} item(s).`);
+        if (baselineKeys.length) lines.push(`Common fields: ${baselineKeys.map((k) => "<code>" + escapeHtml(k) + "</code>").join(", ")}`);
+        if (!allIssues.length) {
+          renderReport(lines.join("<br>") + "<br>No structural inconsistencies found.", "ok");
+        } else {
+          const shown = allIssues.slice(0, 30);
+          const more = allIssues.length > shown.length ? `<br>…and ${allIssues.length - shown.length} more.` : "";
+          renderReport(lines.join("<br>") + `<br><b>${allIssues.length} issue(s) found:</b><ul>${shown.map((s) => "<li>" + escapeHtml(s) + "</li>").join("")}</ul>${more}`, "warn");
+        }
+      }
+
+      function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      }
+
+      function prettyPrint() {
+        const text = document.getElementById("input").value;
+        const parsed = parseWithLocation(text);
+        if (!parsed.ok) {
+          let html = `✕ Can't pretty-print — invalid JSON: ${escapeHtml(parsed.error)}`;
+          if (parsed.line != null) {
+            html += errorSnippet(text, parsed.line, parsed.col);
+            jumpToError(parsed.pos, parsed.line);
+          }
+          renderReport(html, "bad");
+          return;
+        }
+        ta.value = JSON.stringify(parsed.value, null, 2);
+        errorLine = null; updateGutter();
+        renderReport("✓ Pretty-printed.", "ok");
+      }
+
+      function copyJson() {
+        const text = document.getElementById("input").value;
+        if (!text) return;
+        navigator.clipboard.writeText(text).then(() => {
+          const btn = document.getElementById("copyBtn");
+          btn.textContent = "Copied!";
+          setTimeout(() => (btn.textContent = "Copy JSON"), 1500);
+        });
+      }
+
+      function buildFindRegex() {
+        const find = document.getElementById("findInput").value;
+        const useRegex = document.getElementById("frRegex").checked;
+        const matchCase = document.getElementById("frCase").checked;
+        if (!find) return null;
+        const flags = "g" + (matchCase ? "" : "i");
+        if (useRegex) {
+          try { return new RegExp(find, flags); }
+          catch (e) { document.getElementById("frStatus").textContent = "Bad regex: " + e.message; return null; }
+        }
+        const escaped = find.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        return new RegExp(escaped, flags);
+      }
+
+      function countMatches() {
+        const re = buildFindRegex();
+        const status = document.getElementById("frStatus");
+        if (!re) { if (!document.getElementById("findInput").value) status.textContent = "Enter something to find."; return; }
+        const text = document.getElementById("input").value;
+        const matches = text.match(re);
+        status.textContent = matches ? `${matches.length} match(es) found.` : "No matches found.";
+      }
+
+      function replaceAll() {
+        const re = buildFindRegex();
+        const status = document.getElementById("frStatus");
+        if (!re) { if (!document.getElementById("findInput").value) status.textContent = "Enter something to find."; return; }
+        const input = document.getElementById("input");
+        const text = input.value;
+        const replacement = document.getElementById("replaceInput").value;
+        const matches = text.match(re);
+        if (!matches) { status.textContent = "No matches found — nothing replaced."; return; }
+        input.value = text.replace(re, replacement);
+        status.textContent = `Replaced ${matches.length} match(es).`;
+        validate();
+      }
+    </script>
+  </body>
+</html>

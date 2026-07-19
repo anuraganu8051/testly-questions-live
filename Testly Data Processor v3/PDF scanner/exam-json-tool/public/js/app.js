@@ -570,7 +570,12 @@ function subjectSelect(i, q) {
     sel.appendChild(new Option(c, c));
   }
   sel.value = cur || '';
-  sel.addEventListener('change', () => { q.subjectId = sel.value; updateExport(); });
+  sel.addEventListener('change', () => {
+    q.subjectId = sel.value;
+    updateSubjectCounts();
+    renderExamInfo();
+    updateExport();
+  });
   return sel;
 }
 
@@ -933,6 +938,17 @@ function recalcExamInfo() {
   if (!S.examInfo) return;
   Object.assign(S.examInfo, computeQuestionDerived(buildSections()));
   renderExamInfo(); updateExport();
+}
+// Lighter-weight than recalcExamInfo(): refreshes each existing subject row's
+// `total_questions` count from the current per-question subject_id values,
+// without rebuilding/reordering the subjects list itself (so a subject that
+// drops to 0 questions keeps its row instead of disappearing mid-edit).
+function updateSubjectCounts() {
+  if (!S.examInfo || !S.examInfo.subjects) return;
+  const fresh = computeQuestionDerived(buildSections());
+  const freshByCode = new Map(fresh.subjects.map((s) => [s.subject_code, s.total_questions]));
+  for (const sub of S.examInfo.subjects) sub.total_questions = freshByCode.get(sub.subject_code) || 0;
+  S.examInfo.total_questions = fresh.total_questions;
 }
 $('#btn-recalc').addEventListener('click', recalcExamInfo);
 // Re-export in the caller's original JSON schema (whatever extra fields their
