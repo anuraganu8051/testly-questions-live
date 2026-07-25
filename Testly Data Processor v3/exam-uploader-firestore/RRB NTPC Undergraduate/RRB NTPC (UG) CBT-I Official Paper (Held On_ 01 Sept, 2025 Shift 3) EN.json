@@ -2,13 +2,14 @@
   {
     "exam_info": {
       "exam_id": "rrb_ntpc_ug_2025_09_01_shift_3_set_1_en",
-      "exam_display_name": "RRB NTPC UG CEN 06/2024",
+      "exam_display_name": "RRB NTPC UG 2024 | 1 Sep 2015 | Shift 3",
+      "paper_language": "English",
       "paper_name": {
         "label": "CBT-1",
         "value": "cbt_1"
       },
-      "exam_name": "RRB NTPC",
-      "short_name": "RRB NTPC",
+      "exam_name": "RRB NTPC Undergraduate",
+      "short_name": "RRB NTPC UG",
       "cen_number": "CEN 06/2024",
       "conducting_body": "Railway Recruitment Boards",
       "conducting_body_short": "RRB",

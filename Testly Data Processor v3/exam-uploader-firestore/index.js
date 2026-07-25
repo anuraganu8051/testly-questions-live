@@ -24,6 +24,9 @@ async function uploadToFirestore() {
     // 2. Upload Exam Metadata (The Parent Document)
     console.log(`Setting up exam: ${examInfo.exam_name}...`);
     const examRef = db.collection("pyq_questions_v1").doc(examId);
+    // const examRef = db.collection("pyq_questions_rrb_ntpc_undergraduate_v1").doc(examId);
+    // const examRef = db.collection("pyq_questions_rrb_ntpc_graduate_v1").doc(examId);
+
     await examRef.set(examInfo);
 
     // 3. Upload Questions (The Sub-collection)

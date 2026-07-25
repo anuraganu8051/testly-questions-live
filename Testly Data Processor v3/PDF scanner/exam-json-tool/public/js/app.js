@@ -43,6 +43,7 @@ const S = {
   imgCache: new Map(),
   undoStack: [],     // { index, q, hi, score, alt } for deleted questions, most-recent last
   examHeader: null,  // parsed exam_info fields (PDF header text + filename)
+  lastWorked: null,  // index of the question marked "stop here" — bookmarks where review was left off
 };
 
 const PDF_BASE = 1050;        // px width of a crop at zoom = 1
@@ -374,10 +375,17 @@ function renderReview() {
 function renderRow(i, review) {
   const en = S.en.questions[i];
   const hi = S.bilingual && S.map[i] != null ? S.hi.questions[S.map[i]] : null;
-  const row = el('div', 'row' + (review ? ' review' : '')); row.dataset.i = i;
+  const row = el('div', 'row' + (review ? ' review' : '') + (S.lastWorked === i ? ' last-worked' : '')); row.dataset.i = i;
 
   const top = el('div', 'row-top');
   top.appendChild(el('span', 'num', '#' + (i + 1)));
+  const lw = el('label', 'lw-mark'); lw.title = 'Mark this as the last question you worked on';
+  const lwRadio = el('input'); lwRadio.type = 'radio'; lwRadio.name = 'lastWorked'; lwRadio.className = 'lw-radio';
+  lwRadio.checked = S.lastWorked === i;
+  lwRadio.addEventListener('change', () => setLastWorked(i));
+  lw.appendChild(lwRadio);
+  lw.appendChild(document.createTextNode(' stop here'));
+  top.appendChild(lw);
   top.appendChild(subjectSelect(i, en));
   if (S.bilingual) {
     const sc = S.score[i] || 0;
@@ -433,6 +441,28 @@ function renderRow(i, review) {
     }
   }
   return row;
+}
+
+// Bookmarks the row to resume review from later, without a full re-render:
+// just move the "last-worked" class + radio state onto the newly picked row.
+function setLastWorked(i) {
+  S.lastWorked = i;
+  for (const row of $('#rows').querySelectorAll('.row')) {
+    const on = Number(row.dataset.i) === i;
+    row.classList.toggle('last-worked', on);
+    const radio = row.querySelector('.lw-radio');
+    if (radio) radio.checked = on;
+  }
+  scheduleSave();
+}
+
+function jumpToLastWorked() {
+  if (S.lastWorked == null) { alert('No question has been marked "stop here" yet.'); return; }
+  const row = $('#rows').querySelector(`.row[data-i="${S.lastWorked}"]`);
+  if (!row) { alert('The last-worked question could not be found (it may have been deleted).'); return; }
+  row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  row.classList.add('flash');
+  setTimeout(() => row.classList.remove('flash'), 1500);
 }
 
 let _drag = null; // { lang, i, letter }
@@ -520,6 +550,10 @@ function removeQuestion(i) {
   if (S.undoStack.length > 30) S.undoStack.shift();
   S.en.questions.splice(i, 1);
   S.map.splice(i, 1); S.score.splice(i, 1); S.alt.splice(i, 1);
+  if (S.lastWorked != null) {
+    if (S.lastWorked === i) S.lastWorked = null;
+    else if (S.lastWorked > i) S.lastWorked -= 1;
+  }
   renderReview(); updateExport();
 }
 
@@ -529,6 +563,7 @@ function undoDelete() {
   const at = Math.min(last.index, S.en.questions.length);
   S.en.questions.splice(at, 0, last.q);
   S.map.splice(at, 0, last.hi); S.score.splice(at, 0, last.score); S.alt.splice(at, 0, last.alt);
+  if (S.lastWorked != null && S.lastWorked >= at) S.lastWorked += 1;
   renderReview(); updateExport();
 }
 
@@ -1138,6 +1173,12 @@ function wireCopyPromptBtn(id, text, label) {
 wireCopyPromptBtn('#btn-copy-prompt-hi', PROMPT_HINDI_EXTRACTION, '📋 Copy Hindi extraction prompt');
 wireCopyPromptBtn('#btn-copy-prompt-tags', PROMPT_DIFFICULTY_TAGS, '📋 Copy difficulty & tags prompt');
 
+// ---------------------- jump navigation (last-worked bookmark + back-to-top) ----------------------
+$('#btn-jump-last-worked').addEventListener('click', jumpToLastWorked);
+const btnJumpTop = $('#btn-jump-top');
+btnJumpTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+window.addEventListener('scroll', () => btnJumpTop.classList.toggle('hidden', window.scrollY < 400));
+
 // ---------------------- auto-save / restore (IndexedDB) ---------------------
 // The whole review session is kept in the browser so closing the tab and
 // reopening the app restores exactly where you left off — no re-running the
@@ -1182,7 +1223,7 @@ async function idbDel(key) {
   });
 }
 
-const MODEL_FIELDS = ['en', 'hi', 'map', 'score', 'alt', 'bilingual', 'enJsonUsed', 'examHeader', 'examInfo', 'jsonText', 'savedBase', 'showPdf', 'pdfZoom'];
+const MODEL_FIELDS = ['en', 'hi', 'map', 'score', 'alt', 'bilingual', 'enJsonUsed', 'examHeader', 'examInfo', 'jsonText', 'savedBase', 'showPdf', 'pdfZoom', 'lastWorked'];
 function collectModel() {
   const m = { _v: 1, savedAt: Date.now() };
   for (const k of MODEL_FIELDS) m[k] = S[k];

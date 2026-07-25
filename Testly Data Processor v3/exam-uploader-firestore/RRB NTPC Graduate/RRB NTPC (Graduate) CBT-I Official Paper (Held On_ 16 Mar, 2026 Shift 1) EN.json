@@ -2,13 +2,14 @@
   {
     "exam_info": {
       "exam_id": "rrb_ntpc_graduate_2026_03_16_shift_1_set_1_en",
-      "exam_display_name": "RRB NTPC Graduate CEN 06/2025",
+      "exam_display_name": "RRB NTPC Graduate 2025 | 16 Mar 2026 | Shift 1",
+      "paper_language": "English",
       "paper_name": {
         "label": "CBT-1",
         "value": "cbt_1"
       },
-      "exam_name": "RRB NTPC",
-      "short_name": "RRB NTPC",
+      "exam_name": "RRB NTPC Graduate",
+      "short_name": "RRB NTPC Graduate",
       "cen_number": "CEN 06/2025",
       "conducting_body": "Railway Recruitment Boards",
       "conducting_body_short": "RRB",

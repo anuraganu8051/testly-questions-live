@@ -83,6 +83,7 @@
         <h2>2&nbsp;·&nbsp;Review &amp; fix <span id="save-status" class="save-status"></span></h2>
         <div id="stats" class="stats"></div>
         <div class="review-controls">
+          <button id="btn-jump-last-worked" title="Scroll to the question marked 'stop here'">🔖 Jump to last worked</button>
           <button id="btn-boost" title="Translate Hindi locally to match the remaining questions (one-time model download)">✨ AI-match unmatched</button>
           <button id="btn-undo" title="Restore the last deleted question(s)" disabled>↩ Undo delete</button>
           <label class="chk"><input type="checkbox" id="opt-showpdf" /> Show source PDF</label>
@@ -126,6 +127,8 @@
       <textarea id="preview" class="preview" readonly spellcheck="false"></textarea>
     </section>
   </main>
+
+  <button id="btn-jump-top" title="Jump to top" class="hidden">⬆</button>
 
   <script type="module" src="js/app.js"></script>
 </body>
