@@ -5,13 +5,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this repo is
 
 A content-production toolkit for building quiz/question-bank JSON data for the "Testly" apps.
-Everything now lives under one project, `Testly Data Processor v3/`, which bundles four
+Everything now lives under one project, `Testly Data Processor v3/`, which bundles three
 sub-projects covering the manual multi-stage pipeline: raw text/PDF → parsed JSON →
-+solutions/tags → +Hindi translation → +explanations → final consumer-ready JSON, plus the
-Firestore upload step.
++solutions/tags → +Hindi translation → +explanations → final consumer-ready JSON.
 
 There is no repo-root package.json, linter, or test suite. Each sub-project below has its own
 `package.json` where relevant.
+
+For free public hosting of the browser tools (without making this private repo public), see
+`Testly Data Processor v3/DEPLOYMENT.md` (Cloudflare Pages, three separate projects).
 
 ## One unified local web server
 
@@ -34,18 +36,13 @@ This one process serves all three URLs:
 The mount points are defined in `exam-json-tool/server.mjs` (`MOUNTS` array) as plain static
 file roots pointed at the sibling folders — no build step, no proxying, just path resolution.
 
-## The four sub-projects under `Testly Data Processor v3/`
+## The three sub-projects under `Testly Data Processor v3/`
 
 - **`PDF scanner/exam-json-tool/`** — offline browser tool that turns scanned/text-layer
   bilingual (EN/HI) RRB exam PDFs into JSON, using mupdf-wasm for rendering, Tesseract.js for
   OCR, and pixel-colour sampling for answer-key detection. See its own
   `Testly Data Processor v3/PDF scanner/CLAUDE.md` for the full workflow, extraction prompts,
   and output schema — that doc is unaffected by this reorg (still `npm start` → `:5173`).
-- **`exam-uploader-firestore/`** — plain Node CLI (`node index.js`, no web UI, no server) that
-  reads local JSON and pushes it into Firestore via `firebase-admin`. Has its own independent
-  nested git repo. **Note:** its `service-account.json` (a live Firebase Admin credential) is
-  committed to that nested repo's history — worth rotating/scrubbing separately; unrelated to
-  this reorg.
 - **`Testly data processor v2/Row data to pars data/`** — the STEP 1/3/4/N raw-text → parsed →
   merged → bilingual JSON pipeline tools, plus a `pipeline/` Node CLI (PDF-based variant of the
   same idea, uses Gemini). Each `STEP *.html` file is fully self-contained (inline `<script>`,
