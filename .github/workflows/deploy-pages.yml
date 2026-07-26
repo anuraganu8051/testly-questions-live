@@ -1,0 +1,59 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [live-server]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Assemble combined site
+        run: |
+          set -e
+          SITE="$GITHUB_WORKSPACE/_site"
+          mkdir -p "$SITE"
+
+          # Root: PDF scanner (exam-json-tool)
+          cp -r "Testly Data Processor v3/PDF scanner/exam-json-tool/public/." "$SITE/"
+
+          # /quiz-maker-v2/: Testly Quiz question maker v2
+          mkdir -p "$SITE/quiz-maker-v2"
+          cp -r "Testly Data Processor v3/Testly Quiz question maker v2/." "$SITE/quiz-maker-v2/"
+
+          # /data-processor-v2/: curated STEP tools only (build-pages.mjs excludes
+          # pipeline/, samples/, STEPS/, translator.js, etc.)
+          cd "Testly Data Processor v3/Testly data processor v2/Row data to pars data"
+          node build-pages.mjs
+          mkdir -p "$SITE/data-processor-v2"
+          cp -r dist/. "$SITE/data-processor-v2/"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

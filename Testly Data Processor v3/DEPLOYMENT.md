@@ -1,49 +1,49 @@
-# Deploying for free (Cloudflare Pages, repo stays private)
+# Deploying for free (GitHub Pages)
 
 Three of the browser tools here are pure client-side static apps (no server-side
-logic — `server.mjs` is only a local-dev convenience). Cloudflare Pages' free
-tier can deploy each straight from this **private** GitHub repo — only the
-built site is public, the repo and everything not in the build output stays
-private. `exam-uploader-firestore/` was removed (Node CLI + Firebase Admin
-credential, not a web app, nothing to deploy).
+logic — `server.mjs` is only a local-dev convenience). A GitHub Actions workflow
+(`.github/workflows/deploy-pages.yml`, repo root) builds all three into one
+combined static site and publishes it via GitHub Pages, mirroring the local
+`server.mjs` mount layout: PDF scanner at the site root, the other two under
+`/quiz-maker-v2/` and `/data-processor-v2/`.
+
+`exam-uploader-firestore/` was removed (Node CLI + Firebase Admin credential,
+not a web app, nothing to deploy).
+
+## Caveat: GitHub Pages (free tier) requires a public repo
+
+Unlike a host that can publish just a build output while the source repo stays
+private, GitHub Pages on the free plan needs the **whole repo** to be public
+(private-repo Pages needs GitHub Pro/Team/Enterprise). Before enabling Pages,
+the repo was scanned for secrets/credentials (`.env`, `service-account.json`,
+`*.pem`, `*.key` are all gitignored; no hardcoded API keys found — `GEMINI_API_KEY`
+is read from an env var) and for files that shouldn't be public. The only large
+tracked files are legitimate vendored libraries (mupdf-wasm, Tesseract, tessdata)
+and sample exam PDFs/JSON used by the tools themselves.
 
 ## One-time setup
 
-1. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
-2. Install Cloudflare's GitHub App, scoped to just this repo (not all repos).
-3. Create **three separate Pages projects** against the same repo, one per
-   sub-app, using these exact settings (project names matter — the PDF
-   scanner's nav links assume them; rename in
-   `PDF scanner/exam-json-tool/public/index.html` if you pick different names):
+1. **Settings → General → Danger Zone → Change visibility → Make public.**
+2. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
+3. Push to the `live-server` branch (or run the workflow manually via
+   **Actions → Deploy to GitHub Pages → Run workflow**) — the workflow in
+   `.github/workflows/deploy-pages.yml` triggers on push to `live-server`.
 
-| Project name | Root directory | Build command | Build output directory |
-|---|---|---|---|
-| `testly-pdf-scanner` | `Testly Data Processor v3/PDF scanner/exam-json-tool` | *(none)* | `public` |
-| `testly-quiz-maker` | `Testly Data Processor v3/Testly Quiz question maker v2` | *(none)* | `/` |
-| `testly-data-processor` | `Testly Data Processor v3/Testly data processor v2/Row data to pars data` | `node build-pages.mjs` | `dist` |
+Once enabled, the site is published at
+`https://<github-username>.github.io/<repo-name>/`, with the other two apps at
+`.../quiz-maker-v2/` and `.../data-processor-v2/` under that same origin.
 
-Each project gets its own `https://<project-name>.pages.dev` URL. Every push
-to the connected branch auto-redeploys.
-
-## Why three separate projects, not one unified site
-
-Locally, `server.mjs` mounts all three apps under one port
-(`/`, `/data-processor-v2/`, `/quiz-maker-v2/`) — but that mounting logic is
-server-side code, which a static host doesn't run. So on Cloudflare Pages each
-app is its own independent site/domain instead. The PDF scanner's nav links to
-the other two detect this: on `localhost` they use the local mount paths, on
-any other host they point at the `.pages.dev` URLs above (see the inline
-`<script>` right after `<nav class="toolnav">` in its `index.html`).
-
-## Why `testly-data-processor` needs a build command
+## Why the data processor needs a build step
 
 That folder also has real working files the STEP tools never read —
 `pipeline/` (a separate Gemini-based Node CLI), `samples/`, `STEPS/`,
 `Working directry/`, `translator.js`, `translated_questions_hindi*.json`.
 Publishing the whole folder would put those on the public internet too.
 `build-pages.mjs` copies only the four self-contained `STEP *.html` tools
-into `dist/` (plus a generated `index.html` linking them) — that's what gets
-published; everything else stays in the private repo, unpublished.
+into `dist/` (plus a generated `index.html` linking them) — that's what the
+workflow publishes under `/data-processor-v2/`; everything else stays out of
+the published site (though, unlike the old Cloudflare setup, it's still
+visible in the public repo's source).
 
 `testly-quiz-maker`'s folder needed the same curation — it originally had
 `final/` and `test/` (~52MB of real question-bank JSON the app never fetches;
@@ -54,4 +54,7 @@ repo, so that folder is publish-ready as-is with no build step.
 
 `cd "PDF scanner/exam-json-tool" && npm start` still serves all three apps
 from one process at `localhost:5173` exactly as before — none of the above
-changes `server.mjs` or how local development works.
+changes `server.mjs` or how local development works. The PDF scanner's nav
+links (`index.html`) use plain relative paths (`data-processor-v2/`,
+`quiz-maker-v2/`) that resolve correctly both locally and once combined under
+the deployed Pages site.
