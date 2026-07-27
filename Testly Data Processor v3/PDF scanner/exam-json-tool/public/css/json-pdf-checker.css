@@ -1,0 +1,41 @@
+/* Extra styles for json-pdf-checker.html only — kept out of style.css so the
+   main tool (index.html) is completely unaffected. */
+.content-blocks { display: flex; flex-direction: column; gap: 6px; }
+.content-text { white-space: pre-wrap; }
+/* raw $...$ source for a latex-flagged block — kept editable but visually
+   secondary; the rendered maths lives in .content-text-preview below it */
+.content-text.latex { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11.5px;
+  color: var(--muted); min-height: 1.4em; }
+.content-text-preview { background: var(--card2); border: 1px solid var(--line); border-radius: 8px;
+  padding: 8px 10px; line-height: 1.7; }
+.content-text-preview .katex { font-size: 1.05em; }
+.content-table { border-collapse: collapse; margin: 4px 0; font-size: 13px; }
+.content-table th, .content-table td { border: 1px solid var(--line); padding: 5px 9px; text-align: left; }
+.content-table th { background: var(--card2); font-weight: 600; }
+.content-table td input { width: 100%; min-width: 90px; background: transparent; border: 1px solid transparent;
+  color: var(--fg); font: inherit; padding: 2px 4px; border-radius: 4px; }
+.content-table td input:focus { outline: none; border-color: var(--accent); background: var(--card2); }
+
+/* row-top editable metadata fields (subject_id / difficulty / tags), styled
+   as pills to match the read-only .sec spans they sit next to */
+.row-top input.sec, .row-top select.sec { font: inherit; background: var(--card2); color: var(--fg);
+  border: 1px solid var(--line); border-radius: 12px; padding: 2px 8px; }
+.row-top input.sec:focus, .row-top select.sec:focus { outline: none; border-color: var(--accent); }
+
+.opt input[type=radio] { margin-top: 8px; accent-color: var(--green); flex: none; }
+
+#save-status.saving { color: var(--amber); }
+#save-status.saved { color: var(--green); }
+#save-status.error { color: var(--red); }
+#save-status.nofile { color: var(--muted); }
+
+/* exam_info summary strip at the top of step 2 */
+.exam-info-box { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card2);
+  padding: 12px 14px; margin-bottom: 14px; }
+.exam-info-title { font-weight: 700; font-size: 15px; margin-bottom: 8px; }
+.exam-info-box .stats { margin: 0; }
+.exam-info-raw { margin-top: 10px; font-size: 12px; }
+.exam-info-raw summary { cursor: pointer; color: var(--muted); }
+.exam-info-raw pre { margin: 8px 0 0; padding: 10px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px;
+  max-height: 300px; overflow: auto; white-space: pre-wrap; word-break: break-word; }

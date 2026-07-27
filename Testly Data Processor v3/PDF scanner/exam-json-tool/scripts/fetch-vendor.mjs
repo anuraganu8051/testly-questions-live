@@ -65,6 +65,10 @@ copy(path.join(NM, 'tesseract.js/dist/tesseract.esm.min.js'), path.join(VENDOR, 
 copy(path.join(NM, 'tesseract.js/dist/worker.min.js'), path.join(VENDOR, 'tesseract/worker.min.js'));
 // tesseract core (wasm)
 copyTree(path.join(NM, 'tesseract.js-core'), path.join(VENDOR, 'tesseract-core'));
+// KaTeX — renders $...$ LaTeX spans as readable maths in the JSON/PDF checker
+copy(path.join(NM, 'katex/dist/katex.mjs'), path.join(VENDOR, 'katex/katex.mjs'));
+copy(path.join(NM, 'katex/dist/katex.min.css'), path.join(VENDOR, 'katex/katex.min.css'));
+copyTree(path.join(NM, 'katex/dist/fonts'), path.join(VENDOR, 'katex/fonts'));
 
 console.log(`\nDownloading OCR language data (fast): ${langList.join(', ')}`);
 for (const l of langList) {

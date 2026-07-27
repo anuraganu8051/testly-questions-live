@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JSON ↔ PDF Checker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="css/json-pdf-checker.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="topbar-main">
+        <h1>JSON ↔ PDF&nbsp;Checker</h1>
+        <p class="tag">Paste a finished bilingual exam JSON, drop the original English + Hindi PDFs, and eyeball
+          English/Hindi side by side against the source PDF page for every question. Nothing leaves your machine.</p>
+      </div>
+    </div>
+    <nav class="toolnav">
+      <a href="index.html">◂ Bilingual PDF → JSON tool</a>
+      <a href="step1-scrape.html" target="_blank" rel="noopener">Step 1 · Raw data → JSON (manual scraping)</a>
+      <a href="json-checker.html" target="_blank" rel="noopener">JSON checker (validate + find/replace)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="step-input" class="card">
+      <h2>1&nbsp;·&nbsp;Load the two PDFs + the finished JSON</h2>
+      <div class="drops">
+        <label class="drop" id="drop-en">
+          <input type="file" id="file-en" accept="application/pdf" hidden />
+          <span class="drop-title">English PDF</span>
+          <span class="drop-name" id="name-en">click or drop file…</span>
+        </label>
+        <label class="drop" id="drop-hi">
+          <input type="file" id="file-hi" accept="application/pdf" hidden />
+          <span class="drop-title">Hindi PDF</span>
+          <span class="drop-name" id="name-hi">click or drop file…</span>
+        </label>
+      </div>
+
+      <div class="jsons">
+        <label class="jsonbox">
+          <span class="drop-title">Finished exam JSON <small>(the [{ exam_info, sections }] export, or a bare
+            <code>sections</code> array)</small></span>
+          <textarea id="json-final" class="json-input" spellcheck="false" style="min-height:140px"
+            placeholder='Paste the finished JSON here, e.g. [{"exam_info": {...}, "sections": [...]}] — or open a file below to enable auto-save.'></textarea>
+        </label>
+      </div>
+      <div class="folder-row">
+        <input type="file" id="file-json" accept="application/json" hidden />
+        <button id="btn-load-json-file" type="button" title="Opens with write access — edits below auto-save straight back into this file">📂 Open JSON file… (editable, auto-saves)</button>
+        <span class="hint" id="json-file-name"></span>
+        <span class="hint" id="json-file-hint"></span>
+      </div>
+
+      <details class="opts">
+        <summary>Options</summary>
+        <div class="opts-grid">
+          <label>Render DPI (200 is the sweet spot; 150–250 range)
+            <input type="number" id="opt-dpi" value="200" min="120" max="400" step="10" />
+          </label>
+          <label>English OCR langs
+            <input type="text" id="opt-lang-en" value="eng" />
+          </label>
+          <label>Hindi OCR langs
+            <input type="text" id="opt-lang-hi" value="hin+eng" />
+          </label>
+          <label class="chk"><input type="checkbox" id="opt-best" /> High-accuracy models (slower; run <code>npm run setup:best</code> first)</label>
+        </div>
+      </details>
+
+      <button id="btn-run" class="primary" disabled>Load &amp; Verify</button>
+      <div id="progress" class="progress hidden"></div>
+    </section>
+
+    <section id="step-review" class="card hidden">
+      <div id="exam-info-box" class="exam-info-box hidden"></div>
+      <div class="review-head">
+        <h2>2&nbsp;·&nbsp;Compare &amp; edit <span id="save-status" class="save-status"></span></h2>
+        <div id="stats" class="stats"></div>
+        <div class="review-controls">
+          <button id="btn-copy-json" type="button">📋 Copy JSON</button>
+          <button id="btn-download-json" type="button">⬇ Download JSON</button>
+          <input type="search" id="search" placeholder="filter by text…" />
+        </div>
+      </div>
+      <p class="hint">Edit any field directly — question/option text, table cells, subject/difficulty/tags, or click a
+        radio to change the correct answer. Changes save automatically back into the opened file.</p>
+      <div id="rows" class="rows"></div>
+    </section>
+  </main>
+
+  <button id="btn-jump-top" title="Jump to top" class="hidden">⬆</button>
+
+  <script type="module" src="js/json-pdf-checker.js"></script>
+</body>
+</html>
