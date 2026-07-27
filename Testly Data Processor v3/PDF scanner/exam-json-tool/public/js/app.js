@@ -1162,6 +1162,54 @@ object per question.
 
 Output ONLY a JSON array. No prose, no markdown, no \`\`\` fences.`;
 
+const PROMPT_TABLE_FORMAT = `{
+  "type": "table",
+  "value": {
+    "headers": [
+      {
+        "en": "Epithelial Tissue",
+        "hi": "उपकला ऊतक"
+      },
+      {
+        "en": "Location",
+        "hi": "स्थान"
+      }
+    ],
+    "rows": [
+      {
+        "col_1": {
+          "en": "I. Cuboidal Epithelium",
+          "hi": "I. घनाकार उपकला"
+        },
+        "col_2": {
+          "en": "A. Lining of intestine",
+          "hi": "A. आंत की परत"
+        }
+      },
+      {
+        "col_1": {
+          "en": "II. Columnar Epithelium",
+          "hi": "II. स्तंभकार उपकला"
+        },
+        "col_2": {
+          "en": "B. Skin",
+          "hi": "B. त्वचा"
+        }
+      },
+      {
+        "col_1": {
+          "en": "III. Squamous Epithelium",
+          "hi": "III. शल्की उपकला"
+        },
+        "col_2": {
+          "en": "C. Lining of kidney tubules",
+          "hi": "C. वृक्क नलिकाओं की परत"
+        }
+      }
+    ]
+  }
+}`;
+
 function wireCopyPromptBtn(id, text, label) {
   const btn = $(id);
   btn.addEventListener('click', async () => {
@@ -1172,6 +1220,7 @@ function wireCopyPromptBtn(id, text, label) {
 }
 wireCopyPromptBtn('#btn-copy-prompt-hi', PROMPT_HINDI_EXTRACTION, '📋 Copy Hindi extraction prompt');
 wireCopyPromptBtn('#btn-copy-prompt-tags', PROMPT_DIFFICULTY_TAGS, '📋 Copy difficulty & tags prompt');
+wireCopyPromptBtn('#btn-copy-prompt-table', PROMPT_TABLE_FORMAT, '📋 Copy table format');
 
 // ---------------------- jump navigation (last-worked bookmark + back-to-top) ----------------------
 $('#btn-jump-last-worked').addEventListener('click', jumpToLastWorked);
